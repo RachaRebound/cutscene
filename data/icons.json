@@ -1,0 +1,5130 @@
+[
+  {
+    "id": "jennie-kim",
+    "name": "Jennie",
+    "kind": "irl",
+    "knownFor": "BLACKPINK singer & rapper",
+    "country": "South Korea",
+    "gender": "female",
+    "hairstyles": [
+      "see-through-bangs",
+      "half-up",
+      "high-ponytail"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A22",
+    "hairNote": "Long glossy brunette layers with wispy see-through bangs, often pulled into a sleek half-up ponytail.",
+    "vibes": [
+      "idol",
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "k-fashion",
+      "old-money",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/20260526_Jennie_Kim_04.jpg/500px-20260526_Jennie_Kim_04.jpg",
+    "imageCredit": {
+      "author": "티비텐",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20260526_Jennie_Kim_04.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jennie_(singer)"
+  },
+  {
+    "id": "kim-jisoo",
+    "name": "Jisoo",
+    "kind": "irl",
+    "knownFor": "BLACKPINK singer & actress",
+    "country": "South Korea",
+    "gender": "female",
+    "hairstyles": [
+      "sleek-straight",
+      "see-through-bangs",
+      "long-layers"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151216",
+    "hairNote": "Sleek, glass-straight black hair with soft see-through bangs — classic K-drama elegance.",
+    "vibes": [
+      "elegant",
+      "romantic",
+      "idol"
+    ],
+    "fashion": [
+      "old-money",
+      "k-fashion",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_%2812%29.png/500px-Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_%2812%29.png",
+    "imageCredit": {
+      "author": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_%2812%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jisoo"
+  },
+  {
+    "id": "rose-park",
+    "name": "Rosé",
+    "kind": "irl",
+    "knownFor": "BLACKPINK singer (\"APT.\")",
+    "country": "South Korea",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#D9B27C",
+    "hairNote": "Long, straight honey-blonde hair with a deep side part — soft, bright and effortless.",
+    "vibes": [
+      "romantic",
+      "idol",
+      "elegant"
+    ],
+    "fashion": [
+      "k-fashion",
+      "minimalist",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Blackpink_Ros%C3%A9_Rimowa_1.jpg/500px-Blackpink_Ros%C3%A9_Rimowa_1.jpg",
+    "imageCredit": {
+      "author": "TV10",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Blackpink_Ros%C3%A9_Rimowa_1.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ros%C3%A9_(singer)"
+  },
+  {
+    "id": "jungkook",
+    "name": "Jungkook",
+    "kind": "irl",
+    "knownFor": "BTS singer",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "mullet",
+      "curtain-hair",
+      "korean-perm"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121014",
+    "hairNote": "A grown-out black mullet with a soft curtain fringe — the cut that made K-pop mullets go viral.",
+    "vibes": [
+      "idol",
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "k-fashion",
+      "streetwear",
+      "city-boy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png/500px-Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jung_Kook"
+  },
+  {
+    "id": "v-kim-taehyung",
+    "name": "V (Kim Taehyung)",
+    "kind": "irl",
+    "knownFor": "BTS singer",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "korean-perm",
+      "curtain-hair",
+      "middle-part-flow"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2E2220",
+    "hairNote": "Soft permed waves with a curtain fringe that falls just past the brows — artsy and very photogenic.",
+    "vibes": [
+      "romantic",
+      "artsy",
+      "idol"
+    ],
+    "fashion": [
+      "vintage",
+      "k-fashion",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/BTS%27s_V_20251004_04.jpg/500px-BTS%27s_V_20251004_04.jpg",
+    "imageCredit": {
+      "author": "티비텐",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_04.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/V_(singer)"
+  },
+  {
+    "id": "park-jimin",
+    "name": "Jimin",
+    "kind": "irl",
+    "knownFor": "BTS singer & dancer",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "curtain-hair",
+      "korean-perm",
+      "two-block"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#E8AFC0",
+    "hairNote": "Feathery middle-parted fringe in pastel shades — his pink era is fan-favourite hair history.",
+    "vibes": [
+      "idol",
+      "cute",
+      "romantic"
+    ],
+    "fashion": [
+      "k-fashion",
+      "soft-aesthetic",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jimin_on_the_way_to_SBS_Radio%2C_31_March_2023_%282%29.jpg",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇 TV10",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio%2C_31_March_2023_%282%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jimin"
+  },
+  {
+    "id": "suga-min-yoongi",
+    "name": "Suga",
+    "kind": "irl",
+    "knownFor": "BTS rapper & producer",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "two-block",
+      "messy-fringe",
+      "comma-hair"
+    ],
+    "hairColor": "mint",
+    "hairHex": "#A8DCC9",
+    "hairNote": "Mint-green fringe over a tidy two-block cut — the 2017 look fans still call iconic.",
+    "vibes": [
+      "cool",
+      "idol"
+    ],
+    "fashion": [
+      "k-fashion",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Suga_for_Valentino_and_Marie_Claire_Korea_06.jpg/500px-Suga_for_Valentino_and_Marie_Claire_Korea_06.jpg",
+    "imageCredit": {
+      "author": "Marie Claire Korea",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suga_for_Valentino_and_Marie_Claire_Korea_06.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Suga"
+  },
+  {
+    "id": "g-dragon",
+    "name": "G-Dragon",
+    "kind": "irl",
+    "knownFor": "BIGBANG rapper & fashion icon",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "undercut",
+      "mullet",
+      "two-block"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#E6DCC3",
+    "hairNote": "A fashion chameleon whose bleached undercuts, swoops and mullets set K-pop hair trends for a decade.",
+    "vibes": [
+      "bold",
+      "artsy",
+      "street"
+    ],
+    "fashion": [
+      "avant-garde",
+      "streetwear",
+      "k-fashion"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/G-Dragon_in_October_2025.jpg/500px-G-Dragon_in_October_2025.jpg",
+    "imageCredit": {
+      "author": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/G-Dragon"
+  },
+  {
+    "id": "taeyang",
+    "name": "Taeyang",
+    "kind": "irl",
+    "knownFor": "BIGBANG singer",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "faux-hawk",
+      "mohawk",
+      "buzz-design"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131113",
+    "hairNote": "The trademark faux-hawk: shaved sides and a sculpted spiky strip down the middle.",
+    "vibes": [
+      "street",
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Taeyang_-_MADE_THE_MOVIE_Premiere_%28cropped%29.jpg/500px-Taeyang_-_MADE_THE_MOVIE_Premiere_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "GOM (derivative work: Alexataylor07)",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Taeyang_-_MADE_THE_MOVIE_Premiere_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Taeyang"
+  },
+  {
+    "id": "iu",
+    "name": "IU",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter & actress",
+    "country": "South Korea",
+    "gender": "female",
+    "hairstyles": [
+      "see-through-bangs",
+      "long-layers",
+      "bob-cut"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A24",
+    "hairNote": "Soft see-through bangs with long natural-brown layers, plus a much-copied chin-length bob era.",
+    "vibes": [
+      "cute",
+      "romantic",
+      "natural"
+    ],
+    "fashion": [
+      "soft-aesthetic",
+      "k-fashion",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png/500px-IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png",
+    "imageCredit": {
+      "author": "티비텐",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/IU_(entertainer)"
+  },
+  {
+    "id": "jang-won-young",
+    "name": "Jang Won-young",
+    "kind": "irl",
+    "knownFor": "IVE singer",
+    "country": "South Korea",
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "see-through-bangs",
+      "half-up"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#2A201E",
+    "hairNote": "Waist-length straight hair with airy princess bangs, often finished with a ribbon.",
+    "vibes": [
+      "idol",
+      "cute",
+      "elegant"
+    ],
+    "fashion": [
+      "coquette",
+      "k-fashion",
+      "soft-aesthetic"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png/500px-Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jang_Won-young"
+  },
+  {
+    "id": "hyunjin",
+    "name": "Hyunjin",
+    "kind": "irl",
+    "knownFor": "Stray Kids rapper & dancer",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "half-up-bun",
+      "middle-part-flow"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141216",
+    "hairNote": "Shoulder-length black hair worn loose or in a half-up bun — proof long hair can be a K-pop signature for guys.",
+    "vibes": [
+      "artsy",
+      "romantic",
+      "idol"
+    ],
+    "fashion": [
+      "k-fashion",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Hyunjin_of_Stray_Kids%2C_September_24%2C_2025.png/500px-Hyunjin_of_Stray_Kids%2C_September_24%2C_2025.png",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyunjin_of_Stray_Kids%2C_September_24%2C_2025.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Hyunjin_(Stray_Kids_singer)"
+  },
+  {
+    "id": "cha-eun-woo",
+    "name": "Cha Eun-woo",
+    "kind": "irl",
+    "knownFor": "ASTRO singer & actor",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "comma-hair",
+      "two-block",
+      "korean-perm"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#16141A",
+    "hairNote": "The textbook Korean 'comma hair': a soft two-block with the fringe curving over one brow.",
+    "vibes": [
+      "preppy",
+      "romantic",
+      "idol"
+    ],
+    "fashion": [
+      "k-fashion",
+      "smart-casual",
+      "preppy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Cha_Eun-woo%2C_March_31%2C_2025.png/500px-Cha_Eun-woo%2C_March_31%2C_2025.png",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cha_Eun-woo%2C_March_31%2C_2025.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Cha_Eun-woo"
+  },
+  {
+    "id": "park-seo-joon",
+    "name": "Park Seo-joon",
+    "kind": "irl",
+    "knownFor": "Actor (Itaewon Class)",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "bowl-cut",
+      "mushroom-cut",
+      "two-block"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "Itaewon Class's blunt 'chestnut' cut — straight-across bangs on a rounded bowl shape.",
+    "vibes": [
+      "bold",
+      "street",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear",
+      "city-boy",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Park_Seo-joon_in_March_2026.png/500px-Park_Seo-joon_in_March_2026.png",
+    "imageCredit": {
+      "author": "TV10",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Seo-joon_in_March_2026.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Park_Seo-joon"
+  },
+  {
+    "id": "lee-min-ho",
+    "name": "Lee Min-ho",
+    "kind": "irl",
+    "knownFor": "Actor (Boys Over Flowers)",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "korean-perm",
+      "comma-hair",
+      "side-part"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#33241D",
+    "hairNote": "From Boys Over Flowers' voluminous curly perm to his sleek grown-up fringe — a K-drama hair icon.",
+    "vibes": [
+      "romantic",
+      "preppy",
+      "elegant"
+    ],
+    "fashion": [
+      "smart-casual",
+      "k-fashion",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/TIFF-2026-THE-ASSASSINS-LEE-MIN-HO-02.png/500px-TIFF-2026-THE-ASSASSINS-LEE-MIN-HO-02.png",
+    "imageCredit": {
+      "author": "JoshPopov",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TIFF-2026-THE-ASSASSINS-LEE-MIN-HO-02.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Lee_Min-ho"
+  },
+  {
+    "id": "lisa-manobal",
+    "name": "Lisa",
+    "kind": "irl",
+    "knownFor": "BLACKPINK rapper & solo artist",
+    "country": "Thailand",
+    "gender": "female",
+    "hairstyles": [
+      "blunt-bangs",
+      "sleek-straight",
+      "high-ponytail"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#231C1E",
+    "hairNote": "Her trademark heavy blunt bangs over long sleek hair — worn dark or bleached platinum depending on the era.",
+    "vibes": [
+      "idol",
+      "bold",
+      "cool"
+    ],
+    "fashion": [
+      "k-fashion",
+      "streetwear",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/20240314_Lisa_Manoban_07.jpg/500px-20240314_Lisa_Manoban_07.jpg",
+    "imageCredit": {
+      "author": "티비텐",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20240314_Lisa_Manoban_07.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Lisa_(rapper)"
+  },
+  {
+    "id": "bright-vachirawit",
+    "name": "Bright Vachirawit",
+    "kind": "irl",
+    "knownFor": "Actor & singer (2gether: The Series)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "curtain-hair",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "A soft, slightly messy fringe over textured layers — the effortless Thai-drama heartthrob cut.",
+    "vibes": [
+      "cool",
+      "romantic"
+    ],
+    "fashion": [
+      "streetwear",
+      "minimalist",
+      "city-boy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/BrightVC.jpg",
+    "imageCredit": {
+      "author": "THHeadline 中泰头条",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BrightVC.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Bright_Vachirawit"
+  },
+  {
+    "id": "win-metawin",
+    "name": "Win Metawin",
+    "kind": "irl",
+    "knownFor": "Actor (2gether: The Series)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "quiff",
+      "curtain-hair",
+      "side-part"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#161417",
+    "hairNote": "A clean, lifted fringe with tidy short sides — a polished cut he often relaxes into a soft middle part.",
+    "vibes": [
+      "preppy",
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "smart-casual",
+      "minimalist",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Metawin-opas-iakajorn-at-world-fashion-spring-summer-2025-at-siam-paragon.jpg/500px-Metawin-opas-iakajorn-at-world-fashion-spring-summer-2025-at-siam-paragon.jpg",
+    "imageCredit": {
+      "author": "THHeadline",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Metawin-opas-iakajorn-at-world-fashion-spring-summer-2025-at-siam-paragon.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Win_Metawin"
+  },
+  {
+    "id": "baifern-pimchanok",
+    "name": "Baifern Pimchanok",
+    "kind": "irl",
+    "knownFor": "Actress (Crazy Little Thing Called Love)",
+    "country": "Thailand",
+    "gender": "female",
+    "hairstyles": [
+      "see-through-bangs",
+      "long-layers",
+      "half-up"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2921",
+    "hairNote": "Long soft layers with airy see-through bangs — sweet, fresh and very Thai rom-com.",
+    "vibes": [
+      "cute",
+      "romantic",
+      "natural"
+    ],
+    "fashion": [
+      "soft-aesthetic",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Baifern_Pimchanok_%40_A_Tale_Of_Ylang_Ylang.png/500px-Baifern_Pimchanok_%40_A_Tale_Of_Ylang_Ylang.png",
+    "imageCredit": {
+      "author": "3Plus",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baifern_Pimchanok_%40_A_Tale_Of_Ylang_Ylang.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Pimchanok_Luevisadpaibul"
+  },
+  {
+    "id": "jeff-satur",
+    "name": "Jeff Satur",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter & actor",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "middle-part-flow",
+      "wolf-cut",
+      "curtain-hair"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2F2420",
+    "hairNote": "Longer, slightly wavy layers parted in the middle — a moody, artsy singer-songwriter look.",
+    "vibes": [
+      "artsy",
+      "romantic",
+      "cool"
+    ],
+    "fashion": [
+      "vintage",
+      "minimalist",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Jeff_Satur_at_GDH_LINEUP_2025_LOOK_FORWARD%2C_July_17%2C_2024_01.png/500px-Jeff_Satur_at_GDH_LINEUP_2025_LOOK_FORWARD%2C_July_17%2C_2024_01.png",
+    "imageCredit": {
+      "author": "THHeadline",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeff_Satur_at_GDH_LINEUP_2025_LOOK_FORWARD%2C_July_17%2C_2024_01.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jeff_Satur"
+  },
+  {
+    "id": "mew-suppasit",
+    "name": "Mew Suppasit",
+    "kind": "irl",
+    "knownFor": "Actor & singer (TharnType)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "slick-back",
+      "two-block"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "A polished short cut with a side-swept or slicked-back top — sharp, grown-up and red-carpet ready.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Mew_Suppasit_%40_MCM_Wearable_CASA_in_Seoul_exhibition%2C_September_2%2C_2024_01.png/500px-Mew_Suppasit_%40_MCM_Wearable_CASA_in_Seoul_exhibition%2C_September_2%2C_2024_01.png",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mew_Suppasit_%40_MCM_Wearable_CASA_in_Seoul_exhibition%2C_September_2%2C_2024_01.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Suppasit_Jongcheveevat"
+  },
+  {
+    "id": "tu-tontawan",
+    "name": "Tu Tontawan",
+    "kind": "irl",
+    "knownFor": "Actress (F4 Thailand)",
+    "country": "Thailand",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "curtain-bangs",
+      "sleek-straight"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#35261F",
+    "hairNote": "Long, natural dark-brown hair with soft face-framing layers and wispy bangs.",
+    "vibes": [
+      "natural",
+      "romantic",
+      "cute"
+    ],
+    "fashion": [
+      "minimalist",
+      "soft-aesthetic",
+      "k-fashion"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Tontawan_Tantivejakul_at_2026_Shanghai_International_Film_Festival_01_%28cropped3%29.jpg/500px-Tontawan_Tantivejakul_at_2026_Shanghai_International_Film_Festival_01_%28cropped3%29.jpg",
+    "imageCredit": {
+      "author": "Runawaymo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tontawan_Tantivejakul_at_2026_Shanghai_International_Film_Festival_01_%28cropped3%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Tontawan_Tantivejakul"
+  },
+  {
+    "id": "nanon-korapat",
+    "name": "Nanon Korapat",
+    "kind": "irl",
+    "knownFor": "Actor & singer (Bad Buddy)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "comma-hair",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#161417",
+    "hairNote": "A short, textured fringe cut with natural movement — sporty, boyish and low-effort.",
+    "vibes": [
+      "natural",
+      "sporty",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear",
+      "city-boy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Nanon_Korapat_Kirdpan_at_GMMTV%27s_2024_Up%26Above_Part_2_event%2C_23_April_2024.png/500px-Nanon_Korapat_Kirdpan_at_GMMTV%27s_2024_Up%26Above_Part_2_event%2C_23_April_2024.png",
+    "imageCredit": {
+      "author": "THHeadline",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nanon_Korapat_Kirdpan_at_GMMTV%27s_2024_Up%26Above_Part_2_event%2C_23_April_2024.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Korapat_Kirdpan"
+  },
+  {
+    "id": "davika-hoorne",
+    "name": "Davika Hoorne",
+    "kind": "irl",
+    "knownFor": "Actress (Pee Mak)",
+    "country": "Thailand",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight",
+      "beach-waves"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#33241E",
+    "hairNote": "Long, glossy dark hair with soft bends at the ends — elegant enough for film festivals, easy enough for every day.",
+    "vibes": [
+      "elegant",
+      "natural",
+      "romantic"
+    ],
+    "fashion": [
+      "minimalist",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Davika_Hoorne_-_Tribute_Awards_-_TIFF_2026-6.jpg/500px-Davika_Hoorne_-_Tribute_Awards_-_TIFF_2026-6.jpg",
+    "imageCredit": {
+      "author": "Sarran Hamilton",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Davika_Hoorne_-_Tribute_Awards_-_TIFF_2026-6.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Davika_Hoorne"
+  },
+  {
+    "id": "mario-maurer",
+    "name": "Mario Maurer",
+    "kind": "irl",
+    "knownFor": "Actor (The Love of Siam, Pee Mak)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "quiff",
+      "textured-crop",
+      "side-part"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151316",
+    "hairNote": "A short, neat cut with a lifted, textured front — the clean-cut leading-man look.",
+    "vibes": [
+      "romantic",
+      "preppy",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual",
+      "preppy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mario_Maurer_in_May_2024.png/500px-Mario_Maurer_in_May_2024.png",
+    "imageCredit": {
+      "author": "SMART LIVE",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mario_Maurer_in_May_2024.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Mario_Maurer"
+  },
+  {
+    "id": "ten-chittaphon",
+    "name": "Ten",
+    "kind": "irl",
+    "knownFor": "NCT / WayV singer & dancer",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "mullet",
+      "wolf-cut",
+      "curtain-hair"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#C9CDD2",
+    "hairNote": "A K-pop hair chameleon: soft mullets and layered fringes, frequently dyed bold shades from silver to red.",
+    "vibes": [
+      "artsy",
+      "idol",
+      "bold"
+    ],
+    "fashion": [
+      "avant-garde",
+      "k-fashion",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ten_Lee_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_201124_04.png/500px-Ten_Lee_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_201124_04.png",
+    "imageCredit": {
+      "author": "SBS Radio 에라오",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ten_Lee_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_201124_04.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ten_(singer)"
+  },
+  {
+    "id": "minnie-nicha",
+    "name": "Minnie",
+    "kind": "irl",
+    "knownFor": "(G)I-DLE singer",
+    "country": "Thailand",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "see-through-bangs",
+      "sleek-straight"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#261D1E",
+    "hairNote": "Long, glossy dark hair with soft see-through bangs and face-framing layers.",
+    "vibes": [
+      "romantic",
+      "idol",
+      "elegant"
+    ],
+    "fashion": [
+      "k-fashion",
+      "soft-aesthetic"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Minnie_at_Owndays_popup_in_Plaza_Singapura_01_-_RSKY_-_20260611.jpg/500px-Minnie_at_Owndays_popup_in_Plaza_Singapura_01_-_RSKY_-_20260611.jpg",
+    "imageCredit": {
+      "author": "Robert Sim",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Minnie_at_Owndays_popup_in_Plaza_Singapura_01_-_RSKY_-_20260611.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Minnie_(singer)"
+  },
+  {
+    "id": "nichkhun",
+    "name": "Nichkhun",
+    "kind": "irl",
+    "knownFor": "2PM singer",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "two-block",
+      "comma-hair"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#36261F",
+    "hairNote": "The 'Thai prince' look: tidy short sides with a soft, side-swept fringe.",
+    "vibes": [
+      "preppy",
+      "idol",
+      "elegant"
+    ],
+    "fashion": [
+      "smart-casual",
+      "preppy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/190910_%EB%8B%89%EC%BF%A4_%282%29.jpg/500px-190910_%EB%8B%89%EC%BF%A4_%282%29.jpg",
+    "imageCredit": {
+      "author": "뉴스인스타",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:190910_%EB%8B%89%EC%BF%A4_%282%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Nichkhun"
+  },
+  {
+    "id": "ratchanok-intanon",
+    "name": "Ratchanok Intanon",
+    "kind": "irl",
+    "knownFor": "Badminton world champion",
+    "country": "Thailand",
+    "gender": "female",
+    "hairstyles": [
+      "high-ponytail",
+      "low-ponytail"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "A practical, tight ponytail that stays put through every smash on court.",
+    "vibes": [
+      "sporty",
+      "natural"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Ratchanok_Intanon_Indonesia_Masters_2025.jpg/500px-Ratchanok_Intanon_Indonesia_Masters_2025.jpg",
+    "imageCredit": {
+      "author": "Jurnal Bulutangkis",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ratchanok_Intanon_Indonesia_Masters_2025.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ratchanok_Intanon"
+  },
+  {
+    "id": "tony-jaa",
+    "name": "Tony Jaa",
+    "kind": "irl",
+    "knownFor": "Martial artist & actor (Ong-Bak)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-cut",
+      "crew-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131113",
+    "hairNote": "The close-shaved head he wore as Ting in Ong-Bak — zero maintenance, maximum intensity.",
+    "vibes": [
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "athleisure",
+      "workwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Tony_Jaa_2005.jpg",
+    "imageCredit": {
+      "author": "Colin Geddes",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tony_Jaa_2005.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Tony_Jaa"
+  },
+  {
+    "id": "kyary-pamyu-pamyu",
+    "name": "Kyary Pamyu Pamyu",
+    "kind": "irl",
+    "knownFor": "Harajuku pop singer (\"PonPonPon\")",
+    "country": "Japan",
+    "gender": "female",
+    "hairstyles": [
+      "blunt-bangs",
+      "long-layers",
+      "twin-tails"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#F2B6C6",
+    "hairNote": "Candy-coloured long hair, heavy blunt bangs and oversized bows — pure Harajuku kawaii.",
+    "vibes": [
+      "cute",
+      "artsy",
+      "bold"
+    ],
+    "fashion": [
+      "harajuku",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Kyary_Pamyu_Pamyu_20120707_Japan_Expo_01.jpg/500px-Kyary_Pamyu_Pamyu_20120707_Japan_Expo_01.jpg",
+    "imageCredit": {
+      "author": "Georges Seguin (Okki)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyary_Pamyu_Pamyu_20120707_Japan_Expo_01.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Kyary_Pamyu_Pamyu"
+  },
+  {
+    "id": "ayumi-hamasaki",
+    "name": "Ayumi Hamasaki",
+    "kind": "irl",
+    "knownFor": "J-pop singer, Y2K gyaru icon",
+    "country": "Japan",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "y2k-flip",
+      "side-swept-bangs"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D8B160",
+    "hairNote": "Long, bleached-blonde layers with flicked ends and side-swept bangs — peak Y2K gyaru glam.",
+    "vibes": [
+      "idol",
+      "bold",
+      "retro"
+    ],
+    "fashion": [
+      "y2k",
+      "harajuku"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Ayumi_Hamasaki_%E6%B5%9C%E5%B4%8E%E3%81%82%E3%82%86%E3%81%BF_%282024%29.png/500px-Ayumi_Hamasaki_%E6%B5%9C%E5%B4%8E%E3%81%82%E3%82%86%E3%81%BF_%282024%29.png",
+    "imageCredit": {
+      "author": "噓噓",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayumi_Hamasaki_%E6%B5%9C%E5%B4%8E%E3%81%82%E3%82%86%E3%81%BF_%282024%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ayumi_Hamasaki"
+  },
+  {
+    "id": "namie-amuro",
+    "name": "Namie Amuro",
+    "kind": "irl",
+    "knownFor": "J-pop singer (1990s 'Amura' trend)",
+    "country": "Japan",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight"
+    ],
+    "hairColor": "caramel",
+    "hairHex": "#A8713F",
+    "hairNote": "Long, straight caramel-brown hair with face-framing layers — the 1990s 'Amura' look a generation copied.",
+    "vibes": [
+      "retro",
+      "cool",
+      "idol"
+    ],
+    "fashion": [
+      "y2k",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/25th_Anniversary_Namie_Amuro_Live.jpg/500px-25th_Anniversary_Namie_Amuro_Live.jpg",
+    "imageCredit": {
+      "author": "Avex Group Holdings, Inc.",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:25th_Anniversary_Namie_Amuro_Live.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Namie_Amuro"
+  },
+  {
+    "id": "yoshiki",
+    "name": "Yoshiki",
+    "kind": "irl",
+    "knownFor": "X Japan drummer & pianist",
+    "country": "Japan",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "visual-kei"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D6B46A",
+    "hairNote": "Long, feathered blonde layers with tons of volume — the original visual-kei rock-prince hair.",
+    "vibes": [
+      "gothic",
+      "bold",
+      "elegant"
+    ],
+    "fashion": [
+      "visual-kei",
+      "gothic"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Yoshiki_at_Hollywood_TCL_Theatre_on_January_9%2C_2024.png/500px-Yoshiki_at_Hollywood_TCL_Theatre_on_January_9%2C_2024.png",
+    "imageCredit": {
+      "author": "Jimmy Pepe",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yoshiki_at_Hollywood_TCL_Theatre_on_January_9%2C_2024.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Yoshiki_(musician)"
+  },
+  {
+    "id": "hyde",
+    "name": "Hyde",
+    "kind": "irl",
+    "knownFor": "L'Arc-en-Ciel / VAMPS vocalist",
+    "country": "Japan",
+    "gender": "male",
+    "hairstyles": [
+      "visual-kei",
+      "hair-over-eye",
+      "shag"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121014",
+    "hairNote": "Androgynous visual-kei layers, often shaggy and swept over one eye, in jet black or bold dyes.",
+    "vibes": [
+      "gothic",
+      "edgy",
+      "artsy"
+    ],
+    "fashion": [
+      "visual-kei",
+      "gothic",
+      "punk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Hyde_in_2013.jpg/500px-Hyde_in_2013.jpg",
+    "imageCredit": {
+      "author": "May S. Young from Metro NYC, United States",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyde_in_2013.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Hyde_(musician)"
+  },
+  {
+    "id": "takuya-kimura",
+    "name": "Takuya Kimura",
+    "kind": "irl",
+    "knownFor": "SMAP singer & actor (Long Vacation)",
+    "country": "Japan",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "middle-part-flow",
+      "curtain-hair"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A22",
+    "hairNote": "The 1990s 'Kimutaku' look: long centre-parted layers past the ears that set Japan's men's-hair trend.",
+    "vibes": [
+      "retro",
+      "cool",
+      "romantic"
+    ],
+    "fashion": [
+      "vintage",
+      "workwear",
+      "city-boy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Takuya_Kimura_January_2023.jpg/500px-Takuya_Kimura_January_2023.jpg",
+    "imageCredit": {
+      "author": "厚生労働省",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Takuya_Kimura_January_2023.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Takuya_Kimura"
+  },
+  {
+    "id": "yuzuru-hanyu",
+    "name": "Yuzuru Hanyu",
+    "kind": "irl",
+    "knownFor": "Olympic figure-skating champion",
+    "country": "Japan",
+    "gender": "male",
+    "hairstyles": [
+      "mushroom-cut",
+      "bowl-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141216",
+    "hairNote": "A rounded mushroom cut with a soft, full fringe — neat, light and elegant on the ice.",
+    "vibes": [
+      "elegant",
+      "cute",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg/500px-2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "David W. Carmichael",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Yuzuru_Hanyu"
+  },
+  {
+    "id": "naomi-osaka",
+    "name": "Naomi Osaka",
+    "kind": "irl",
+    "knownFor": "Tennis Grand Slam champion",
+    "country": "Japan",
+    "gender": "female",
+    "hairstyles": [
+      "box-braids",
+      "afro",
+      "high-ponytail"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#C8371F",
+    "hairNote": "Switches between voluminous natural curls and statement braids, often dyed fire-red, blonde or blue.",
+    "vibes": [
+      "bold",
+      "sporty",
+      "street"
+    ],
+    "fashion": [
+      "athleisure",
+      "streetwear",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg/500px-Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Naomi_Osaka"
+  },
+  {
+    "id": "fujii-kaze",
+    "name": "Fujii Kaze",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter (\"Shinunoga E-Wa\")",
+    "country": "Japan",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "middle-part-flow",
+      "man-bun"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#33251F",
+    "hairNote": "Shoulder-length, centre-parted hair worn loose or tied back — relaxed, soulful and free-spirited.",
+    "vibes": [
+      "natural",
+      "artsy",
+      "romantic"
+    ],
+    "fashion": [
+      "bohemian",
+      "minimalist",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Fujii_Kaze_performing_during_Best_Of_Fujii_Kaze_2020-2024_Asia_Tour_in_Axiata_Arena_Kuala_Lumpur_%28cropped%29_%282%29.jpg/500px-Fujii_Kaze_performing_during_Best_Of_Fujii_Kaze_2020-2024_Asia_Tour_in_Axiata_Arena_Kuala_Lumpur_%28cropped%29_%282%29.jpg",
+    "imageCredit": {
+      "author": "KazeQal",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fujii_Kaze_performing_during_Best_Of_Fujii_Kaze_2020-2024_Asia_Tour_in_Axiata_Arena_Kuala_Lumpur_%28cropped%29_%282%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Fujii_Kaze"
+  },
+  {
+    "id": "kenshi-yonezu",
+    "name": "Kenshi Yonezu",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter (\"Lemon\", \"KICK BACK\")",
+    "country": "Japan",
+    "gender": "male",
+    "hairstyles": [
+      "hair-over-eye",
+      "shag",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131114",
+    "hairNote": "Shaggy layers with a long fringe that falls over his eyes — mysterious and artsy.",
+    "vibes": [
+      "artsy",
+      "cool",
+      "gothic"
+    ],
+    "fashion": [
+      "minimalist",
+      "dark-academia"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Kenshi_Yonezu"
+  },
+  {
+    "id": "faye-wong",
+    "name": "Faye Wong",
+    "kind": "irl",
+    "knownFor": "Singer & actress (Chungking Express)",
+    "country": "China",
+    "gender": "female",
+    "hairstyles": [
+      "pixie-cut",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "The boyish, choppy pixie from Chungking Express — messy, light and effortlessly cool.",
+    "vibes": [
+      "artsy",
+      "cool",
+      "natural"
+    ],
+    "fashion": [
+      "minimalist",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Faye_Wong_%28cropped%29.jpg/500px-Faye_Wong_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Brandon Lim",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Faye_Wong_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Faye_Wong"
+  },
+  {
+    "id": "bruce-lee",
+    "name": "Bruce Lee",
+    "kind": "irl",
+    "knownFor": "Martial artist & actor",
+    "country": "Hong Kong",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "side-part"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121012",
+    "hairNote": "Thick, jet-black hair with a heavy side-swept fringe and sideburns — 1970s action-star cool.",
+    "vibes": [
+      "sporty",
+      "cool",
+      "retro"
+    ],
+    "fashion": [
+      "athleisure",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg/500px-Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg",
+    "imageCredit": {
+      "author": "National General Pictures (original photo); uploaded by User:999real, cropped by User:Wabbuh",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Bruce_Lee"
+  },
+  {
+    "id": "karina-aespa",
+    "name": "Karina",
+    "kind": "irl",
+    "knownFor": "aespa leader & rapper",
+    "country": "South Korea",
+    "gender": "female",
+    "hairstyles": [
+      "sleek-straight",
+      "blunt-bangs",
+      "hime-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121116",
+    "hairNote": "Long, sleek black hair with blunt bangs — a futuristic 'cyber-goddess' finish.",
+    "vibes": [
+      "cyber",
+      "cool",
+      "idol"
+    ],
+    "fashion": [
+      "techwear",
+      "k-fashion",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Karina_at_Gimpo_Airport_on_April_22%2C_2026_03.png/500px-Karina_at_Gimpo_Airport_on_April_22%2C_2026_03.png",
+    "imageCredit": {
+      "author": "티비텐 TV10",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Karina_at_Gimpo_Airport_on_April_22%2C_2026_03.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Karina_(South_Korean_singer)"
+  },
+  {
+    "id": "amber-liu",
+    "name": "Amber Liu",
+    "kind": "irl",
+    "knownFor": "f(x) rapper & singer",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "undercut",
+      "textured-crop"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#241D1D",
+    "hairNote": "A short, androgynous undercut with a swept fringe — tomboy style that broke the K-pop mould.",
+    "vibes": [
+      "sporty",
+      "cool",
+      "street"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Amber_Liu_in_March_2024.jpg/500px-Amber_Liu_in_March_2024.jpg",
+    "imageCredit": {
+      "author": "Airing Your Dirty Laundry",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amber_Liu_in_March_2024.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Amber_Liu_(singer)"
+  },
+  {
+    "id": "bambam",
+    "name": "BamBam",
+    "kind": "irl",
+    "knownFor": "GOT7 rapper & solo artist",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "two-block",
+      "curtain-hair",
+      "textured-crop"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#EDB3C4",
+    "hairNote": "Never shy with colour: fluffy two-block cuts dyed pink, silver, blonde and beyond.",
+    "vibes": [
+      "bold",
+      "idol",
+      "street"
+    ],
+    "fashion": [
+      "streetwear",
+      "k-fashion",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/BamBam_for_Samsonite_15th_anniversary%2C_10_March_2025_06.png/500px-BamBam_for_Samsonite_15th_anniversary%2C_10_March_2025_06.png",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BamBam_for_Samsonite_15th_anniversary%2C_10_March_2025_06.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/BamBam"
+  },
+  {
+    "id": "harry-styles",
+    "name": "Harry Styles",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "curly-fringe"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3423",
+    "hairNote": "Tousled medium curls with a soft fringe.",
+    "vibes": [
+      "retro",
+      "artsy"
+    ],
+    "fashion": [
+      "vintage",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/500px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Harry_Styles"
+  },
+  {
+    "id": "timothee-chalamet",
+    "name": "Timothée Chalamet",
+    "kind": "irl",
+    "knownFor": "Actor (Dune, Wonka)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "curly-fringe",
+      "curtain-hair"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A21",
+    "hairNote": "Tousled, chin-skimming brown waves with a messy middle part — undone French-boy cool.",
+    "vibes": [
+      "artsy",
+      "romantic",
+      "cool"
+    ],
+    "fashion": [
+      "avant-garde",
+      "smart-casual",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/500px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+  },
+  {
+    "id": "keanu-reeves",
+    "name": "Keanu Reeves",
+    "kind": "irl",
+    "knownFor": "Actor (The Matrix, John Wick)",
+    "country": "Canada",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "middle-part-flow"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2B211C",
+    "hairNote": "Shoulder-length dark hair, centre-parted and a little unkempt — John Wick cool.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "minimalist",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg/500px-Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg",
+    "imageCredit": {
+      "author": "Gabriel Hutchinson",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Keanu_Reeves"
+  },
+  {
+    "id": "jason-momoa",
+    "name": "Jason Momoa",
+    "kind": "irl",
+    "knownFor": "Actor (Aquaman, Dune)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "half-up-bun",
+      "man-bun"
+    ],
+    "hairColor": "mocha",
+    "hairHex": "#5C4033",
+    "hairNote": "Long, wavy, sun-lightened hair worn loose or in a half-up bun — a surfer-warrior mane.",
+    "vibes": [
+      "natural",
+      "bold",
+      "cool"
+    ],
+    "fashion": [
+      "workwear",
+      "bohemian"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Jason_Momoa_%2843055621224%29_%28cropped%29.jpg/500px-Jason_Momoa_%2843055621224%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Gage Skidmore from Peoria, AZ, United States of America",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jason_Momoa_%2843055621224%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jason_Momoa"
+  },
+  {
+    "id": "david-beckham",
+    "name": "David Beckham",
+    "kind": "irl",
+    "knownFor": "Footballer & style icon",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "faux-hawk",
+      "undercut",
+      "man-bun"
+    ],
+    "hairColor": "ash-brown",
+    "hairHex": "#6E5E50",
+    "hairNote": "Football's hair trendsetter: the 2002 faux-hawk, then buzz cuts, man buns and a polished undercut.",
+    "vibes": [
+      "sporty",
+      "cool",
+      "bold"
+    ],
+    "fashion": [
+      "smart-casual",
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg/500px-David_Beckham_UNICEF_%28cropped2%29.jpg",
+    "imageCredit": {
+      "author": "Soccer Aid for Unicef",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_%28cropped2%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/David_Beckham"
+  },
+  {
+    "id": "leonardo-dicaprio",
+    "name": "Leonardo DiCaprio",
+    "kind": "irl",
+    "knownFor": "Actor (Titanic)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "curtain-hair",
+      "middle-part-flow"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#B8935A",
+    "hairNote": "The 1990s Titanic curtains — floppy, centre-parted dark-blonde hair that defined a decade of heartthrobs.",
+    "vibes": [
+      "romantic",
+      "retro"
+    ],
+    "fashion": [
+      "vintage",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg/500px-LeoPTABFI191125-28_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio"
+  },
+  {
+    "id": "idris-elba",
+    "name": "Idris Elba",
+    "kind": "irl",
+    "knownFor": "Actor (Luther)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-cut",
+      "crew-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141213",
+    "hairNote": "A close buzz with a neat beard — understated, grown-up and endlessly cool.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "smart-casual",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg/500px-Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Idris_Elba"
+  },
+  {
+    "id": "michael-b-jordan",
+    "name": "Michael B. Jordan",
+    "kind": "irl",
+    "knownFor": "Actor (Creed, Black Panther)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "taper-fade",
+      "waves-360",
+      "buzz-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131112",
+    "hairNote": "A tight crop with a clean taper fade and crisp lineup — athletic and polished.",
+    "vibes": [
+      "sporty",
+      "cool",
+      "street"
+    ],
+    "fashion": [
+      "athleisure",
+      "smart-casual",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Michael_B_Jordan_-_Sinners_%28cropped%29.jpg/500px-Michael_B_Jordan_-_Sinners_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_B_Jordan_-_Sinners_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Michael_B._Jordan"
+  },
+  {
+    "id": "bob-marley",
+    "name": "Bob Marley",
+    "kind": "irl",
+    "knownFor": "Reggae legend",
+    "country": "Jamaica",
+    "gender": "male",
+    "hairstyles": [
+      "locs"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2C2018",
+    "hairNote": "Long, free-falling locs — the most famous dreadlocks in music history, rooted in Rastafari.",
+    "vibes": [
+      "natural",
+      "retro",
+      "artsy"
+    ],
+    "fashion": [
+      "bohemian",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Marley_circa_1976_%28cropped%29.jpg/500px-Bob_Marley_circa_1976_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Not credited",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Bob_Marley"
+  },
+  {
+    "id": "jimi-hendrix",
+    "name": "Jimi Hendrix",
+    "kind": "irl",
+    "knownFor": "Rock guitar legend",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "afro",
+      "curly-shag"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151210",
+    "hairNote": "A big, free-form psychedelic afro, often tied with a headscarf — 1960s rock-god hair.",
+    "vibes": [
+      "retro",
+      "artsy",
+      "bold"
+    ],
+    "fashion": [
+      "vintage",
+      "bohemian"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Jimi_Hendrix_%281967%29_%28cropped%29.jpg/500px-Jimi_Hendrix_%281967%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Original photographer unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_%281967%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jimi_Hendrix"
+  },
+  {
+    "id": "allen-iverson",
+    "name": "Allen Iverson",
+    "kind": "irl",
+    "knownFor": "NBA legend",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "cornrows"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121011",
+    "hairNote": "Tight cornrows with a headband and arm sleeve — the look that brought hip-hop style to the NBA.",
+    "vibes": [
+      "street",
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Allen_Iverson_08_B.jpg/500px-Allen_Iverson_08_B.jpg",
+    "imageCredit": {
+      "author": "Keith Allison",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Allen_Iverson_08_B.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Allen_Iverson"
+  },
+  {
+    "id": "drake",
+    "name": "Drake",
+    "kind": "irl",
+    "knownFor": "Rapper & singer",
+    "country": "Canada",
+    "gender": "male",
+    "hairstyles": [
+      "waves-360",
+      "taper-fade",
+      "buzz-design"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121012",
+    "hairNote": "A short, brushed wave crop with a crisp lineup — and, famously, shaved-in heart designs.",
+    "vibes": [
+      "street",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "GabboT",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Drake_(musician)"
+  },
+  {
+    "id": "david-bowie",
+    "name": "David Bowie",
+    "kind": "irl",
+    "knownFor": "Musician (Ziggy Stardust)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "mullet",
+      "spiky-hair"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#C8401E",
+    "hairNote": "Ziggy Stardust's spiky fire-red mullet — glam-rock hair that still feels like it came from the future.",
+    "vibes": [
+      "bold",
+      "artsy",
+      "retro"
+    ],
+    "fashion": [
+      "avant-garde",
+      "vintage",
+      "punk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg",
+    "imageCredit": {
+      "author": "Adam Bielawski",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/David_Bowie"
+  },
+  {
+    "id": "kurt-cobain",
+    "name": "Kurt Cobain",
+    "kind": "irl",
+    "knownFor": "Nirvana frontman",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "surfer-hair",
+      "tousled-medium"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#C9A266",
+    "hairNote": "Shaggy, messy blond hair falling over his face — the definition of grunge.",
+    "vibes": [
+      "edgy",
+      "retro",
+      "artsy"
+    ],
+    "fashion": [
+      "grunge",
+      "vintage",
+      "punk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nirvana_around_1992_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "P.B. Rage from USA",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+  },
+  {
+    "id": "robert-smith",
+    "name": "Robert Smith",
+    "kind": "irl",
+    "knownFor": "The Cure frontman",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "spiky-hair",
+      "visual-kei"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#111013",
+    "hairNote": "Wildly teased, backcombed black hair with smudged red lipstick — goth's founding silhouette.",
+    "vibes": [
+      "gothic",
+      "artsy",
+      "edgy"
+    ],
+    "fashion": [
+      "gothic",
+      "punk",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Robert_Smith_%28musician%29_crop.jpg/500px-Robert_Smith_%28musician%29_crop.jpg",
+    "imageCredit": {
+      "author": "Bill Ebbesen",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Smith_%28musician%29_crop.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Robert_Smith_(musician)"
+  },
+  {
+    "id": "mr-t",
+    "name": "Mr. T",
+    "kind": "irl",
+    "knownFor": "Actor (The A-Team, Rocky III)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "mohawk"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121011",
+    "hairNote": "The legendary 'Mandinka' mohawk — a bold strip of hair on a shaved head (gold chains optional).",
+    "vibes": [
+      "bold",
+      "street",
+      "retro"
+    ],
+    "fashion": [
+      "streetwear",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Mr_T_by_Gage_Skidmore.jpg/500px-Mr_T_by_Gage_Skidmore.jpg",
+    "imageCredit": {
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mr_T_by_Gage_Skidmore.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Mr._T"
+  },
+  {
+    "id": "elvis-presley",
+    "name": "Elvis Presley",
+    "kind": "irl",
+    "knownFor": "The King of Rock and Roll",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "pompadour",
+      "slick-back",
+      "quiff"
+    ],
+    "hairColor": "blue-black",
+    "hairHex": "#1A1C2A",
+    "hairNote": "A glossy blue-black pompadour with long sideburns — the King's rock-and-roll crown.",
+    "vibes": [
+      "retro",
+      "bold",
+      "romantic"
+    ],
+    "fashion": [
+      "vintage",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/500px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+    "imageCredit": {
+      "author": "Metro-Goldwyn-Mayer, Inc.",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Elvis_Presley"
+  },
+  {
+    "id": "zayn-malik",
+    "name": "Zayn Malik",
+    "kind": "irl",
+    "knownFor": "Singer (ex-One Direction)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "quiff",
+      "undercut",
+      "buzz-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131113",
+    "hairNote": "The One Direction-era sky-high quiff over short sides — later traded for buzz cuts and bold colour.",
+    "vibes": [
+      "cool",
+      "edgy",
+      "romantic"
+    ],
+    "fashion": [
+      "streetwear",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Zayn_Wiki_%28cropped%29.jpg/500px-Zayn_Wiki_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "First Access Entertainment",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zayn_Wiki_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Zayn_Malik"
+  },
+  {
+    "id": "george-clooney",
+    "name": "George Clooney",
+    "kind": "irl",
+    "knownFor": "Actor & filmmaker (ER)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "caesar-cut",
+      "crew-cut",
+      "side-part"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#B9BCC0",
+    "hairNote": "The short, forward-brushed Caesar cut from ER — now a distinguished salt-and-pepper classic.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg/500px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:George_Clooney_Jay_Kelly-19_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/George_Clooney"
+  },
+  {
+    "id": "karl-lagerfeld",
+    "name": "Karl Lagerfeld",
+    "kind": "irl",
+    "knownFor": "Fashion designer (Chanel)",
+    "country": "Germany",
+    "gender": "male",
+    "hairstyles": [
+      "low-ponytail",
+      "slick-back"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#F2F2F0",
+    "hairNote": "A powdered-white, slicked-back low ponytail with dark shades — fashion's most recognisable silhouette.",
+    "vibes": [
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "old-money",
+      "avant-garde",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fendi_store_opening_-_Karl_Lagerfeld_%2814091153382%29_crop.jpg/500px-Fendi_store_opening_-_Karl_Lagerfeld_%2814091153382%29_crop.jpg",
+    "imageCredit": {
+      "author": "Christopher William Adach from Mexico",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fendi_store_opening_-_Karl_Lagerfeld_%2814091153382%29_crop.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Karl_Lagerfeld"
+  },
+  {
+    "id": "carlos-valderrama",
+    "name": "Carlos Valderrama",
+    "kind": "irl",
+    "knownFor": "Football legend",
+    "country": "Colombia",
+    "gender": "male",
+    "hairstyles": [
+      "afro",
+      "curly-shag"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D9B25E",
+    "hairNote": "A huge, golden-blonde curly mane — arguably the most famous hair in football history.",
+    "vibes": [
+      "bold",
+      "retro",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pibe_Valderrama_2022.jpg",
+    "imageCredit": {
+      "author": "Maritza Ariza Periodista",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pibe_Valderrama_2022.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Carlos_Valderrama"
+  },
+  {
+    "id": "lewis-hamilton",
+    "name": "Lewis Hamilton",
+    "kind": "irl",
+    "knownFor": "Formula One world champion",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "cornrows",
+      "box-braids",
+      "locs"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131112",
+    "hairNote": "Moves between cornrows, braids and locs — F1's most experimental and expressive hair.",
+    "vibes": [
+      "street",
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "streetwear",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/500px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Picture by Lauren Hurley / No 10 Downing Street",
+      "license": "OGL 3",
+      "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+  },
+  {
+    "id": "dev-patel",
+    "name": "Dev Patel",
+    "kind": "irl",
+    "knownFor": "Actor (Lion, Monkey Man)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "curly-shag",
+      "man-bun"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#1E1A1A",
+    "hairNote": "Long, loose wavy-curly hair swept back or tied up — the grown-out look that became his signature.",
+    "vibes": [
+      "natural",
+      "romantic",
+      "artsy"
+    ],
+    "fashion": [
+      "smart-casual",
+      "bohemian"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dev_Patel_%2829870651654%29.jpg/500px-Dev_Patel_%2829870651654%29.jpg",
+    "imageCredit": {
+      "author": "Gordon Correll",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dev_Patel_%2829870651654%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Dev_Patel"
+  },
+  {
+    "id": "zlatan-ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "kind": "irl",
+    "knownFor": "Football legend",
+    "country": "Sweden",
+    "gender": "male",
+    "hairstyles": [
+      "top-knot",
+      "man-bun",
+      "long-layers-masc"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A20",
+    "hairNote": "Long hair pulled into a tight samurai top knot — the footballer man-bun that launched a trend.",
+    "vibes": [
+      "cool",
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "athleisure",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Zlatan_Ibrahimovi%C4%87_nyc.jpg/500px-Zlatan_Ibrahimovi%C4%87_nyc.jpg",
+    "imageCredit": {
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+  },
+  {
+    "id": "mohamed-salah",
+    "name": "Mohamed Salah",
+    "kind": "irl",
+    "knownFor": "Footballer (Liverpool)",
+    "country": "Egypt",
+    "gender": "male",
+    "hairstyles": [
+      "afro",
+      "curly-shag"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#161211",
+    "hairNote": "Big, springy natural curls with a beard to match — a voluminous trademark on the pitch.",
+    "vibes": [
+      "sporty",
+      "natural"
+    ],
+    "fashion": [
+      "athleisure",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg/500px-Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Mohamed_Salah"
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "kind": "irl",
+    "knownFor": "Football legend",
+    "country": "Portugal",
+    "gender": "male",
+    "hairstyles": [
+      "skin-fade",
+      "textured-crop",
+      "hard-part-comb-over"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2E221C",
+    "hairNote": "A sharp, short fade with a styled textured top — always freshly cut, always match-ready.",
+    "vibes": [
+      "sporty",
+      "cool"
+    ],
+    "fashion": [
+      "athleisure",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/500px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+  },
+  {
+    "id": "bad-bunny",
+    "name": "Bad Bunny",
+    "kind": "irl",
+    "knownFor": "Rapper & singer",
+    "country": "Puerto Rico",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-cut",
+      "buzz-design",
+      "curly-top-fade"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#E5DCC5",
+    "hairNote": "Always experimenting: bleached buzz cuts, candy-coloured dye jobs and shaved-in designs.",
+    "vibes": [
+      "street",
+      "bold",
+      "artsy"
+    ],
+    "fashion": [
+      "streetwear",
+      "avant-garde",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/500px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Toglenn",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Bad_Bunny"
+  },
+  {
+    "id": "skrillex",
+    "name": "Skrillex",
+    "kind": "irl",
+    "knownFor": "DJ & producer",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "side-shave",
+      "hair-over-eye"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121013",
+    "hairNote": "Long, straight black hair on one side, shaved on the other — the 2010s dubstep half-shave.",
+    "vibes": [
+      "edgy",
+      "cyber",
+      "bold"
+    ],
+    "fashion": [
+      "e-style",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_%28cropped%29.jpg/500px-From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Carl Pocket",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:From_First_To_Last_-_Emo_Nite_2_-_PH_Carl_Pocket_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Skrillex"
+  },
+  {
+    "id": "ed-sheeran",
+    "name": "Ed Sheeran",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "messy-fringe"
+    ],
+    "hairColor": "ginger",
+    "hairHex": "#C8662C",
+    "hairNote": "A messy, short natural-ginger crop — down-to-earth and unmistakable.",
+    "vibes": [
+      "natural",
+      "artsy"
+    ],
+    "fashion": [
+      "streetwear",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Ed_Sheeran_2022_%283x4_crop%29.jpg/500px-Ed_Sheeran_2022_%283x4_crop%29.jpg",
+    "imageCredit": {
+      "author": "Number 10",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_%283x4_crop%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+  },
+  {
+    "id": "pete-wentz",
+    "name": "Pete Wentz",
+    "kind": "irl",
+    "knownFor": "Fall Out Boy bassist",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "emo-fringe",
+      "scene-hair"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121013",
+    "hairNote": "The mid-2000s emo blueprint: a long, straightened jet-black fringe swept over one eye with choppy layers, worn with heavy eyeliner.",
+    "vibes": [
+      "edgy",
+      "cool"
+    ],
+    "fashion": [
+      "e-style",
+      "punk",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Fall_Out_Boy-Rock_im_Park_2014-_by_2eight_3SC9578.jpg/500px-Fall_Out_Boy-Rock_im_Park_2014-_by_2eight_3SC9578.jpg",
+    "imageCredit": {
+      "author": "Stefan Brending (2eight)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fall_Out_Boy-Rock_im_Park_2014-_by_2eight_3SC9578.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Pete_Wentz"
+  },
+  {
+    "id": "cillian-murphy",
+    "name": "Cillian Murphy",
+    "kind": "irl",
+    "knownFor": "Actor (Peaky Blinders, Oppenheimer)",
+    "country": "Ireland",
+    "gender": "male",
+    "hairstyles": [
+      "disconnected-undercut",
+      "french-crop",
+      "side-part"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2C221D",
+    "hairNote": "Tommy Shelby's 'Peaky Blinders' cut: a longer top over sharply shaved, disconnected sides.",
+    "vibes": [
+      "cool",
+      "retro",
+      "elegant"
+    ],
+    "fashion": [
+      "vintage",
+      "workwear",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_%28cropped%29.jpg/500px-Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Netflix",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Cillian_Murphy"
+  },
+  {
+    "id": "john-f-kennedy",
+    "name": "John F. Kennedy",
+    "kind": "irl",
+    "knownFor": "US President, 1960s style icon",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "ivy-league",
+      "side-part"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3826",
+    "hairNote": "The original Ivy League: short tapered sides with a longer, side-parted, swept-over top.",
+    "vibes": [
+      "preppy",
+      "retro",
+      "elegant"
+    ],
+    "fashion": [
+      "preppy",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/500px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg",
+    "imageCredit": {
+      "author": "Cecil W. Stoughton",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+  },
+  {
+    "id": "angela-davis",
+    "name": "Angela Davis",
+    "kind": "irl",
+    "knownFor": "Activist & scholar",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "afro"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#17130F",
+    "hairNote": "The towering, perfectly rounded 1970s afro — a symbol of Black pride and protest.",
+    "vibes": [
+      "bold",
+      "retro",
+      "natural"
+    ],
+    "fashion": [
+      "vintage",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Angela_Davis%2C_1974_%28cropped%29.jpg/500px-Angela_Davis%2C_1974_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Philippe Halsman",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Angela_Davis%2C_1974_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Angela_Davis"
+  },
+  {
+    "id": "lupita-nyongo",
+    "name": "Lupita Nyong'o",
+    "kind": "irl",
+    "knownFor": "Actress (12 Years a Slave, Black Panther)",
+    "country": "Kenya",
+    "gender": "female",
+    "hairstyles": [
+      "tapered-afro",
+      "buzz-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141110",
+    "hairNote": "A close-cropped natural TWA that puts the focus on her face — red-carpet regal with zero fuss.",
+    "vibes": [
+      "elegant",
+      "natural",
+      "bold"
+    ],
+    "fashion": [
+      "avant-garde",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/LupitaNyongo-byPhilipRomano3.jpg/500px-LupitaNyongo-byPhilipRomano3.jpg",
+    "imageCredit": {
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:LupitaNyongo-byPhilipRomano3.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Lupita_Nyong'o"
+  },
+  {
+    "id": "solange-knowles",
+    "name": "Solange Knowles",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter & artist",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "afro",
+      "bantu-knots",
+      "box-braids"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2E2119",
+    "hairNote": "A celebrated natural afro she sculpts into Bantu knots, braids and art-piece updos.",
+    "vibes": [
+      "artsy",
+      "bold",
+      "natural"
+    ],
+    "fashion": [
+      "avant-garde",
+      "bohemian"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg/500px-Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Solange_Knowles"
+  },
+  {
+    "id": "alicia-keys",
+    "name": "Alicia Keys",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter & pianist",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "cornrows",
+      "fulani-braids",
+      "spiral-curls"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2F221B",
+    "hairNote": "Early-2000s cornrows threaded with beads — still a braid reference — and, later, free natural curls.",
+    "vibes": [
+      "natural",
+      "street",
+      "retro"
+    ],
+    "fashion": [
+      "bohemian",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Alicia_Keys_%282025%29.jpg/500px-Alicia_Keys_%282025%29.jpg",
+    "imageCredit": {
+      "author": "PhilipRomanoPhoto",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alicia_Keys_%282025%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Alicia_Keys"
+  },
+  {
+    "id": "sinead-oconnor",
+    "name": "Sinéad O'Connor",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter (\"Nothing Compares 2 U\")",
+    "country": "Ireland",
+    "gender": "female",
+    "hairstyles": [
+      "buzz-cut"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#2A2220",
+    "hairNote": "A defiantly shaved head — a statement of freedom that made the buzz cut iconic for women.",
+    "vibes": [
+      "edgy",
+      "bold",
+      "natural"
+    ],
+    "fashion": [
+      "minimalist",
+      "punk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Sinead_O%27Connor_%2814828633401%29_%28cropped%29.jpg/500px-Sinead_O%27Connor_%2814828633401%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Bryan Ledgard",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sinead_O%27Connor_%2814828633401%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Sin%C3%A9ad_O'Connor"
+  },
+  {
+    "id": "audrey-hepburn",
+    "name": "Audrey Hepburn",
+    "kind": "irl",
+    "knownFor": "Actress (Roman Holiday, Breakfast at Tiffany's)",
+    "country": "UK",
+    "gender": "female",
+    "hairstyles": [
+      "pixie-cut",
+      "french-twist",
+      "elegant-updo"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2F2219",
+    "hairNote": "Roman Holiday's gamine pixie with baby bangs — and the polished Breakfast at Tiffany's updo.",
+    "vibes": [
+      "elegant",
+      "retro",
+      "preppy"
+    ],
+    "fashion": [
+      "old-money",
+      "vintage",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/AudreyKHepburn.jpg/500px-AudreyKHepburn.jpg",
+    "imageCredit": {
+      "author": "Bud Fraker (1916-2002) [1]",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:AudreyKHepburn.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Audrey_Hepburn"
+  },
+  {
+    "id": "louise-brooks",
+    "name": "Louise Brooks",
+    "kind": "irl",
+    "knownFor": "1920s silent-film star",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "blunt-bob",
+      "blunt-bangs"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121012",
+    "hairNote": "The razor-sharp 1920s black bob with blunt bangs — the original flapper helmet.",
+    "vibes": [
+      "retro",
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "vintage",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/LB_P703-178.jpg/500px-LB_P703-178.jpg",
+    "imageCredit": {
+      "author": "Unknown author",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:LB_P703-178.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Louise_Brooks"
+  },
+  {
+    "id": "victoria-beckham",
+    "name": "Victoria Beckham",
+    "kind": "irl",
+    "knownFor": "Fashion designer (ex-Spice Girls)",
+    "country": "UK",
+    "gender": "female",
+    "hairstyles": [
+      "a-line-bob",
+      "asymmetric-bob",
+      "lob"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A281F",
+    "hairNote": "The 2007 'Pob': a sleek, sharply angled A-line bob copied in salons worldwide.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "minimalist",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/VictoriaBeckham2018-2-Crop.jpg/500px-VictoriaBeckham2018-2-Crop.jpg",
+    "imageCredit": {
+      "author": "Owl Bridge Media",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:VictoriaBeckham2018-2-Crop.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Victoria_Beckham"
+  },
+  {
+    "id": "miley-cyrus",
+    "name": "Miley Cyrus",
+    "kind": "irl",
+    "knownFor": "Singer & actress",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "mullet",
+      "pixie-cut",
+      "shag"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#ECE3CF",
+    "hairNote": "From a spiky platinum crop (2013) to a shaggy rock-star mullet (2020) — always loud.",
+    "vibes": [
+      "edgy",
+      "retro",
+      "bold"
+    ],
+    "fashion": [
+      "punk",
+      "vintage",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg/500px-Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raphael Pour-Hashemi",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Miley_Cyrus"
+  },
+  {
+    "id": "billie-eilish",
+    "name": "Billie Eilish",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "shag",
+      "wolf-cut",
+      "curtain-bangs"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121114",
+    "hairNote": "Shaggy, layered black hair with grown-out bangs — after a famous neon-green-roots era.",
+    "vibes": [
+      "edgy",
+      "artsy",
+      "street"
+    ],
+    "fashion": [
+      "streetwear",
+      "grunge",
+      "e-style"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/500px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Billie_Eilish"
+  },
+  {
+    "id": "grace-jones",
+    "name": "Grace Jones",
+    "kind": "irl",
+    "knownFor": "Singer, actress & model",
+    "country": "Jamaica",
+    "gender": "female",
+    "hairstyles": [
+      "high-top-fade",
+      "buzz-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121011",
+    "hairNote": "A sharp, geometric flat-top — androgynous, sculptural and still radical decades later.",
+    "vibes": [
+      "bold",
+      "edgy",
+      "artsy"
+    ],
+    "fashion": [
+      "avant-garde",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/GraceJonesCPBowl260724_%2824_of_129%29_%2853885124610%29_%28cropped%29.jpg/500px-GraceJonesCPBowl260724_%2824_of_129%29_%2853885124610%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GraceJonesCPBowl260724_%2824_of_129%29_%2853885124610%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Grace_Jones"
+  },
+  {
+    "id": "janet-jackson",
+    "name": "Janet Jackson",
+    "kind": "irl",
+    "knownFor": "Pop icon (Poetic Justice)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "box-braids",
+      "spiral-curls"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#1F1817",
+    "hairNote": "Waist-length box braids from Poetic Justice (1993) — one of pop culture's most copied braid looks.",
+    "vibes": [
+      "retro",
+      "street",
+      "romantic"
+    ],
+    "fashion": [
+      "vintage",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/JanetJacksonUnbreakableTourSanFran2015_%28cropped%29.jpg/500px-JanetJacksonUnbreakableTourSanFran2015_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Rich Esteban",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:JanetJacksonUnbreakableTourSanFran2015_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Janet_Jackson"
+  },
+  {
+    "id": "bjork",
+    "name": "Björk",
+    "kind": "irl",
+    "knownFor": "Singer & artist",
+    "country": "Iceland",
+    "gender": "female",
+    "hairstyles": [
+      "bantu-knots",
+      "space-buns"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A20",
+    "hairNote": "Playful rows of mini twisted knots from her early-'90s era — otherworldly and DIY.",
+    "vibes": [
+      "artsy",
+      "fantasy",
+      "bold"
+    ],
+    "fashion": [
+      "avant-garde",
+      "harajuku"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bjork_Orkestral_Paris_%28cropped%29.png/500px-Bjork_Orkestral_Paris_%28cropped%29.png",
+    "imageCredit": {
+      "author": "Frédéric Vicomte",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bjork_Orkestral_Paris_%28cropped%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rk"
+  },
+  {
+    "id": "beyonce",
+    "name": "Beyoncé",
+    "kind": "irl",
+    "knownFor": "Singer & performer",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "beach-waves",
+      "long-layers",
+      "hollywood-waves"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#C99A5B",
+    "hairNote": "Long, honey-blonde waves with tons of bounce — glossy, powerful 'wind-machine' hair.",
+    "vibes": [
+      "bold",
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "avant-garde",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/500px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+  },
+  {
+    "id": "jane-fonda",
+    "name": "Jane Fonda",
+    "kind": "irl",
+    "knownFor": "Actress & activist (Klute)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "shag",
+      "feathered-70s"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#4A3022",
+    "hairNote": "The choppy 'Klute' shag of 1971 — the original rock-and-roll layered cut.",
+    "vibes": [
+      "retro",
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "vintage",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Jane_Fonda_gaslit-65.jpg/500px-Jane_Fonda_gaslit-65.jpg",
+    "imageCredit": {
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jane_Fonda_gaslit-65.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jane_Fonda"
+  },
+  {
+    "id": "farrah-fawcett",
+    "name": "Farrah Fawcett",
+    "kind": "irl",
+    "knownFor": "Actress (Charlie's Angels)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "feathered-70s",
+      "shoulder-layers"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D9B46C",
+    "hairNote": "Big, feathered blonde layers flipped away from the face — the defining hair of the 1970s.",
+    "vibes": [
+      "retro",
+      "romantic",
+      "sporty"
+    ],
+    "fashion": [
+      "vintage",
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Farrah_Fawcett_1977.JPG/500px-Farrah_Fawcett_1977.JPG",
+    "imageCredit": {
+      "author": "ABC Television",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Farrah_Fawcett_1977.JPG"
+    },
+    "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett"
+  },
+  {
+    "id": "ariana-grande",
+    "name": "Ariana Grande",
+    "kind": "irl",
+    "knownFor": "Singer & actress (Wicked)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "high-ponytail",
+      "sleek-straight"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#4D3021",
+    "hairNote": "The sleek, sky-high ponytail — snatched, swingy and instantly recognisable.",
+    "vibes": [
+      "cute",
+      "romantic",
+      "bold"
+    ],
+    "fashion": [
+      "coquette",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg/500px-ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg",
+    "imageCredit": {
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ariana_Grande"
+  },
+  {
+    "id": "melanie-martinez",
+    "name": "Melanie Martinez",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter (Cry Baby)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "twin-tails",
+      "long-layers"
+    ],
+    "hairColor": "split-dye",
+    "hairHex": "#1A181B",
+    "hairNote": "Two-tone split dye — half black, half blonde (sometimes pink) — often worn in doll-like pigtails.",
+    "vibes": [
+      "cute",
+      "gothic",
+      "artsy"
+    ],
+    "fashion": [
+      "coquette",
+      "e-style",
+      "harajuku"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Melanie_Martinez_%28K-12%29.jpg/500px-Melanie_Martinez_%28K-12%29.jpg",
+    "imageCredit": {
+      "author": "Ale strwbrry (own work)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Melanie_Martinez_%28K-12%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Melanie_Martinez"
+  },
+  {
+    "id": "gwen-stefani",
+    "name": "Gwen Stefani",
+    "kind": "irl",
+    "knownFor": "No Doubt singer",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "space-buns",
+      "victory-rolls",
+      "hollywood-waves"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#F0E7D2",
+    "hairNote": "Platinum hair and red lips with '90s mini space buns, later pin-up victory rolls — ska-punk meets old Hollywood.",
+    "vibes": [
+      "retro",
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "vintage",
+      "punk",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_%28cropped%29_%28cropped%29.jpg/500px-Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_%28cropped%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Pete Souza",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_%28cropped%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Gwen_Stefani"
+  },
+  {
+    "id": "misty-copeland",
+    "name": "Misty Copeland",
+    "kind": "irl",
+    "knownFor": "Principal ballerina",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "ballerina-bun",
+      "chignon"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#221A18",
+    "hairNote": "The sleek, scraped-back ballerina bun — polished, strong and built to survive pirouettes.",
+    "vibes": [
+      "elegant",
+      "sporty",
+      "romantic"
+    ],
+    "fashion": [
+      "athleisure",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/MistyCopeland-byPhilipRomano.jpg/500px-MistyCopeland-byPhilipRomano.jpg",
+    "imageCredit": {
+      "author": "PhilipRomanoPhoto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MistyCopeland-byPhilipRomano.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Misty_Copeland"
+  },
+  {
+    "id": "grace-kelly",
+    "name": "Grace Kelly",
+    "kind": "irl",
+    "knownFor": "Actress & Princess of Monaco",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "chignon",
+      "french-twist",
+      "hollywood-waves"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#D2B27A",
+    "hairNote": "Soft blonde waves swept into a low chignon — the blueprint of quiet, old-money elegance.",
+    "vibes": [
+      "elegant",
+      "retro",
+      "preppy"
+    ],
+    "fashion": [
+      "old-money",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Grace_Kelly_1956_%28cropped%29.jpg/500px-Grace_Kelly_1956_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Los Angeles Times",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Kelly_1956_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Grace_Kelly"
+  },
+  {
+    "id": "amy-winehouse",
+    "name": "Amy Winehouse",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter (Back to Black)",
+    "country": "UK",
+    "gender": "female",
+    "hairstyles": [
+      "beehive",
+      "elegant-updo"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121012",
+    "hairNote": "A towering black beehive with winged liner — 1960s girl-group glamour turned rebellious.",
+    "vibes": [
+      "retro",
+      "edgy",
+      "bold"
+    ],
+    "fashion": [
+      "vintage",
+      "punk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/500px-Amy_Winehouse_f4962007_crop.jpg",
+    "imageCredit": {
+      "author": "Rama",
+      "license": "CC BY-SA 2.0 fr",
+      "source": "https://commons.wikimedia.org/wiki/File:Amy_Winehouse_f4962007_crop.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Amy_Winehouse"
+  },
+  {
+    "id": "brigitte-bardot",
+    "name": "Brigitte Bardot",
+    "kind": "irl",
+    "knownFor": "1960s film star",
+    "country": "France",
+    "gender": "female",
+    "hairstyles": [
+      "curtain-bangs",
+      "beehive"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#CFA867",
+    "hairNote": "Tousled bouffant volume with the original 'Bardot' curtain bangs — undone 1960s French glamour.",
+    "vibes": [
+      "retro",
+      "romantic",
+      "bold"
+    ],
+    "fashion": [
+      "vintage",
+      "coquette"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Reproduktion-_Filmschauspielerin_%28Bardot%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg/500px-Reproduktion-_Filmschauspielerin_%28Bardot%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg",
+    "imageCredit": {
+      "author": "Willy Pragher",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Reproduktion-_Filmschauspielerin_%28Bardot%29_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._036134b.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Brigitte_Bardot"
+  },
+  {
+    "id": "dita-von-teese",
+    "name": "Dita Von Teese",
+    "kind": "irl",
+    "knownFor": "Burlesque star",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "victory-rolls",
+      "finger-waves",
+      "hollywood-waves"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#111014",
+    "hairNote": "Jet-black 1940s pin curls and victory rolls set to perfection — modern burlesque glamour.",
+    "vibes": [
+      "retro",
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "vintage",
+      "coquette",
+      "gothic"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/AV0A1522_Dita_Von_Teese.jpg/500px-AV0A1522_Dita_Von_Teese.jpg",
+    "imageCredit": {
+      "author": "9EkieraM1",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:AV0A1522_Dita_Von_Teese.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Dita_Von_Teese"
+  },
+  {
+    "id": "bettie-page",
+    "name": "Bettie Page",
+    "kind": "irl",
+    "knownFor": "1950s pin-up model",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "bettie-bangs",
+      "hollywood-waves"
+    ],
+    "hairColor": "blue-black",
+    "hairHex": "#161827",
+    "hairNote": "Short, rounded 'Bettie bangs' with glossy blue-black waves — the pin-up look rockabillies still copy.",
+    "vibes": [
+      "retro",
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "vintage",
+      "coquette",
+      "punk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bettie_Page-2.jpg/500px-Bettie_Page-2.jpg",
+    "imageCredit": {
+      "author": "CMG Worldwide (derivative work: Jan Arkesteijn)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bettie_Page-2.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Bettie_Page"
+  },
+  {
+    "id": "josephine-baker",
+    "name": "Josephine Baker",
+    "kind": "irl",
+    "knownFor": "Jazz Age entertainer",
+    "country": "France",
+    "gender": "female",
+    "hairstyles": [
+      "finger-waves",
+      "slick-back",
+      "pixie-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#100E10",
+    "hairNote": "Glossy, sculpted 1920s waves and kiss curls set close to the head — Jazz Age glamour.",
+    "vibes": [
+      "retro",
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "vintage",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Baker_Harcourt_1940_2.jpg/500px-Baker_Harcourt_1940_2.jpg",
+    "imageCredit": {
+      "author": "Studio Harcourt",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Baker_Harcourt_1940_2.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Josephine_Baker"
+  },
+  {
+    "id": "veronica-lake",
+    "name": "Veronica Lake",
+    "kind": "irl",
+    "knownFor": "1940s film star",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "hair-over-eye",
+      "hollywood-waves"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#D7B675",
+    "hairNote": "Long, glossy peekaboo waves falling over one eye — the 1940s look that inspired endless imitations.",
+    "vibes": [
+      "retro",
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "vintage",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Veronica_Lake_still_2.jpg/500px-Veronica_Lake_still_2.jpg",
+    "imageCredit": {
+      "author": "Unknown author",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Veronica_Lake_still_2.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Veronica_Lake"
+  },
+  {
+    "id": "cher",
+    "name": "Cher",
+    "kind": "irl",
+    "knownFor": "Singer & actress",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "blunt-bangs",
+      "sleek-straight"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121012",
+    "hairNote": "Poker-straight, jet-black hair down to the waist with a heavy fringe — 1970s boho glamour.",
+    "vibes": [
+      "bold",
+      "retro",
+      "elegant"
+    ],
+    "fashion": [
+      "bohemian",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cher_in_2019_cropped.jpg/500px-Cher_in_2019_cropped.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cher_in_2019_cropped.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Cher"
+  },
+  {
+    "id": "gisele-bundchen",
+    "name": "Gisele Bündchen",
+    "kind": "irl",
+    "knownFor": "Supermodel",
+    "country": "Brazil",
+    "gender": "female",
+    "hairstyles": [
+      "beach-waves",
+      "long-layers"
+    ],
+    "hairColor": "caramel",
+    "hairHex": "#B8864F",
+    "hairNote": "Long, sun-kissed beach waves with face-framing layers — the definitive supermodel blowout.",
+    "vibes": [
+      "natural",
+      "romantic",
+      "elegant"
+    ],
+    "fashion": [
+      "bohemian",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Gisele_Bundchen2.jpg/500px-Gisele_Bundchen2.jpg",
+    "imageCredit": {
+      "author": "Tiago Chediak",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gisele_Bundchen2.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Gisele_B%C3%BCndchen"
+  },
+  {
+    "id": "avril-lavigne",
+    "name": "Avril Lavigne",
+    "kind": "irl",
+    "knownFor": "Pop-punk singer",
+    "country": "Canada",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "side-swept-bangs"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#C9B98F",
+    "hairNote": "Long, straight blonde hair with side-swept bangs and black or pink streaks — 2000s pop-punk.",
+    "vibes": [
+      "edgy",
+      "street"
+    ],
+    "fashion": [
+      "punk",
+      "grunge",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Glaston2024_2806_300624_%28129_of_173%29_%28cropped%29.jpg/500px-Glaston2024_2806_300624_%28129_of_173%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Glaston2024_2806_300624_%28129_of_173%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Avril_Lavigne"
+  },
+  {
+    "id": "hayley-williams",
+    "name": "Hayley Williams",
+    "kind": "irl",
+    "knownFor": "Paramore singer",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "side-swept-bangs",
+      "scene-hair",
+      "long-layers"
+    ],
+    "hairColor": "tangerine",
+    "hairHex": "#F07A2A",
+    "hairNote": "Bright tangerine hair with a choppy side-swept fringe — Paramore-era pop-punk at its boldest.",
+    "vibes": [
+      "edgy",
+      "bold"
+    ],
+    "fashion": [
+      "punk",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Hayley_Williams_Ego_Nite_Woburn_MA_%28cropped%29.png/500px-Hayley_Williams_Ego_Nite_Woburn_MA_%28cropped%29.png",
+    "imageCredit": {
+      "author": "Riverparsons",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hayley_Williams_Ego_Nite_Woburn_MA_%28cropped%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Hayley_Williams"
+  },
+  {
+    "id": "rihanna",
+    "name": "Rihanna",
+    "kind": "irl",
+    "knownFor": "Singer & Fenty founder",
+    "country": "Barbados",
+    "gender": "female",
+    "hairstyles": [
+      "asymmetric-bob",
+      "pixie-cut",
+      "spiral-curls"
+    ],
+    "hairColor": "cherry-red",
+    "hairHex": "#A4152B",
+    "hairNote": "Pop's great shape-shifter: the sharp 'Umbrella' asymmetric bob, then cherry-red curls in the 'Loud' era.",
+    "vibes": [
+      "bold",
+      "edgy",
+      "street"
+    ],
+    "fashion": [
+      "streetwear",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Rihanna_Fenty_2018.png/500px-Rihanna_Fenty_2018.png",
+    "imageCredit": {
+      "author": "SIGMA",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Rihanna"
+  },
+  {
+    "id": "audrey-tautou",
+    "name": "Audrey Tautou",
+    "kind": "irl",
+    "knownFor": "Actress (Amélie)",
+    "country": "France",
+    "gender": "female",
+    "hairstyles": [
+      "french-bob",
+      "blunt-bangs"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#1C1716",
+    "hairNote": "Amélie's gamine French bob with short, blunt bangs — quirky Parisian charm.",
+    "vibes": [
+      "cute",
+      "artsy",
+      "retro"
+    ],
+    "fashion": [
+      "vintage",
+      "preppy"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Audrey_Tautou_Berlin_2015.jpg/500px-Audrey_Tautou_Berlin_2015.jpg",
+    "imageCredit": {
+      "author": "Siebbi",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Audrey_Tautou_Berlin_2015.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Audrey_Tautou"
+  },
+  {
+    "id": "shakira",
+    "name": "Shakira",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter",
+    "country": "Colombia",
+    "gender": "female",
+    "hairstyles": [
+      "spiral-curls",
+      "curly-shag",
+      "long-layers"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#C8A065",
+    "hairNote": "Long, voluminous honey-blonde curls made for dancing — 2000s Latin pop at its most iconic.",
+    "vibes": [
+      "bold",
+      "natural",
+      "romantic"
+    ],
+    "fashion": [
+      "bohemian",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg",
+    "imageCredit": {
+      "author": "Junta de Andalucía",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Shakira"
+  },
+  {
+    "id": "florence-welch",
+    "name": "Florence Welch",
+    "kind": "irl",
+    "knownFor": "Florence + the Machine singer",
+    "country": "UK",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "beach-waves"
+    ],
+    "hairColor": "copper",
+    "hairHex": "#B5562A",
+    "hairNote": "Long, flowing copper-red waves — ethereal, witchy and very Pre-Raphaelite.",
+    "vibes": [
+      "romantic",
+      "fantasy",
+      "artsy"
+    ],
+    "fashion": [
+      "bohemian",
+      "vintage",
+      "cottagecore"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/FlorenceRAHProms110924_%2868_of_76%29_%2853989416201%29_%28cropped%29.jpg/500px-FlorenceRAHProms110924_%2868_of_76%29_%2853989416201%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:FlorenceRAHProms110924_%2868_of_76%29_%2853989416201%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Florence_Welch"
+  },
+  {
+    "id": "jamie-lee-curtis",
+    "name": "Jamie Lee Curtis",
+    "kind": "irl",
+    "knownFor": "Actress (Halloween)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "pixie-cut",
+      "textured-crop"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#C8CBCF",
+    "hairNote": "A short, spiky silver pixie — proof that grey hair can look sharp and modern.",
+    "vibes": [
+      "natural",
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/2025_Jamie_Lee_Curtis_%28cropped%29.jpg/500px-2025_Jamie_Lee_Curtis_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Gabriel Hutchinson",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Jamie_Lee_Curtis_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jamie_Lee_Curtis"
+  },
+  {
+    "id": "pink-singer",
+    "name": "P!nk",
+    "kind": "irl",
+    "knownFor": "Pop-rock singer",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "pixie-cut",
+      "spiky-hair",
+      "faux-hawk"
+    ],
+    "hairColor": "hot-pink",
+    "hairHex": "#FF4FA3",
+    "hairNote": "Her 2000 debut look was a spiky hot-pink crop, later swapped for a platinum faux-hawk pixie.",
+    "vibes": [
+      "edgy",
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "punk",
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/PinkSpurs160624_%2833_of_156%29_%28cropped%29.jpg/500px-PinkSpurs160624_%2833_of_156%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:PinkSpurs160624_%2833_of_156%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Pink_(singer)"
+  },
+  {
+    "id": "kelly-osbourne",
+    "name": "Kelly Osbourne",
+    "kind": "irl",
+    "knownFor": "TV personality",
+    "country": "UK",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "lob"
+    ],
+    "hairColor": "lavender",
+    "hairHex": "#C3A8E0",
+    "hairNote": "A pastel-lavender bob she made her signature years before lilac hair went mainstream.",
+    "vibes": [
+      "bold",
+      "retro",
+      "romantic"
+    ],
+    "fashion": [
+      "vintage",
+      "coquette"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Australias_got_Talent_Judges_%2825625771952%29_%28cropped%29.jpg/500px-Australias_got_Talent_Judges_%2825625771952%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Eva Rinaldi from Sydney Australia",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Australias_got_Talent_Judges_%2825625771952%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Kelly_Osbourne"
+  },
+  {
+    "id": "nicki-minaj",
+    "name": "Nicki Minaj",
+    "kind": "irl",
+    "knownFor": "Rapper (Pink Friday)",
+    "country": "Trinidad and Tobago",
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "blunt-bangs",
+      "sleek-straight"
+    ],
+    "hairColor": "hot-pink",
+    "hairHex": "#FF5FAE",
+    "hairNote": "Waist-length wigs with blunt bangs in hot pink and every neon shade — her 'Harajuku Barbie' era.",
+    "vibes": [
+      "bold",
+      "cute",
+      "street"
+    ],
+    "fashion": [
+      "y2k",
+      "streetwear",
+      "harajuku"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Nicki_Minaj_2025_%283x4_cropped%29.jpg/500px-Nicki_Minaj_2025_%283x4_cropped%29.jpg",
+    "imageCredit": {
+      "author": "Gage Skidmore from Surprise, AZ, United States of America",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicki_Minaj_2025_%283x4_cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Nicki_Minaj"
+  },
+  {
+    "id": "deepika-padukone",
+    "name": "Deepika Padukone",
+    "kind": "irl",
+    "knownFor": "Actress (Padmaavat, Pathaan)",
+    "country": "India",
+    "gender": "female",
+    "hairstyles": [
+      "sleek-straight",
+      "long-layers",
+      "chignon"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141113",
+    "hairNote": "Sleek, glossy black hair worn long and straight or in a polished low bun.",
+    "vibes": [
+      "elegant",
+      "natural"
+    ],
+    "fashion": [
+      "old-money",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Deepika_Padukone_2025_%281%29.png/500px-Deepika_Padukone_2025_%281%29.png",
+    "imageCredit": {
+      "author": "Narendra Modi",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Deepika_Padukone_2025_%281%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Deepika_Padukone"
+  },
+  {
+    "id": "chappell-roan",
+    "name": "Chappell Roan",
+    "kind": "irl",
+    "knownFor": "Singer-songwriter (\"Good Luck, Babe!\")",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "spiral-curls",
+      "curly-shag"
+    ],
+    "hairColor": "ginger",
+    "hairHex": "#C65A28",
+    "hairNote": "Big, bouncy ginger-red curls with full volume — drag-inspired pop glam.",
+    "vibes": [
+      "bold",
+      "artsy",
+      "retro"
+    ],
+    "fashion": [
+      "avant-garde",
+      "vintage",
+      "coquette"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/ChappellRoanRockES200825-198_%28cropped%29.jpg/500px-ChappellRoanRockES200825-198_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ChappellRoanRockES200825-198_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Chappell_Roan"
+  },
+  {
+    "id": "sabrina-carpenter",
+    "name": "Sabrina Carpenter",
+    "kind": "irl",
+    "knownFor": "Singer (\"Espresso\")",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "curtain-bangs",
+      "long-layers",
+      "hollywood-waves"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E2C98F",
+    "hairNote": "A big, bouncy blonde blowout with fluffy curtain bangs — a 1960s bombshell remix.",
+    "vibes": [
+      "cute",
+      "retro",
+      "romantic"
+    ],
+    "fashion": [
+      "coquette",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg/500px-Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Sabrina_Carpenter"
+  },
+  {
+    "id": "ice-spice",
+    "name": "Ice Spice",
+    "kind": "irl",
+    "knownFor": "Rapper (\"Munch\")",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "afro",
+      "curly-shag",
+      "spiral-curls"
+    ],
+    "hairColor": "ginger",
+    "hairHex": "#D2692F",
+    "hairNote": "A voluminous ginger-orange curly 'fro — her instantly recognisable signature.",
+    "vibes": [
+      "street",
+      "bold",
+      "cute"
+    ],
+    "fashion": [
+      "streetwear",
+      "y2k"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Ice_Spice_at_Vetements_SS26_%28cropped%29.jpg/500px-Ice_Spice_at_Vetements_SS26_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Tristanstlws",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ice_Spice_at_Vetements_SS26_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ice_Spice"
+  },
+  {
+    "id": "tina-turner",
+    "name": "Tina Turner",
+    "kind": "irl",
+    "knownFor": "Queen of Rock 'n' Roll",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "shag",
+      "spiky-hair",
+      "feathered-70s"
+    ],
+    "hairColor": "caramel",
+    "hairHex": "#B07A45",
+    "hairNote": "Big, spiky, teased 1980s shag — pure rock-and-roll energy.",
+    "vibes": [
+      "bold",
+      "retro",
+      "edgy"
+    ],
+    "fashion": [
+      "vintage",
+      "punk"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Tina_Turner_Breaks_All_the_Rules.png/500px-Tina_Turner_Breaks_All_the_Rules.png",
+    "imageCredit": {
+      "author": "HBO",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Tina_Turner_Breaks_All_the_Rules.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Tina_Turner"
+  },
+  {
+    "id": "whoopi-goldberg",
+    "name": "Whoopi Goldberg",
+    "kind": "irl",
+    "knownFor": "Actress & comedian (Sister Act)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "locs"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#221A18",
+    "hairNote": "Shoulder-length locs, often tied back — a signature she has worn for decades.",
+    "vibes": [
+      "natural",
+      "bold"
+    ],
+    "fashion": [
+      "bohemian",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/WhoopiGoldberg-byPhilipRomano2.jpg/500px-WhoopiGoldberg-byPhilipRomano2.jpg",
+    "imageCredit": {
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:WhoopiGoldberg-byPhilipRomano2.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Whoopi_Goldberg"
+  },
+  {
+    "id": "janelle-monae",
+    "name": "Janelle Monáe",
+    "kind": "irl",
+    "knownFor": "Singer & actor",
+    "country": "USA",
+    "gender": "nonbinary",
+    "hairstyles": [
+      "pompadour",
+      "afro"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121011",
+    "hairNote": "A towering, sculpted natural pompadour paired with sharp tuxedo tailoring — an early signature.",
+    "vibes": [
+      "bold",
+      "retro",
+      "artsy"
+    ],
+    "fashion": [
+      "smart-casual",
+      "avant-garde",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg/500px-Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Myles Kalus Anak Jihem",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Janelle_Mon%C3%A1e"
+  },
+  {
+    "id": "jonathan-van-ness",
+    "name": "Jonathan Van Ness",
+    "kind": "irl",
+    "knownFor": "Hairstylist & TV host (Queer Eye)",
+    "country": "USA",
+    "gender": "nonbinary",
+    "hairstyles": [
+      "long-layers-masc",
+      "half-up-bun",
+      "man-bun"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3B2A",
+    "hairNote": "Long, glossy, bouncy waves often twisted into a half-up bun — with a moustache to match.",
+    "vibes": [
+      "bold",
+      "romantic",
+      "artsy"
+    ],
+    "fashion": [
+      "bohemian",
+      "avant-garde"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Jonathan_Van_Ness%2C_2018-04.jpg/500px-Jonathan_Van_Ness%2C_2018-04.jpg",
+    "imageCredit": {
+      "author": "Cntrl+Alt+Delete",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jonathan_Van_Ness%2C_2018-04.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jonathan_Van_Ness"
+  },
+  {
+    "id": "lara-croft",
+    "name": "Lara Croft",
+    "kind": "fictional",
+    "knownFor": "Tomb Raider (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "braided-ponytail",
+      "low-ponytail"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3A26",
+    "hairNote": "A long, thick braid (or sleek ponytail) swinging behind her — built for tomb raids.",
+    "vibes": [
+      "sporty",
+      "bold",
+      "cool"
+    ],
+    "fashion": [
+      "workwear",
+      "athleisure"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Lara_Croft"
+  },
+  {
+    "id": "geralt-of-rivia",
+    "name": "Geralt of Rivia",
+    "kind": "fictional",
+    "knownFor": "The Witcher (games, books & series)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "low-ponytail",
+      "long-layers-masc",
+      "half-up-bun"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#E9E9EC",
+    "hairNote": "Long white hair tied back in a low ponytail or half-up knot — the monster hunter's mane.",
+    "vibes": [
+      "fantasy",
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "workwear",
+      "gothic"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Geralt_of_Rivia"
+  },
+  {
+    "id": "aloy",
+    "name": "Aloy",
+    "kind": "fictional",
+    "knownFor": "Horizon Zero Dawn (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "side-braid",
+      "fishtail-braid"
+    ],
+    "hairColor": "copper",
+    "hairHex": "#B4532A",
+    "hairNote": "A wild mane of copper-red waves threaded with small braids and beads — practical hunter hair.",
+    "vibes": [
+      "fantasy",
+      "sporty",
+      "natural"
+    ],
+    "fashion": [
+      "workwear",
+      "bohemian"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Aloy"
+  },
+  {
+    "id": "ellie-williams",
+    "name": "Ellie Williams",
+    "kind": "fictional",
+    "knownFor": "The Last of Us (game & series)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "low-ponytail",
+      "messy-bun"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5B3A28",
+    "hairNote": "Messy auburn-brown hair scraped back into a low ponytail, loose strands everywhere — survival-mode practical.",
+    "vibes": [
+      "natural",
+      "edgy",
+      "sporty"
+    ],
+    "fashion": [
+      "grunge",
+      "workwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Ellie_(The_Last_of_Us)"
+  },
+  {
+    "id": "cloud-strife",
+    "name": "Cloud Strife",
+    "kind": "fictional",
+    "knownFor": "Final Fantasy VII (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E0C068",
+    "hairNote": "Gravity-defying golden spikes — perhaps the most famous video-game hairstyle ever.",
+    "vibes": [
+      "cool",
+      "fantasy",
+      "edgy"
+    ],
+    "fashion": [
+      "techwear",
+      "workwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Cloud_Strife"
+  },
+  {
+    "id": "tifa-lockhart",
+    "name": "Tifa Lockhart",
+    "kind": "fictional",
+    "knownFor": "Final Fantasy VII (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "low-ponytail",
+      "side-swept-bangs"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141216",
+    "hairNote": "Waist-length black hair with long, choppy bangs, tied loosely at the very ends.",
+    "vibes": [
+      "sporty",
+      "cool",
+      "romantic"
+    ],
+    "fashion": [
+      "athleisure",
+      "streetwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Tifa_Lockhart"
+  },
+  {
+    "id": "aerith-gainsborough",
+    "name": "Aerith Gainsborough",
+    "kind": "fictional",
+    "knownFor": "Final Fantasy VII (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "braided-ponytail",
+      "curtain-bangs"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#6A4128",
+    "hairNote": "A long braid tied with a big pink ribbon, with soft curled strands framing her face.",
+    "vibes": [
+      "romantic",
+      "cute",
+      "fantasy"
+    ],
+    "fashion": [
+      "cottagecore",
+      "soft-aesthetic"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Aerith_Gainsborough"
+  },
+  {
+    "id": "jinx-arcane",
+    "name": "Jinx",
+    "kind": "fictional",
+    "knownFor": "Arcane / League of Legends",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "dutch-braids",
+      "twin-tails",
+      "blunt-bangs"
+    ],
+    "hairColor": "electric-blue",
+    "hairHex": "#3B7BE0",
+    "hairNote": "Two absurdly long blue braids and a choppy fringe — chaos you can wear.",
+    "vibes": [
+      "edgy",
+      "bold",
+      "cyber"
+    ],
+    "fashion": [
+      "punk",
+      "e-style"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Jinx_(League_of_Legends)"
+  },
+  {
+    "id": "vi-arcane",
+    "name": "Vi",
+    "kind": "fictional",
+    "knownFor": "Arcane / League of Legends",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "undercut",
+      "side-shave",
+      "textured-crop"
+    ],
+    "hairColor": "hot-pink",
+    "hairHex": "#E2588F",
+    "hairNote": "A short pink crop with one shaved side — scrappy, tough and street-brawler ready.",
+    "vibes": [
+      "edgy",
+      "street",
+      "bold"
+    ],
+    "fashion": [
+      "punk",
+      "streetwear",
+      "workwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Vi_(League_of_Legends)"
+  },
+  {
+    "id": "johnny-silverhand",
+    "name": "Johnny Silverhand",
+    "kind": "fictional",
+    "knownFor": "Cyberpunk 2077 (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "middle-part-flow"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121012",
+    "hairNote": "Long, straight black rocker hair with a moustache and aviators — rebel chrome cool.",
+    "vibes": [
+      "edgy",
+      "cyber",
+      "retro"
+    ],
+    "fashion": [
+      "punk",
+      "techwear",
+      "grunge"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077"
+  },
+  {
+    "id": "princess-zelda",
+    "name": "Princess Zelda",
+    "kind": "fictional",
+    "knownFor": "The Legend of Zelda (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "french-braid",
+      "bob-cut"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#DDB65E",
+    "hairNote": "Long golden hair with two fine braids framing her face — or the short, practical bob of Tears of the Kingdom.",
+    "vibes": [
+      "fantasy",
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "cottagecore",
+      "dark-academia"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Princess_Zelda"
+  },
+  {
+    "id": "link-zelda",
+    "name": "Link",
+    "kind": "fictional",
+    "knownFor": "The Legend of Zelda (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "half-up-bun",
+      "low-ponytail"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#C9A15C",
+    "hairNote": "Dirty-blond hair with long side bangs, tied back in a small ponytail — the Breath of the Wild look.",
+    "vibes": [
+      "fantasy",
+      "natural",
+      "sporty"
+    ],
+    "fashion": [
+      "workwear",
+      "cottagecore"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)"
+  },
+  {
+    "id": "2b-nier",
+    "name": "2B",
+    "kind": "fictional",
+    "knownFor": "NieR: Automata (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "blunt-bob"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#ECECEF",
+    "hairNote": "A sleek, silver-white bob with a short fringe under a black blindfold.",
+    "vibes": [
+      "gothic",
+      "cyber",
+      "cool"
+    ],
+    "fashion": [
+      "gothic",
+      "techwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/2B"
+  },
+  {
+    "id": "bayonetta",
+    "name": "Bayonetta",
+    "kind": "fictional",
+    "knownFor": "Bayonetta (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "beehive",
+      "elegant-updo",
+      "pixie-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#101014",
+    "hairNote": "A towering beehive made of her own magical hair — swapped for a short pixie in the sequel.",
+    "vibes": [
+      "gothic",
+      "bold",
+      "elegant"
+    ],
+    "fashion": [
+      "gothic",
+      "avant-garde"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Bayonetta_(character)"
+  },
+  {
+    "id": "jill-valentine",
+    "name": "Jill Valentine",
+    "kind": "fictional",
+    "knownFor": "Resident Evil (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "lob"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#4E3426",
+    "hairNote": "A practical chin-length brown bob, often under a beret — tactical and timeless.",
+    "vibes": [
+      "sporty",
+      "cool"
+    ],
+    "fashion": [
+      "workwear",
+      "athleisure"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Jill_Valentine"
+  },
+  {
+    "id": "ada-wong",
+    "name": "Ada Wong",
+    "kind": "fictional",
+    "knownFor": "Resident Evil (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "blunt-bob",
+      "bob-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#111013",
+    "hairNote": "A razor-sharp black bob with a sleek, glossy finish — spy-thriller chic.",
+    "vibes": [
+      "elegant",
+      "cool",
+      "bold"
+    ],
+    "fashion": [
+      "minimalist",
+      "old-money"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Ada_Wong"
+  },
+  {
+    "id": "leon-s-kennedy",
+    "name": "Leon S. Kennedy",
+    "kind": "fictional",
+    "knownFor": "Resident Evil (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "curtain-hair",
+      "hair-over-eye",
+      "middle-part-flow"
+    ],
+    "hairColor": "ash-brown",
+    "hairHex": "#8A6E52",
+    "hairNote": "A floppy, centre-parted curtain fringe that keeps falling over one eye — the heartthrob agent look.",
+    "vibes": [
+      "cool",
+      "romantic"
+    ],
+    "fashion": [
+      "workwear",
+      "smart-casual"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Leon_S._Kennedy"
+  },
+  {
+    "id": "chun-li",
+    "name": "Chun-Li",
+    "kind": "fictional",
+    "knownFor": "Street Fighter (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "space-buns"
+    ],
+    "hairColor": "soft-black",
+    "hairHex": "#2A1F1C",
+    "hairNote": "Twin 'ox-horn' buns wrapped in silk covers and ribbons — the original fighting-game odango.",
+    "vibes": [
+      "sporty",
+      "bold",
+      "cute"
+    ],
+    "fashion": [
+      "athleisure",
+      "streetwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Chun-Li"
+  },
+  {
+    "id": "cammy-white",
+    "name": "Cammy White",
+    "kind": "fictional",
+    "knownFor": "Street Fighter (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "dutch-braids",
+      "twin-tails"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#DDBB66",
+    "hairNote": "Two long, tight blonde braids — perfect for spinning kicks.",
+    "vibes": [
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "athleisure",
+      "techwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Cammy"
+  },
+  {
+    "id": "tracer-overwatch",
+    "name": "Tracer",
+    "kind": "fictional",
+    "knownFor": "Overwatch (game)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "pixie-cut",
+      "spiky-hair"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3523",
+    "hairNote": "A spiky, choppy brown pixie that sticks out in every direction — pure speed.",
+    "vibes": [
+      "sporty",
+      "cute",
+      "cyber"
+    ],
+    "fashion": [
+      "athleisure",
+      "techwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Tracer_(Overwatch)"
+  },
+  {
+    "id": "elsa-frozen",
+    "name": "Elsa",
+    "kind": "fictional",
+    "knownFor": "Frozen (Disney film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "side-braid",
+      "french-braid"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#EFE6D6",
+    "hairNote": "A loose platinum side braid swept over one shoulder, with a voluminous quiff on top.",
+    "vibes": [
+      "fantasy",
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "soft-aesthetic",
+      "avant-garde"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Elsa_(Frozen)"
+  },
+  {
+    "id": "merida-brave",
+    "name": "Merida",
+    "kind": "fictional",
+    "knownFor": "Brave (Pixar film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "spiral-curls",
+      "curly-shag"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#D2491F",
+    "hairNote": "An untamable cloud of fiery red ringlets — some of the curliest hair in animation.",
+    "vibes": [
+      "fantasy",
+      "bold",
+      "natural"
+    ],
+    "fashion": [
+      "cottagecore",
+      "bohemian"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Merida_(Brave)"
+  },
+  {
+    "id": "rapunzel-tangled",
+    "name": "Rapunzel",
+    "kind": "fictional",
+    "knownFor": "Tangled (Disney film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "french-braid",
+      "crown-braid"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E8C35E",
+    "hairNote": "Seventy feet of magic golden hair, braided with flowers — later chopped into a short brown pixie.",
+    "vibes": [
+      "fantasy",
+      "cute",
+      "romantic"
+    ],
+    "fashion": [
+      "cottagecore",
+      "soft-aesthetic"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Rapunzel_(Tangled)"
+  },
+  {
+    "id": "moana",
+    "name": "Moana",
+    "kind": "fictional",
+    "knownFor": "Moana (Disney film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "spiral-curls",
+      "long-layers"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#1A1412",
+    "hairNote": "Long, thick, wind-tossed black curls — ocean-voyager hair full of volume.",
+    "vibes": [
+      "natural",
+      "sporty",
+      "fantasy"
+    ],
+    "fashion": [
+      "bohemian"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Moana_(character)"
+  },
+  {
+    "id": "harley-quinn",
+    "name": "Harley Quinn",
+    "kind": "fictional",
+    "knownFor": "DC Comics & films",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "twin-tails",
+      "high-ponytail"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#EEE2CF",
+    "hairNote": "Platinum pigtails with candy-pink and blue dipped ends — chaotic cute.",
+    "vibes": [
+      "edgy",
+      "cute",
+      "bold"
+    ],
+    "fashion": [
+      "punk",
+      "e-style",
+      "y2k"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Harley_Quinn"
+  },
+  {
+    "id": "wednesday-addams",
+    "name": "Wednesday Addams",
+    "kind": "fictional",
+    "knownFor": "The Addams Family / Wednesday (TV)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "low-pigtails",
+      "blunt-bangs"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#111013",
+    "hairNote": "Two neat black plaits and a short blunt fringe — deadpan gothic perfection.",
+    "vibes": [
+      "gothic",
+      "artsy",
+      "preppy"
+    ],
+    "fashion": [
+      "gothic",
+      "dark-academia"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Wednesday_Addams"
+  },
+  {
+    "id": "edward-scissorhands",
+    "name": "Edward Scissorhands",
+    "kind": "fictional",
+    "knownFor": "Edward Scissorhands (film)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "shag"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#0F0E11",
+    "hairNote": "A wild, teased explosion of black hair — gentle goth chaos.",
+    "vibes": [
+      "gothic",
+      "artsy",
+      "fantasy"
+    ],
+    "fashion": [
+      "gothic",
+      "punk"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Edward_Scissorhands"
+  },
+  {
+    "id": "gwen-stacy-spider-verse",
+    "name": "Gwen Stacy (Spider-Gwen)",
+    "kind": "fictional",
+    "knownFor": "Spider-Man: Into the Spider-Verse (film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "side-shave",
+      "asymmetric-bob",
+      "choppy-bob"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#F0E3C2",
+    "hairNote": "A choppy blonde bob with an undercut on one side — punk-drummer energy.",
+    "vibes": [
+      "edgy",
+      "cool",
+      "artsy"
+    ],
+    "fashion": [
+      "punk",
+      "streetwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Spider-Woman_(Gwen_Stacy)"
+  },
+  {
+    "id": "miles-morales",
+    "name": "Miles Morales",
+    "kind": "fictional",
+    "knownFor": "Spider-Man: Into the Spider-Verse (film)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "curly-top-fade",
+      "taper-fade"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121012",
+    "hairNote": "A short curly top with a clean fade — Brooklyn-cool under the mask.",
+    "vibes": [
+      "street",
+      "sporty",
+      "artsy"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Miles_Morales"
+  },
+  {
+    "id": "daenerys-targaryen",
+    "name": "Daenerys Targaryen",
+    "kind": "fictional",
+    "knownFor": "Game of Thrones (TV & books)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "half-up",
+      "crown-braid",
+      "fishtail-braid"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#F1EBDD",
+    "hairNote": "Long platinum-silver hair woven into intricate half-up braids — each braid a victory.",
+    "vibes": [
+      "fantasy",
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "avant-garde",
+      "bohemian"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Daenerys_Targaryen"
+  },
+  {
+    "id": "leia-organa",
+    "name": "Leia Organa",
+    "kind": "fictional",
+    "knownFor": "Star Wars (film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "space-buns",
+      "crown-braid"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A281F",
+    "hairNote": "The iconic side 'cinnamon-bun' coils — later reinvented as a braided crown.",
+    "vibes": [
+      "fantasy",
+      "retro",
+      "bold"
+    ],
+    "fashion": [
+      "minimalist",
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Princess_Leia"
+  },
+  {
+    "id": "ramona-flowers",
+    "name": "Ramona Flowers",
+    "kind": "fictional",
+    "knownFor": "Scott Pilgrim (comics & film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "choppy-bob",
+      "bob-cut"
+    ],
+    "hairColor": "hot-pink",
+    "hairHex": "#F0559C",
+    "hairNote": "A choppy chin-length bob she re-dyes constantly — hot pink, electric blue, green.",
+    "vibes": [
+      "artsy",
+      "edgy",
+      "cute"
+    ],
+    "fashion": [
+      "grunge",
+      "y2k",
+      "punk"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/List_of_Scott_Pilgrim_characters"
+  },
+  {
+    "id": "princess-jasmine",
+    "name": "Jasmine",
+    "kind": "fictional",
+    "knownFor": "Aladdin (Disney film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "bubble-ponytail",
+      "waist-length"
+    ],
+    "hairColor": "blue-black",
+    "hairHex": "#1B1D30",
+    "hairNote": "A thick, waist-length black ponytail banded into bubbles — royal and playful.",
+    "vibes": [
+      "romantic",
+      "fantasy",
+      "elegant"
+    ],
+    "fashion": [
+      "bohemian",
+      "soft-aesthetic"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Jasmine_(Aladdin)"
+  },
+  {
+    "id": "marge-simpson",
+    "name": "Marge Simpson",
+    "kind": "fictional",
+    "knownFor": "The Simpsons (TV)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "beehive"
+    ],
+    "hairColor": "electric-blue",
+    "hairHex": "#2B5FD9",
+    "hairNote": "A towering blue beehive — the tallest, most iconic updo on TV.",
+    "vibes": [
+      "retro",
+      "bold",
+      "cute"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Marge_Simpson"
+  },
+  {
+    "id": "cruella-de-vil",
+    "name": "Cruella de Vil",
+    "kind": "fictional",
+    "knownFor": "101 Dalmatians",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "hollywood-waves"
+    ],
+    "hairColor": "split-dye",
+    "hairHex": "#161517",
+    "hairNote": "Dramatic half-black, half-white hair — the original split dye.",
+    "vibes": [
+      "bold",
+      "gothic",
+      "elegant"
+    ],
+    "fashion": [
+      "avant-garde",
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Cruella_de_Vil"
+  },
+  {
+    "id": "morticia-addams",
+    "name": "Morticia Addams",
+    "kind": "fictional",
+    "knownFor": "The Addams Family",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#0F0E12",
+    "hairNote": "Waist-length, poker-straight black hair with a centre part — eternal gothic elegance.",
+    "vibes": [
+      "gothic",
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "gothic",
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Morticia_Addams"
+  },
+  {
+    "id": "katniss-everdeen",
+    "name": "Katniss Everdeen",
+    "kind": "fictional",
+    "knownFor": "The Hunger Games (books & films)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "side-braid",
+      "french-braid"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A281E",
+    "hairNote": "The famous 'Katniss braid' — practical, rebellious and copied by a whole generation.",
+    "vibes": [
+      "sporty",
+      "natural",
+      "bold"
+    ],
+    "fashion": [
+      "workwear",
+      "athleisure"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Katniss_Everdeen"
+  },
+  {
+    "id": "eleven-stranger-things",
+    "name": "Eleven",
+    "kind": "fictional",
+    "knownFor": "Stranger Things (TV)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "buzz-cut",
+      "curly-bob"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A20",
+    "hairNote": "Season one's shaved buzz cut, later grown into short, curly 1980s waves.",
+    "vibes": [
+      "bold",
+      "cute",
+      "retro"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)"
+  },
+  {
+    "id": "jack-sparrow",
+    "name": "Jack Sparrow",
+    "kind": "fictional",
+    "knownFor": "Pirates of the Caribbean (film)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "locs",
+      "long-layers-masc"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2E2119",
+    "hairNote": "Long, beaded dreadlocks under a red bandana — swaggering pirate chaos.",
+    "vibes": [
+      "bold",
+      "fantasy",
+      "edgy"
+    ],
+    "fashion": [
+      "bohemian",
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Jack_Sparrow"
+  },
+  {
+    "id": "rachel-green",
+    "name": "Rachel Green",
+    "kind": "fictional",
+    "knownFor": "Friends (TV)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "shoulder-layers",
+      "lob"
+    ],
+    "hairColor": "caramel",
+    "hairHex": "#9C6B3F",
+    "hairNote": "'The Rachel': bouncy, face-framing shoulder-length layers — the most requested cut of the '90s.",
+    "vibes": [
+      "preppy",
+      "retro",
+      "romantic"
+    ],
+    "fashion": [
+      "preppy",
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Rachel_Green"
+  },
+  {
+    "id": "lisbeth-salander",
+    "name": "Lisbeth Salander",
+    "kind": "fictional",
+    "knownFor": "The Girl with the Dragon Tattoo (books & film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "side-shave",
+      "choppy-bob",
+      "mohawk"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#0E0D10",
+    "hairNote": "A choppy black crop with shaved sides and a blunt punk fringe — hacker-goth armour.",
+    "vibes": [
+      "edgy",
+      "gothic",
+      "cyber"
+    ],
+    "fashion": [
+      "punk",
+      "gothic",
+      "grunge"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Lisbeth_Salander"
+  },
+  {
+    "id": "steve-harrington",
+    "name": "Steve Harrington",
+    "kind": "fictional",
+    "knownFor": "Stranger Things (TV)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "feathered-70s",
+      "pompadour"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A21",
+    "hairNote": "Big, swooping 1980s volume (Farrah Fawcett hairspray, allegedly) — the best hair in Hawkins.",
+    "vibes": [
+      "retro",
+      "sporty",
+      "preppy"
+    ],
+    "fashion": [
+      "vintage",
+      "preppy"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Steve_Harrington"
+  },
+  {
+    "id": "danny-zuko",
+    "name": "Danny Zuko",
+    "kind": "fictional",
+    "knownFor": "Grease (film)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "pompadour",
+      "slick-back"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121014",
+    "hairNote": "A greased-up black pompadour and leather jacket — 1950s T-Bird cool.",
+    "vibes": [
+      "retro",
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "vintage",
+      "punk"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Grease_(film)"
+  },
+  {
+    "id": "leeloo",
+    "name": "Leeloo",
+    "kind": "fictional",
+    "knownFor": "The Fifth Element (film)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "blunt-bangs"
+    ],
+    "hairColor": "tangerine",
+    "hairHex": "#F27A1F",
+    "hairNote": "A bright-orange bob with blunt bangs — sci-fi 'supreme being' chic.",
+    "vibes": [
+      "cyber",
+      "bold",
+      "cute"
+    ],
+    "fashion": [
+      "avant-garde",
+      "techwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/The_Fifth_Element"
+  }
+]
