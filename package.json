@@ -1,0 +1,16 @@
+{
+  "name": "cutscene-hair",
+  "version": "1.0.0",
+  "description": "CUTSCENE - haircut, hair color and fashion recommendations from your face shape and taste.",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

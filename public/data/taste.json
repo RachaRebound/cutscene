@@ -1,0 +1,386 @@
+{
+  "favoriteColors": {
+    "red": { "vibes": { "bold": 3, "romantic": 1, "edgy": 1 }, "hairColors": ["cherry-red", "fire-red", "burgundy"] },
+    "pink": {
+      "vibes": { "cute": 3, "romantic": 2, "idol": 1 },
+      "hairColors": ["pastel-pink", "hot-pink", "rose-gold"]
+    },
+    "orange": {
+      "vibes": { "bold": 2, "sporty": 1, "artsy": 1 },
+      "hairColors": ["tangerine", "copper", "ginger", "sunset-ombre"]
+    },
+    "yellow": {
+      "vibes": { "cute": 2, "sporty": 1, "artsy": 1 },
+      "hairColors": ["golden-blonde", "pastel-yellow", "honey-blonde"]
+    },
+    "green": { "vibes": { "natural": 3, "artsy": 1 }, "hairColors": ["emerald", "mint"] },
+    "teal": { "vibes": { "cyber": 2, "artsy": 2, "fantasy": 1 }, "hairColors": ["teal", "mint", "ice-blue"] },
+    "blue": {
+      "vibes": { "cool": 3, "cyber": 1, "preppy": 1 },
+      "hairColors": ["electric-blue", "navy", "ice-blue", "blue-black"]
+    },
+    "purple": {
+      "vibes": { "fantasy": 3, "artsy": 1, "gothic": 1 },
+      "hairColors": ["purple", "lavender", "galaxy-ombre"]
+    },
+    "black": {
+      "vibes": { "cool": 2, "gothic": 2, "edgy": 1, "elegant": 1 },
+      "hairColors": ["jet-black", "blue-black", "soft-black"]
+    },
+    "white": {
+      "vibes": { "elegant": 3, "natural": 2, "fantasy": 1 },
+      "hairColors": ["platinum-blonde", "snow-white", "silver"]
+    },
+    "gray": { "vibes": { "cool": 3, "natural": 1, "cyber": 1 }, "hairColors": ["silver", "ash-blonde", "ash-brown"] },
+    "brown": {
+      "vibes": { "natural": 3, "retro": 1, "preppy": 1 },
+      "hairColors": ["chestnut", "mocha", "dark-brown", "caramel"]
+    },
+    "beige": {
+      "vibes": { "elegant": 2, "natural": 2, "preppy": 1 },
+      "hairColors": ["honey-blonde", "caramel", "ash-blonde"]
+    },
+    "pastel": {
+      "vibes": { "cute": 3, "romantic": 2, "fantasy": 1 },
+      "hairColors": ["pastel-pink", "lavender", "mint", "peach"]
+    },
+    "neon": {
+      "vibes": { "cyber": 3, "bold": 2, "street": 1 },
+      "hairColors": ["hot-pink", "electric-blue", "tangerine"]
+    },
+    "metallic": {
+      "vibes": { "cyber": 2, "idol": 1, "elegant": 1, "bold": 1 },
+      "hairColors": ["silver", "rose-gold", "platinum-blonde"]
+    }
+  },
+  "music": {
+    "pop": { "vibes": { "idol": 2, "cute": 2, "romantic": 1 } },
+    "k-pop": { "vibes": { "idol": 3, "street": 1, "cute": 1, "bold": 1 } },
+    "j-pop": { "vibes": { "cute": 3, "idol": 2, "artsy": 1 } },
+    "rock": { "vibes": { "edgy": 3, "cool": 1, "retro": 1 } },
+    "metal": { "vibes": { "edgy": 3, "gothic": 3, "bold": 1 } },
+    "punk": { "vibes": { "edgy": 3, "bold": 1, "street": 1 } },
+    "hip-hop": { "vibes": { "street": 3, "bold": 1, "cool": 1 } },
+    "r-and-b": { "vibes": { "romantic": 2, "cool": 2, "street": 1 } },
+    "edm": { "vibes": { "cyber": 3, "bold": 2, "sporty": 1 } },
+    "lo-fi": { "vibes": { "natural": 2, "artsy": 2, "cool": 1 } },
+    "jazz": { "vibes": { "elegant": 3, "retro": 2, "cool": 1 } },
+    "classical": { "vibes": { "elegant": 3, "preppy": 1, "romantic": 1 } },
+    "indie": { "vibes": { "artsy": 3, "natural": 1, "retro": 1 } },
+    "city-pop": { "vibes": { "retro": 3, "cool": 1, "romantic": 1 } },
+    "vocaloid": { "vibes": { "cyber": 3, "cute": 2, "artsy": 1 } },
+    "anime-ost": { "vibes": { "fantasy": 3, "bold": 1, "cute": 1 } },
+    "folk": { "vibes": { "natural": 3, "romantic": 1, "retro": 1 } },
+    "latin": { "vibes": { "bold": 2, "romantic": 2, "street": 1 } }
+  },
+  "animeGenres": {
+    "shonen": { "vibes": { "bold": 2, "sporty": 2, "cool": 1 } },
+    "shojo": { "vibes": { "romantic": 3, "cute": 2 } },
+    "slice-of-life": { "vibes": { "natural": 3, "cute": 1, "artsy": 1, "preppy": 1 } },
+    "isekai": { "vibes": { "fantasy": 3, "cute": 1, "bold": 1 } },
+    "sci-fi": { "vibes": { "cyber": 3, "cool": 2, "edgy": 1 } },
+    "dark-fantasy": { "vibes": { "gothic": 3, "fantasy": 2, "edgy": 1 } },
+    "horror": { "vibes": { "gothic": 3, "edgy": 2, "artsy": 1 } },
+    "sports": { "vibes": { "sporty": 3, "bold": 1, "cool": 1 } },
+    "idol": { "vibes": { "idol": 3, "cute": 2, "bold": 1 } },
+    "comedy": { "vibes": { "cute": 2, "artsy": 2, "bold": 1 } },
+    "psychological": { "vibes": { "cool": 3, "gothic": 1, "artsy": 1 } },
+    "magical-girl": { "vibes": { "cute": 3, "fantasy": 2, "romantic": 1 } },
+    "romance": { "vibes": { "romantic": 3, "cute": 1, "elegant": 1 } },
+    "seinen": { "vibes": { "cool": 3, "edgy": 2, "natural": 1 } }
+  },
+  "fashion": {
+    "streetwear": { "vibes": { "street": 3, "cool": 2, "bold": 1 } },
+    "techwear": { "vibes": { "cyber": 3, "cool": 2, "street": 1 } },
+    "y2k": { "vibes": { "retro": 3, "cute": 2, "bold": 2, "idol": 1 } },
+    "harajuku": { "vibes": { "cute": 3, "artsy": 2, "bold": 2, "fantasy": 1 } },
+    "k-fashion": { "vibes": { "idol": 3, "elegant": 2, "cool": 1 } },
+    "minimalist": { "vibes": { "natural": 3, "cool": 2, "elegant": 2 } },
+    "old-money": { "vibes": { "elegant": 3, "preppy": 2, "retro": 1 } },
+    "preppy": { "vibes": { "preppy": 3, "elegant": 1, "cute": 1 } },
+    "smart-casual": { "vibes": { "elegant": 2, "natural": 2, "preppy": 1 } },
+    "gothic": { "vibes": { "gothic": 3, "elegant": 2, "romantic": 1 } },
+    "punk": { "vibes": { "edgy": 3, "bold": 2, "street": 1 } },
+    "grunge": { "vibes": { "edgy": 3, "cool": 1, "retro": 1, "artsy": 1 } },
+    "e-style": { "vibes": { "edgy": 3, "cute": 2, "gothic": 1, "street": 1 } },
+    "vintage": { "vibes": { "retro": 3, "romantic": 2, "elegant": 1 } },
+    "bohemian": { "vibes": { "natural": 3, "romantic": 2, "artsy": 2 } },
+    "cottagecore": { "vibes": { "romantic": 3, "natural": 2, "cute": 2 } },
+    "athleisure": { "vibes": { "sporty": 3, "street": 1, "natural": 1 } },
+    "dark-academia": { "vibes": { "preppy": 3, "retro": 2, "gothic": 1 } },
+    "city-boy": { "vibes": { "natural": 2, "street": 2, "cool": 1, "artsy": 1 } },
+    "coquette": { "vibes": { "romantic": 3, "cute": 2, "elegant": 1 } },
+    "visual-kei": { "vibes": { "gothic": 3, "bold": 2, "edgy": 2, "fantasy": 1 } },
+    "workwear": { "vibes": { "street": 2, "natural": 2, "retro": 1 } },
+    "avant-garde": { "vibes": { "bold": 3, "artsy": 3, "edgy": 1, "fantasy": 1 } },
+    "soft-aesthetic": { "vibes": { "cute": 3, "romantic": 2, "natural": 1 } }
+  },
+  "labels": {
+    "favoriteColors": {
+      "red": "Red",
+      "pink": "Pink",
+      "orange": "Orange",
+      "yellow": "Yellow",
+      "green": "Green",
+      "teal": "Teal",
+      "blue": "Blue",
+      "purple": "Purple",
+      "black": "Black",
+      "white": "White",
+      "gray": "Gray",
+      "brown": "Brown",
+      "beige": "Beige",
+      "pastel": "Pastels",
+      "neon": "Neon",
+      "metallic": "Metallic"
+    },
+    "music": {
+      "pop": "Pop",
+      "k-pop": "K-Pop",
+      "j-pop": "J-Pop",
+      "rock": "Rock",
+      "metal": "Metal",
+      "punk": "Punk",
+      "hip-hop": "Hip-Hop",
+      "r-and-b": "R&B",
+      "edm": "EDM",
+      "lo-fi": "Lo-Fi",
+      "jazz": "Jazz",
+      "classical": "Classical",
+      "indie": "Indie",
+      "city-pop": "City Pop",
+      "vocaloid": "Vocaloid",
+      "anime-ost": "Anime OST",
+      "folk": "Folk",
+      "latin": "Latin"
+    },
+    "animeGenres": {
+      "shonen": "Shōnen Action",
+      "shojo": "Shōjo",
+      "slice-of-life": "Slice of Life",
+      "isekai": "Isekai",
+      "sci-fi": "Sci-Fi & Mecha",
+      "dark-fantasy": "Dark Fantasy",
+      "horror": "Horror",
+      "sports": "Sports",
+      "idol": "Idol",
+      "comedy": "Comedy",
+      "psychological": "Psychological",
+      "magical-girl": "Magical Girl",
+      "romance": "Romance",
+      "seinen": "Seinen"
+    },
+    "fashion": {
+      "streetwear": "Streetwear",
+      "techwear": "Techwear",
+      "y2k": "Y2K",
+      "harajuku": "Harajuku",
+      "k-fashion": "K-Fashion",
+      "minimalist": "Minimalist",
+      "old-money": "Old Money",
+      "preppy": "Preppy",
+      "smart-casual": "Smart Casual",
+      "gothic": "Gothic",
+      "punk": "Punk",
+      "grunge": "Grunge",
+      "e-style": "E-Girl / E-Boy",
+      "vintage": "Vintage",
+      "bohemian": "Bohemian",
+      "cottagecore": "Cottagecore",
+      "athleisure": "Athleisure",
+      "dark-academia": "Dark Academia",
+      "city-boy": "City Boy",
+      "coquette": "Coquette",
+      "visual-kei": "Visual Kei",
+      "workwear": "Workwear",
+      "avant-garde": "Avant-Garde",
+      "soft-aesthetic": "Soft Aesthetic"
+    },
+    "faceShapes": {
+      "oval": "Oval",
+      "round": "Round",
+      "square": "Square",
+      "heart": "Heart",
+      "diamond": "Diamond",
+      "oblong": "Oblong / Long",
+      "triangle": "Triangle / Pear"
+    },
+    "skinDepths": {
+      "very-fair": "Very Fair",
+      "fair": "Fair",
+      "medium": "Medium",
+      "tan": "Tan",
+      "brown": "Brown",
+      "deep": "Deep"
+    },
+    "undertones": { "cool": "Cool", "neutral": "Neutral", "warm": "Warm", "olive": "Olive" },
+    "textures": { "straight": "Straight", "wavy": "Wavy", "curly": "Curly", "coily": "Coily" },
+    "lengths": { "buzz": "Buzz", "short": "Short", "medium": "Medium", "long": "Long", "extra-long": "Extra Long" },
+    "presentation": { "masc": "Masculine", "fem": "Feminine", "unisex": "Unisex" },
+    "thickness": { "fine": "Fine", "medium": "Medium", "thick": "Thick" },
+    "vibes": {
+      "cute": "Cute",
+      "cool": "Cool",
+      "edgy": "Edgy",
+      "elegant": "Elegant",
+      "sporty": "Sporty",
+      "street": "Street",
+      "natural": "Natural",
+      "romantic": "Romantic",
+      "bold": "Bold",
+      "retro": "Retro",
+      "gothic": "Gothic",
+      "cyber": "Cyber",
+      "preppy": "Preppy",
+      "idol": "Idol",
+      "artsy": "Artsy",
+      "fantasy": "Fantasy"
+    }
+  },
+  "hints": {
+    "favoriteColors": {
+      "red": "Passionate, confident and impossible to miss",
+      "pink": "Sweet, playful and a little romantic",
+      "orange": "Warm, energetic and full of fun",
+      "yellow": "Sunny, cheerful and optimistic",
+      "green": "Earthy, fresh and grounded",
+      "teal": "Cool, creative and a bit techy",
+      "blue": "Calm, cool and dependable",
+      "purple": "Mystical, creative and a touch royal",
+      "black": "Sleek, mysterious and always in style",
+      "white": "Clean, minimal and quietly elegant",
+      "gray": "Understated, modern and low-key",
+      "brown": "Cozy, earthy and warmly vintage",
+      "beige": "Soft neutrals and quiet luxury",
+      "pastel": "Soft candy shades with a dreamy feel",
+      "neon": "Electric brights that glow under the lights",
+      "metallic": "Chrome, silver and gold with a futuristic shine"
+    },
+    "music": {
+      "pop": "Catchy chart hits and big sing-along choruses",
+      "k-pop": "Idol groups, sharp choreography and bold concepts",
+      "j-pop": "Bright, melodic Japanese pop and idol tunes",
+      "rock": "Guitars, live energy and classic attitude",
+      "metal": "Heavy riffs, dark themes and pure intensity",
+      "punk": "Fast, loud and rebellious DIY spirit",
+      "hip-hop": "Beats, bars and street culture",
+      "r-and-b": "Smooth vocals and late-night grooves",
+      "edm": "Festival drops, synths and rave lights",
+      "lo-fi": "Mellow beats to study and chill to",
+      "jazz": "Smoky clubs, swing and improvisation",
+      "classical": "Orchestras, piano and timeless composers",
+      "indie": "Alternative, artsy and off the beaten path",
+      "city-pop": "Breezy 80s Japanese funk and night-drive nostalgia",
+      "vocaloid": "Virtual singers and synth-voiced internet anthems",
+      "anime-ost": "Opening themes and epic soundtrack scores",
+      "folk": "Acoustic guitars and earthy storytelling",
+      "latin": "Reggaeton, salsa and passionate dance rhythms"
+    },
+    "animeGenres": {
+      "shonen": "Battles, training arcs and never giving up",
+      "shojo": "Heart-fluttering romance and friendship",
+      "slice-of-life": "Cozy everyday moments and found family",
+      "isekai": "Reborn or summoned into another world",
+      "sci-fi": "Mecha, space travel and cyberpunk futures",
+      "dark-fantasy": "Grim worlds, curses and morally grey heroes",
+      "horror": "Creepy, unsettling and supernatural",
+      "sports": "Teamwork, rivals and the big tournament",
+      "idol": "Stage lights, music and chasing the dream",
+      "comedy": "Gags, chaos and laugh-out-loud moments",
+      "psychological": "Mind games, mysteries and moral dilemmas",
+      "magical-girl": "Sparkly transformations and the power of friendship",
+      "romance": "Slow-burn love stories and confessions",
+      "seinen": "Mature, gritty stories for grown-up audiences"
+    },
+    "fashion": {
+      "streetwear": "Hoodies, cargos, sneakers and logos",
+      "techwear": "Black tactical layers, straps and buckles",
+      "y2k": "Baby tees, low-rise denim and butterfly clips",
+      "harajuku": "Colorful, layered Tokyo street maximalism",
+      "k-fashion": "Clean oversized layers, Seoul-style",
+      "minimalist": "Neutral basics with a perfect fit",
+      "old-money": "Cashmere, tailoring and quiet luxury",
+      "preppy": "Collars, cable knits and plaid pleats",
+      "smart-casual": "Blazer-meets-weekend polish",
+      "gothic": "Black lace, velvet and Victorian drama",
+      "punk": "Studs, tartan, leather and attitude",
+      "grunge": "Flannels, band tees and ripped denim",
+      "e-style": "Striped sleeves, chains and alt-internet edge",
+      "vintage": "Thrifted retro pieces from the 50s to the 90s",
+      "bohemian": "Flowy, earthy and festival-ready",
+      "cottagecore": "Prairie dresses, gingham and wildflowers",
+      "athleisure": "Gym-to-street comfort and matching sets",
+      "dark-academia": "Tweed, turtlenecks and old-library mood",
+      "city-boy": "Relaxed Tokyo layers in earthy tones",
+      "coquette": "Bows, lace, pearls and soft pink",
+      "visual-kei": "Dramatic Japanese rock-stage glam",
+      "workwear": "Rugged chore coats, denim and boots",
+      "avant-garde": "Sculptural, deconstructed wearable art",
+      "soft-aesthetic": "Fluffy pastel knits and gentle kawaii"
+    },
+    "faceShapes": {
+      "oval": "Length about 1.5× width, gently rounded jaw",
+      "round": "Width and length nearly equal, full cheeks, soft jawline",
+      "square": "Forehead, cheekbones and jaw about equally wide, strong angular jaw",
+      "heart": "Wide forehead and cheekbones tapering to a narrow chin",
+      "diamond": "Cheekbones are the widest point, with a narrow forehead and chin",
+      "oblong": "Clearly longer than wide, with forehead, cheeks and jaw of similar width",
+      "triangle": "Jaw wider than the forehead, fuller lower face"
+    },
+    "skinDepths": {
+      "very-fair": "Porcelain skin that burns very easily and rarely tans",
+      "fair": "Light skin that burns easily and tans slowly",
+      "medium": "Light-medium beige or golden skin that tans gradually",
+      "tan": "Medium-deep golden, olive or caramel skin that tans easily",
+      "brown": "Rich brown skin that rarely burns",
+      "deep": "Deep espresso to ebony skin that almost never burns"
+    },
+    "undertones": {
+      "cool": "Veins look blue/purple; silver jewelry pops",
+      "neutral": "Veins look blue-green; both gold and silver suit you",
+      "warm": "Veins look green; gold jewelry glows and you tan golden",
+      "olive": "Subtle green-grey cast; bright yellow can make you look sallow"
+    },
+    "textures": {
+      "straight": "Falls flat from root to tip with little bend (type 1)",
+      "wavy": "Loose S-shaped bends that can frizz in humidity (type 2)",
+      "curly": "Springy, defined loops and ringlets (type 3)",
+      "coily": "Tight zig-zag coils with lots of shrinkage (type 4)"
+    },
+    "lengths": {
+      "buzz": "Clipper-short, under about 2 cm all over",
+      "short": "Above the ears to about chin length",
+      "medium": "Chin to shoulder length",
+      "long": "Past the shoulders to mid-back",
+      "extra-long": "Mid-back to waist length and beyond"
+    },
+    "presentation": {
+      "masc": "Usually read as a masculine style",
+      "fem": "Usually read as a feminine style",
+      "unisex": "Reads as neither, worn by everyone"
+    },
+    "thickness": {
+      "fine": "Thin individual strands that go flat easily",
+      "medium": "Average strands that hold a style well",
+      "thick": "Coarse, dense strands with lots of natural volume"
+    },
+    "vibes": {
+      "cute": "Kawaii, playful and sweet",
+      "cool": "Calm, sleek and effortlessly mysterious",
+      "edgy": "Punk, grunge, rock and rebellious",
+      "elegant": "Classy, refined and polished",
+      "sporty": "Athletic, clean and energetic",
+      "street": "Streetwear, hip-hop and urban hype",
+      "natural": "Minimal, low-key and earthy",
+      "romantic": "Soft, dreamy and delicate",
+      "bold": "Statement, dramatic and attention-grabbing",
+      "retro": "Vintage glamour from the 1920s to Y2K",
+      "gothic": "Dark, moody, Victorian and emo",
+      "cyber": "Futuristic techwear, neon and sci-fi",
+      "preppy": "Academic, neat and old-money smart",
+      "idol": "K-pop and J-pop polish, always on trend",
+      "artsy": "Indie, creative and a little quirky",
+      "fantasy": "Ethereal, magical and cosplay-ready"
+    }
+  }
+}

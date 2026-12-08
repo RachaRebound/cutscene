@@ -1,0 +1,124 @@
+/* ==========================================================================
+   Browse pages (hairstyles, characters, saved reports, credits) + detail modals
+   ========================================================================== */
+.browse__bar {
+  position: sticky; top: calc(var(--topbar-h) + 9px); z-index: 30;
+  display: grid; gap: 12px;
+  margin-bottom: var(--s-5);
+  padding: 14px 0 12px;
+  background: var(--bg);
+  border-bottom: 2.5px solid var(--border);
+}
+.browse__row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.browse__row .search { flex: 1 1 260px; max-width: 460px; }
+.browse__filters { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+.fgroup { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.fgroup__label { font-weight: 800; font-size: var(--t-xs); color: var(--fg-2); margin-right: 2px; }
+.fgroup .chip { min-height: 32px; padding: .25em .8em; font-size: var(--t-xs); }
+.select--sm { min-height: 38px; width: auto; padding: .35em 2.2em .35em .9em; border-radius: var(--r-pill); font-size: var(--t-sm); font-weight: 700; }
+.browse__toggle { display: none; }
+@media (max-width: 720px) {
+  .browse__toggle { display: inline-flex; }
+  .browse__filters { display: none; }
+  .browse__bar.is-open .browse__filters { display: flex; }
+}
+
+/* hairstyle card */
+.hcard {
+  position: relative;
+  display: grid; align-content: start;
+  padding: 0;
+  border: 2.5px solid var(--border); border-radius: 20px;
+  background: var(--surface); color: var(--fg);
+  text-align: left;
+  overflow: hidden;
+  transition: transform .14s var(--ease-out), box-shadow .14s var(--ease-out);
+}
+.hcard:hover { transform: translate(-2px, -2px) rotate(-.4deg); box-shadow: 5px 5px 0 var(--shadow); }
+.hcard__img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--surface-2); }
+.hcard__body { display: grid; gap: 6px; padding: 10px 12px 14px; }
+.hcard__name { font-family: var(--font-display); font-size: var(--t-md); line-height: 1.15; }
+.hcard__meta { font-size: var(--t-xs); color: var(--fg-2); }
+.hcard__fit { position: absolute; left: 8px; top: 8px; }
+.hcard .ph { padding: 12px; }
+
+/* hairstyle placeholder: an outlined head with the cut's initial while the art is missing */
+.ph--hair {
+  background:
+    repeating-linear-gradient(135deg, transparent 0 9px, rgb(0 0 0 / .05) 9px 11px),
+    var(--ph, var(--accent-2));
+}
+
+/* ---------- detail modal ---------- */
+.detail { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(20px, 4vw, 40px); }
+.detail__media { position: relative; align-self: start; }
+.detail__media img, .detail__media .ph { width: 100%; border: 3px solid #000; border-radius: 22px; }
+.detail__media .match { position: absolute; right: 12px; top: 12px; font-size: var(--t-lg); }
+.detail__credit { margin-top: 8px; font-size: var(--t-xs); color: var(--fg-2); }
+.detail__credit a { color: inherit; }
+.detail__body { display: grid; align-content: start; gap: var(--s-4); min-width: 0; }
+.detail__body h2 { font-size: var(--t-2xl); padding-right: 48px; }
+.detail__sub { margin-top: 4px; color: var(--fg-2); font-weight: 700; }
+.detail__desc { font-size: var(--t-md); }
+.detail h3 { font-family: var(--font-body); font-weight: 800; font-size: var(--t-md); margin-bottom: 6px; }
+.detail__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--s-4); }
+.detail .barber__text { font-size: var(--t-md); }
+.detail__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: var(--s-2); }
+@media (max-width: 760px) { .detail { grid-template-columns: 1fr; } .detail__media { max-width: 320px; } }
+
+/* face-fit strip: seven little faces with a 1–5 comb under each */
+.facefit { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.facefit__item { display: grid; justify-items: center; gap: 4px; padding: 6px 2px; border-radius: 12px; font-size: 11px; font-weight: 700; text-align: center; line-height: 1.15; }
+.facefit__item.is-you { background: var(--accent-2); color: #000; outline: 2px solid #000; }
+.facefit__item svg { width: 26px; height: 34px; }
+.facefit__item svg path { fill: var(--surface-2); stroke: currentColor; stroke-width: 6; }
+.facefit__teeth { display: grid; grid-template-columns: repeat(5, 6px); gap: 2px; height: 9px; border-top: 2px solid currentColor; }
+.facefit__teeth i { background: var(--surface-2); border-radius: 0 0 2px 2px; }
+.facefit__teeth i.on { background: var(--accent); }
+@media (max-width: 480px) { .facefit { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.swatch-line { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+.swatch-line i { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #000; background: var(--c); flex: none; }
+.who-wears { display: grid; grid-auto-flow: column; grid-auto-columns: 92px; gap: 10px; overflow-x: auto; padding-bottom: 6px; }
+.who-wears button { padding: 0; border: 2px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); text-align: left; color: var(--fg); }
+.who-wears img, .who-wears .ph { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.who-wears span { display: block; padding: 4px 6px 6px; font-size: 11px; font-weight: 700; line-height: 1.2; }
+
+/* ---------- saved reports ---------- */
+.reports { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.report {
+  display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 14px; align-items: start;
+  padding: 12px;
+  border: 2.5px solid var(--border); border-radius: 20px;
+  background: var(--surface);
+}
+.report img, .report .ph { width: 90px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; }
+.report__name { font-family: var(--font-display); font-size: var(--t-lg); line-height: 1.1; }
+.report__meta { font-size: var(--t-xs); color: var(--fg-2); margin-top: 4px; }
+.report__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+
+.account-card {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-4);
+  padding: var(--s-5);
+  border: 2.5px solid var(--border); border-radius: 22px;
+  background: var(--surface);
+  margin-bottom: var(--s-6);
+}
+
+/* ---------- auth modal ---------- */
+.auth { display: grid; gap: var(--s-4); }
+.auth__head { display: grid; gap: 6px; padding-right: 40px; }
+.auth__head h2 { font-size: var(--t-2xl); }
+.auth__head p { color: var(--fg-2); }
+.auth__switch { font-size: var(--t-sm); color: var(--fg-2); }
+.auth__perks { display: grid; gap: 6px; padding: 14px 16px; border-radius: 16px; background: var(--accent-2-soft); font-size: var(--t-sm); font-weight: 700; }
+[data-theme="dark"] .auth__perks { background: var(--surface-2); }
+.auth__perks li::before { content: "✂ "; color: var(--accent-ink); }
+.auth__error { padding: 10px 14px; border-radius: 12px; background: var(--accent-2-soft); color: var(--accent-ink); font-weight: 700; font-size: var(--t-sm); }
+[data-theme="dark"] .auth__error { background: #3A2128; }
+.auth__error:empty { display: none; }
+
+/* ---------- credits ---------- */
+.credits { display: grid; gap: 8px; font-size: var(--t-sm); }
+.credits li { padding: 10px 14px; border-radius: 12px; background: var(--surface); border: 1.5px solid var(--border); }
+.credits a { word-break: break-word; }

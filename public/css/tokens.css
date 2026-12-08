@@ -1,0 +1,164 @@
+/* ==========================================================================
+   CUTSCENE design tokens
+   Palette brief: light red, light pink, gray-pink white, black.
+   Light theme is the default; dark theme flips paper to ink.
+   ========================================================================== */
+:root {
+  color-scheme: light;
+
+  /* --- base palette --- */
+  --c-paper: #F2EAEC;        /* gray-pink white (page) */
+  --c-paper-raised: #FAF4F5; /* cards, inputs */
+  --c-paper-sunk: #E7DADE;   /* wells, hover */
+  --c-black: #000000;        /* panels, outlines */
+  --c-ink: #1C1418;          /* body text, pink-tinted black */
+  --c-red: #FF5F6D;          /* light red */
+  --c-pink: #FFC2D1;         /* light pink */
+
+  /* --- semantic roles (light) --- */
+  --bg: var(--c-paper);
+  --surface: var(--c-paper-raised);
+  --surface-2: var(--c-paper-sunk);
+  --fg: var(--c-ink);
+  --fg-2: #66545C;
+  --border: var(--c-black);
+  --panel: var(--c-black);
+  --panel-line: #2A2427;
+  --panel-fg: #F7EFF1;
+  --accent: var(--c-red);
+  --accent-ink: #C02640;      /* red used as text on paper (AA) */
+  --accent-2: var(--c-pink);
+  --accent-2-soft: #FFE2E9;
+  --on-accent: var(--c-black);
+  --shadow: var(--c-black);
+  --scrim: rgb(20 12 16 / 0.55);
+  --good: #1F7A55;
+  --warn: #9A5B00;
+
+  /* --- type --- */
+  --font-display: "Dela Gothic One", "M PLUS 1", system-ui, sans-serif;
+  --font-body: "M PLUS 1", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --t-xs: 0.75rem;
+  --t-sm: 0.875rem;
+  --t-md: 1rem;
+  --t-lg: 1.1875rem;
+  --t-xl: 1.5rem;
+  --t-2xl: clamp(1.75rem, 1.2rem + 2.2vw, 2.5rem);
+  --t-3xl: clamp(2.25rem, 1.3rem + 4vw, 4rem);
+  --t-hero: clamp(2.9rem, 1rem + 7.4vw, 7rem);
+  --lh-tight: 1.02;
+  --lh-body: 1.6;
+
+  /* --- space & shape --- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.5rem;
+  --s-9: 7rem;
+  --r-sm: 8px;
+  --r-md: 16px;
+  --r-lg: 30px;
+  --r-pill: 999px;
+  --stroke: 2.5px;
+  --cut: 22px;                   /* size of a clipped "scissor-cut" corner */
+  --hard: 4px 4px 0 var(--shadow);
+  --hard-lg: 7px 7px 0 var(--shadow);
+  --wrap: 1240px;
+  --topbar-h: 64px;
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-snap: cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #151114;
+  --surface: #201A1E;
+  --surface-2: #2C2429;
+  --fg: #F4EBEE;
+  --fg-2: #BAA7AF;
+  --border: #F4EBEE;
+  --panel: #000000;
+  --panel-line: #241D21;
+  --panel-fg: #F4EBEE;
+  --accent: #FF6E7C;
+  --accent-ink: #FF8E9A;
+  --accent-2: #FFB2C4;
+  --accent-2-soft: #3A2530;
+  --on-accent: #000000;
+  --shadow: #FF6E7C;
+  --scrim: rgb(0 0 0 / 0.7);
+  --good: #6FD3A6;
+  --warn: #F2B35A;
+}
+
+/* ---------- signature motifs ---------- */
+
+/* Hatched black band (the "Z" swoosh panels, done with scissors). */
+.hatch {
+  background-color: var(--panel);
+  background-image: repeating-linear-gradient(135deg, transparent 0 7px, var(--panel-line) 7px 9px);
+  color: var(--panel-fg);
+}
+
+/* Comb strip: a spine with teeth, used where film strips would go. */
+.comb {
+  --tooth: 9px;
+  --gap: 9px;
+  height: 30px;
+  background:
+    linear-gradient(var(--panel) 0 0) top / 100% 11px no-repeat,
+    repeating-linear-gradient(90deg, var(--panel) 0 var(--tooth), transparent var(--tooth) calc(var(--tooth) + var(--gap))) bottom / 100% 19px no-repeat;
+}
+.comb--down { transform: none; }
+.comb--up { transform: scaleY(-1); }
+
+/* Clipped corner, like a ticket that was snipped. */
+.snip {
+  clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
+}
+
+/* Rotated sticker label. */
+.sticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0.3em 0.75em 0.35em;
+  font-family: var(--font-display);
+  font-size: var(--t-sm);
+  line-height: 1.1;
+  color: var(--c-black);
+  background: var(--accent-2);
+  border: var(--stroke) solid var(--c-black);
+  border-radius: var(--r-sm);
+  box-shadow: 3px 3px 0 var(--c-black);
+  transform: rotate(var(--tilt, -3deg));
+  white-space: nowrap;
+}
+.sticker--red { background: var(--accent); }
+.sticker--paper { background: var(--c-paper-raised); }
+.sticker--ink { background: var(--c-black); color: var(--c-pink); }
+
+/* Dashed "cut here" divider with scissors. */
+.cutline {
+  position: relative;
+  height: 0;
+  border-top: 2px dashed currentColor;
+  opacity: 0.6;
+}
+.cutline::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  top: -12px;
+  width: 22px;
+  height: 22px;
+  background: var(--bg);
+  -webkit-mask: url("../assets/brand/scissors.svg") center / contain no-repeat;
+  mask: url("../assets/brand/scissors.svg") center / contain no-repeat;
+  background-color: currentColor;
+}

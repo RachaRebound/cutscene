@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CUTSCENE · Find the haircut that fits you</title>
+  <meta name="description" content="Pick your face shape and taste, point at hair you love from anime or real life, and get a haircut, hair color and outfit that suit you.">
+  <meta name="theme-color" content="#F2EAEC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151114" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="CUTSCENE · Find the haircut that fits you">
+  <meta property="og:description" content="Face shape + taste + the hair you love = your cut, color and outfit.">
+  <meta property="og:image" content="assets/art/og.jpg">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+1:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/scan.css">
+  <link rel="stylesheet" href="css/result.css">
+  <link rel="stylesheet" href="css/browse.css">
+  <script src="js/theme-init.js"></script>
+  <script src="js/boot-check.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loading screen: scissors cut along the dashed line, then the two halves split apart -->
+  <div id="loader" class="loader">
+    <div class="loader__half loader__half--top" aria-hidden="true">
+      <div class="loader__scene"><div class="loader__band"></div><div class="loader__kana">カットシーン</div></div>
+    </div>
+    <div class="loader__half loader__half--bottom" aria-hidden="true">
+      <div class="loader__scene"><div class="loader__band"></div><div class="loader__kana">カットシーン</div></div>
+    </div>
+    <svg class="loader__line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="0" y1="64" x2="100" y2="40"></line>
+      <line class="loader__line-done" id="loader-done" x1="0" y1="64" x2="0" y2="64"></line>
+    </svg>
+    <div class="loader__scissors" id="loader-scissors" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><use href="assets/brand/icons.svg#i-scissors"></use></svg>
+    </div>
+    <div class="loader__ui" id="loader-ui">
+      <div class="loader__brand">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><use href="assets/brand/icons.svg#logo-mark"></use></svg>
+        <span>CUTSCENE</span>
+      </div>
+      <div class="loader__tip">
+        <p class="loader__tip-label">Stylist tip</p>
+        <p class="loader__tip-text" id="loader-tip">Oval faces can wear almost any cut, so let your taste decide.</p>
+      </div>
+      <div class="loader__corner">
+        <img class="loader__mascot" src="assets/art/mascot.webp" alt="" width="454" height="512" decoding="async">
+        <div class="loader__meter">
+          <p class="loader__now" id="loader-now">Now styling</p>
+          <p class="loader__pct" id="loader-pct" role="progressbar" aria-label="Loading CUTSCENE" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</p>
+          <div class="loader__enter" id="loader-enter" hidden>
+            <button class="btn btn--primary btn--lg" id="enter-sound" type="button">Enter with sound</button>
+            <button class="btn btn--light btn--lg" id="enter-quiet" type="button">Enter quietly</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <a class="logo" href="#/" aria-label="CUTSCENE home">
+        <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true"><use href="assets/brand/icons.svg#logo-mark"></use></svg>
+        <span class="logo__word">CUTSCENE</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a class="nav__link" href="#/scan" data-nav="scan">Style scan</a>
+        <a class="nav__link" href="#/hairstyles" data-nav="hairstyles">Hairstyles</a>
+        <a class="nav__link" href="#/characters" data-nav="characters">Characters</a>
+        <a class="nav__link" href="#/result" data-nav="result" id="nav-result" hidden>My report</a>
+      </nav>
+      <div class="topbar__tools">
+        <button class="icon-btn" id="sound-toggle" type="button" aria-pressed="false" aria-label="Sound off">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/brand/icons.svg#i-sound-off"></use></svg>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/brand/icons.svg#i-moon"></use></svg>
+        </button>
+        <button class="btn btn--light btn--sm" id="account-btn" type="button">Sign in</button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/brand/icons.svg#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="comb comb--up footer__comb" aria-hidden="true"></div>
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="logo__word">CUTSCENE</span>
+        <p>Haircut, color and outfit ideas matched to your face and taste. Suggestions only: a good stylist will fine-tune any cut for your hair.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <p class="footer__h">Explore</p>
+          <a href="#/scan">Style scan</a>
+          <a href="#/hairstyles">All hairstyles</a>
+          <a href="#/characters">Characters</a>
+          <a href="#/me">Saved reports</a>
+        </div>
+        <div>
+          <p class="footer__h">Credits</p>
+          <a href="https://pixai.art" target="_blank" rel="noopener">Illustrations made with PixAI</a>
+          <a href="https://anilist.co" target="_blank" rel="noopener">Anime character data: AniList</a>
+          <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Photos: Wikimedia Commons</a>
+          <a href="#/credits">Full image credits</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__fine">Made for fun and for learning. Character names and images belong to their owners.</p>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+  <noscript><p class="noscript">CUTSCENE needs JavaScript to run the style scan.</p></noscript>
+</body>
+</html>

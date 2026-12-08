@@ -1,0 +1,11 @@
+{
+  "name": "CUTSCENE: find the haircut that fits you",
+  "short_name": "CUTSCENE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F2EAEC",
+  "theme_color": "#F2EAEC",
+  "icons": [
+    { "src": "assets/brand/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

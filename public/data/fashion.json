@@ -1,0 +1,482 @@
+[
+  {
+    "id": "streetwear",
+    "name": "Streetwear",
+    "vibes": { "street": 3, "cool": 2, "bold": 1 },
+    "description": "Hype-driven urban style built on oversized silhouettes, graphic logos and statement sneakers, born from skate and hip-hop culture.",
+    "pieces": [
+      "oversized graphic hoodie",
+      "boxy logo tee",
+      "baggy cargo pants",
+      "track pants",
+      "varsity or bomber jacket",
+      "chunky sneakers"
+    ],
+    "accessories": ["baseball cap", "crossbody bag", "chain necklace", "crew socks", "beanie"],
+    "palette": ["#111111", "#F2F2F2", "#E8424F", "#8A8F98"],
+    "music": ["hip-hop", "r-and-b", "k-pop"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, streetwear, oversized hoodie, graphic hoodie, baggy pants, cargo pants, chunky sneakers, baseball cap, crossbody bag, chain necklace, hands in pockets, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "techwear",
+    "name": "Techwear",
+    "vibes": { "cyber": 3, "cool": 2, "street": 1 },
+    "description": "Function-first urban armor: black technical fabrics, straps, buckles and waterproof layers that look straight out of a cyberpunk city.",
+    "pieces": [
+      "black waterproof shell jacket",
+      "hooded windbreaker",
+      "utility vest",
+      "fitted technical base layer",
+      "tactical cargo pants with straps",
+      "technical sneakers or combat boots"
+    ],
+    "accessories": [
+      "sling or chest-rig bag",
+      "buckled harness straps",
+      "fingerless gloves",
+      "face mask",
+      "carabiner keychain"
+    ],
+    "palette": ["#0B0C0E", "#24272B", "#4A4F55", "#8C939B", "#C8F03C"],
+    "music": ["edm", "hip-hop", "anime-ost"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, techwear, black jacket, hooded jacket, hood down, utility vest, harness, straps, buckle, black cargo pants, combat boots, fingerless gloves, cyberpunk, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "y2k",
+    "name": "Y2K",
+    "vibes": { "retro": 3, "cute": 2, "bold": 2, "idol": 1 },
+    "description": "Early-2000s pop nostalgia: baby tees, low-rise denim, butterfly clips, metallics and a whole lot of pink shine.",
+    "pieces": [
+      "baby tee",
+      "halter top",
+      "shrunken cardigan",
+      "low-rise flared jeans",
+      "denim mini skirt",
+      "velour tracksuit",
+      "platform sandals or sneakers"
+    ],
+    "accessories": [
+      "butterfly hair clips",
+      "tinted rimless sunglasses",
+      "mini shoulder bag",
+      "rhinestone jewelry",
+      "chunky belt"
+    ],
+    "palette": ["#FF6FB5", "#9FD8FF", "#C9CCD6", "#CDB4FF", "#FFFFFF"],
+    "music": ["pop", "r-and-b", "k-pop"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, y2k fashion, pink shirt, cropped cardigan, flared jeans, platform footwear, butterfly hair ornament, tinted eyewear, shoulder bag, rhinestones, heart necklace, smile, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "harajuku",
+    "name": "Harajuku",
+    "vibes": { "cute": 3, "artsy": 2, "bold": 2, "fantasy": 1 },
+    "description": "Tokyo's playground of maximalist street fashion — decora clips, pastel layers, platform shoes and joyful clashing colors.",
+    "pieces": [
+      "oversized pastel sweater",
+      "character-print tee",
+      "colorful cardigan",
+      "layered tutu skirt",
+      "striped stockings",
+      "platform creepers"
+    ],
+    "accessories": [
+      "piles of decora hair clips",
+      "plush backpack",
+      "arm warmers",
+      "chunky plastic jewelry",
+      "kawaii pin badges"
+    ],
+    "palette": ["#FF8FC7", "#8FE3FF", "#FFE66D", "#B28DFF", "#7CF0B5"],
+    "music": ["j-pop", "vocaloid", "anime-ost"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, harajuku fashion, decora, colorful clothes, layered clothes, oversized sweater, frilled skirt, striped legwear, platform shoes, many hair clips, hairpin, backpack, stuffed toy, pastel colors, smile, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "k-fashion",
+    "name": "K-Fashion",
+    "vibes": { "idol": 3, "elegant": 2, "cool": 1 },
+    "description": "Seoul-street polish: clean oversized layers, wide-leg trousers and soft neutrals with one trendy twist, straight off an idol's airport photos.",
+    "pieces": [
+      "oversized blazer",
+      "knit vest over a crisp shirt",
+      "cropped cardigan",
+      "wide-leg trousers",
+      "pleated mini skirt",
+      "long trench coat",
+      "clean white sneakers or loafers"
+    ],
+    "accessories": [
+      "bucket hat",
+      "minimal silver rings",
+      "small shoulder bag",
+      "layered fine necklaces",
+      "silver hoop earrings"
+    ],
+    "palette": ["#F4F1EC", "#D8CFC4", "#9AA3AD", "#2E2E33", "#B7C9E2"],
+    "music": ["k-pop", "r-and-b", "hip-hop"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, fashionable, oversized blazer, grey blazer, open blazer, white shirt, sweater vest, wide-leg pants, white sneakers, silver earrings, shoulder bag, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "minimalist",
+    "name": "Minimalist",
+    "vibes": { "natural": 3, "cool": 2, "elegant": 2 },
+    "description": "A pared-back capsule of clean lines, neutral colors and perfect fits, where quality and proportion do all the talking.",
+    "pieces": [
+      "crisp white shirt",
+      "plain white tee",
+      "fine merino crewneck",
+      "tailored straight trousers",
+      "simple slip dress",
+      "long wool coat",
+      "minimal leather sneakers"
+    ],
+    "accessories": ["thin gold or silver ring", "minimalist watch", "structured tote bag", "small stud earrings"],
+    "palette": ["#FFFFFF", "#E9E4DC", "#B8B1A6", "#5C5A57", "#1C1C1C"],
+    "music": ["lo-fi", "jazz", "indie"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, minimalist, white shirt, collared shirt, beige pants, long coat, open coat, white sneakers, tote bag, wristwatch, neutral colors, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "old-money",
+    "name": "Old Money",
+    "vibes": { "elegant": 3, "preppy": 2, "retro": 1 },
+    "description": "Quiet-luxury heritage style: cashmere, tailoring, tennis whites and loafers that whisper wealth instead of shouting logos.",
+    "pieces": [
+      "cashmere cable-knit sweater",
+      "polo shirt",
+      "linen button-down shirt",
+      "navy blazer",
+      "tailored pleated trousers",
+      "pleated tennis skirt",
+      "leather loafers"
+    ],
+    "accessories": ["pearl earrings", "classic gold watch", "silk scarf", "leather belt", "structured top-handle bag"],
+    "palette": ["#F5F0E6", "#1F2A44", "#C8B89A", "#6B4F3A", "#2F4F3E"],
+    "music": ["classical", "jazz", "indie"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, elegant, cream sweater, cable knit, sweater around neck, white shirt, collared shirt, navy skirt, pleated skirt, loafers, pearl necklace, pearl earrings, handbag, wristwatch, hairband, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "preppy",
+    "name": "Preppy",
+    "vibes": { "preppy": 3, "elegant": 1, "cute": 1 },
+    "description": "Ivy-League polish: crisp collars, cable knits, plaid pleats and loafers — tidy, collegiate and confidently bright.",
+    "pieces": [
+      "oxford button-down shirt",
+      "cable-knit sweater vest",
+      "navy blazer with crest",
+      "polo shirt",
+      "plaid pleated skirt or chinos",
+      "knee socks",
+      "penny loafers"
+    ],
+    "accessories": ["headband", "leather satchel", "classic wristwatch", "ribbon bow", "signet ring"],
+    "palette": ["#1F3A68", "#FFFFFF", "#B22234", "#2E6B4F", "#F2E3C6"],
+    "music": ["indie", "pop", "jazz"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, preppy, white shirt, collared shirt, sweater vest, navy blazer, open blazer, plaid skirt, pleated skirt, kneehighs, loafers, hairband, satchel, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "smart-casual",
+    "name": "Smart Casual",
+    "vibes": { "elegant": 2, "natural": 2, "preppy": 1 },
+    "description": "The easy middle ground between office and weekend: an unstructured blazer, a good knit or crisp shirt, clean trousers and minimal shoes.",
+    "pieces": [
+      "unstructured blazer",
+      "oxford or linen shirt",
+      "fine-gauge knit polo",
+      "slim chinos",
+      "dark straight-leg jeans",
+      "suede loafers or clean leather sneakers",
+      "chelsea boots"
+    ],
+    "accessories": ["leather strap watch", "leather belt", "minimal backpack or messenger bag", "sunglasses"],
+    "palette": ["#2C3E50", "#F4F1EA", "#A68A64", "#7D8B99", "#3B3B3B"],
+    "music": ["jazz", "r-and-b", "city-pop"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, smart casual, navy blazer, open blazer, white shirt, collared shirt, beige pants, brown loafers, belt, wristwatch, hand in pocket, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "gothic",
+    "name": "Gothic",
+    "vibes": { "gothic": 3, "elegant": 2, "romantic": 1 },
+    "description": "All-black drama with a Victorian heart: lace, velvet, corsetry, crosses and silver with a moody, romantic edge.",
+    "pieces": [
+      "high-neck black lace blouse",
+      "velvet maxi skirt",
+      "corset belt",
+      "long black coat",
+      "lace gloves",
+      "platform lace-up boots"
+    ],
+    "accessories": ["silver cross necklace", "velvet choker", "black lace parasol", "silver rings", "lace headdress"],
+    "palette": ["#0B0B0D", "#2A0F1A", "#4B1F3A", "#7A7A85", "#E8E2DA"],
+    "music": ["metal", "rock", "classical"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, gothic fashion, black dress, long dress, lace trim, high collar, long sleeves, corset, lace gloves, platform boots, cross necklace, choker, black nails, dark makeup, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "punk",
+    "name": "Punk",
+    "vibes": { "edgy": 3, "bold": 2, "street": 1 },
+    "description": "Rebellious DIY attitude: studded leather, ripped tartan, safety pins, band tees and combat boots, worn loud and unbothered.",
+    "pieces": [
+      "studded leather biker jacket",
+      "ripped band tee",
+      "DIY patch vest",
+      "red tartan trousers or skirt",
+      "ripped black skinny jeans",
+      "combat boots"
+    ],
+    "accessories": ["studded belt", "safety pins", "chain links", "spiked wristbands", "sew-on patches"],
+    "palette": ["#0F0F10", "#C1121F", "#EDEDED", "#5C5C5C", "#2E3F7F"],
+    "music": ["punk", "rock", "metal"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, punk, black leather jacket, studded jacket, graphic shirt, torn clothes, plaid pants, red plaid, studded belt, chain, safety pin, spiked bracelet, combat boots, ear piercing, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "grunge",
+    "name": "Grunge",
+    "vibes": { "edgy": 3, "cool": 1, "retro": 1, "artsy": 1 },
+    "description": "90s-Seattle 'didn't try' cool: oversized flannels, faded band tees, ripped jeans and beat-up boots layered with zero fuss.",
+    "pieces": [
+      "oversized plaid flannel shirt",
+      "faded band tee",
+      "chunky knit cardigan",
+      "slip dress layered over a tee",
+      "ripped baggy jeans",
+      "worn combat boots or canvas high-tops"
+    ],
+    "accessories": [
+      "slouchy beanie",
+      "layered chain necklaces",
+      "fingerless gloves",
+      "stacked silver rings",
+      "thrifted tote"
+    ],
+    "palette": ["#3B3A36", "#6B2E2E", "#4E5B3C", "#7B8794", "#1A1A1A"],
+    "music": ["rock", "punk", "indie"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, grunge fashion, plaid shirt, flannel, open shirt, layered clothes, graphic shirt, ripped jeans, torn jeans, combat boots, necklace, ring, hands in pockets, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "e-style",
+    "name": "E-Girl / E-Boy",
+    "vibes": { "edgy": 3, "cute": 2, "gothic": 1, "street": 1 },
+    "description": "TikTok-born alt style mixing skater, goth and anime: striped long sleeves under band tees, chains, plaid minis and graphic winged liner.",
+    "pieces": [
+      "striped long-sleeve shirt",
+      "oversized graphic tee",
+      "zip-up hoodie",
+      "black plaid mini skirt",
+      "baggy skater jeans",
+      "chunky platform boots"
+    ],
+    "accessories": ["layered chains", "padlock choker", "wallet chain", "colorful hair clips", "stacked rings"],
+    "palette": ["#0E0E10", "#F2F2F2", "#FF4FA3", "#7A3CFF", "#9B9B9B"],
+    "music": ["punk", "hip-hop", "edm"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, e-girl, striped sleeves, layered sleeves, black shirt, graphic shirt, plaid skirt, black skirt, chain, chain necklace, choker, platform boots, hair clips, eyeliner, blush, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "vintage",
+    "name": "Vintage",
+    "vibes": { "retro": 3, "romantic": 2, "elegant": 1 },
+    "description": "Thrifted and timeless: 50s-to-90s silhouettes like tea dresses, high-waisted trousers, cardigans and leather jackets with real nostalgic character.",
+    "pieces": [
+      "floral tea dress",
+      "collared blouse",
+      "cropped cardigan",
+      "high-waisted mom jeans",
+      "pleated midi skirt",
+      "retro leather jacket",
+      "mary jane shoes"
+    ],
+    "accessories": ["silk headscarf", "cat-eye sunglasses", "vintage handbag", "pearl earrings", "brooch"],
+    "palette": ["#C4553A", "#E8D8B8", "#5B7A5A", "#3F5E8C", "#D9A441"],
+    "music": ["jazz", "city-pop", "rock"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, vintage clothes, retro style, floral print, floral dress, collared dress, puffy short sleeves, brown cardigan, mary janes, frilled socks, handbag, brooch, hairband, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "bohemian",
+    "name": "Bohemian",
+    "vibes": { "natural": 3, "romantic": 2, "artsy": 2 },
+    "description": "Free-spirited and earthy: flowing maxi skirts, crochet, fringe, paisley and layered jewelry with a 70s-festival soul.",
+    "pieces": [
+      "embroidered peasant blouse",
+      "flowy maxi dress",
+      "tiered maxi skirt",
+      "crochet vest",
+      "suede fringe jacket",
+      "flared jeans",
+      "suede ankle boots or sandals"
+    ],
+    "accessories": ["wide-brim felt hat", "layered beaded necklaces", "stacked bangles", "fringe bag", "statement rings"],
+    "palette": ["#C1693C", "#E9D8B8", "#6E7B4F", "#8E4A2E", "#D9A441"],
+    "music": ["folk", "indie", "rock"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, bohemian, white blouse, peasant blouse, long skirt, flowing skirt, floral print, fringe trim, brown vest, beaded necklace, bracelet, sandals, earth tones, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "cottagecore",
+    "name": "Cottagecore",
+    "vibes": { "romantic": 3, "natural": 2, "cute": 2 },
+    "description": "A pastoral daydream of prairie dresses, puff sleeves, gingham, aprons and wildflowers — slow living worn as an outfit.",
+    "pieces": [
+      "puff-sleeve prairie dress",
+      "embroidered blouse",
+      "knit cardigan",
+      "gingham midi skirt",
+      "linen pinafore apron",
+      "mary janes or lace-up boots"
+    ],
+    "accessories": ["woven basket bag", "hair ribbon", "flower crown", "lace collar", "straw hat"],
+    "palette": ["#F4EBD9", "#A8BF8A", "#E8B4B8", "#C49A6C", "#8AA7C7"],
+    "music": ["folk", "indie", "classical"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, cottagecore, white dress, long dress, puffy sleeves, gingham, apron, frills, lace trim, hair ribbon, mary janes, holding basket, flower, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "athleisure",
+    "name": "Athleisure",
+    "vibes": { "sporty": 3, "street": 1, "natural": 1 },
+    "description": "Gym-to-street comfort: matching sets, leggings, track jackets and spotless sneakers that look put-together while you move all day.",
+    "pieces": [
+      "matching zip-up track jacket and joggers",
+      "high-waist leggings",
+      "fitted tank top",
+      "oversized crewneck sweatshirt",
+      "half-zip pullover",
+      "puffer vest",
+      "running sneakers"
+    ],
+    "accessories": ["baseball cap", "sport sunglasses", "smartwatch", "belt bag", "crew socks"],
+    "palette": ["#F5F5F5", "#1E1E1E", "#A7B7A2", "#D9CFC1", "#3F6FD8"],
+    "music": ["pop", "hip-hop", "edm"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, sportswear, track jacket, open jacket, white shirt, track pants, sneakers, baseball cap, fanny pack, smartwatch, water bottle, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "dark-academia",
+    "name": "Dark Academia",
+    "vibes": { "preppy": 3, "retro": 2, "gothic": 1 },
+    "description": "Moody scholar style inspired by old libraries and classic novels: tweed blazers, turtlenecks, wool trousers and oxfords in browns and forest greens.",
+    "pieces": [
+      "tweed blazer",
+      "dark turtleneck",
+      "knitted sweater vest",
+      "wool pleated trousers",
+      "plaid midi skirt",
+      "long wool overcoat",
+      "leather oxford shoes"
+    ],
+    "accessories": ["leather satchel", "round wire-frame glasses", "vintage wristwatch", "wool scarf", "signet ring"],
+    "palette": ["#2B1D14", "#5C4033", "#2F3B2F", "#7A1F2B", "#D8CBB0"],
+    "music": ["classical", "jazz", "indie"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, dark academia, brown blazer, tweed jacket, black turtleneck, brown pants, pleated pants, brown footwear, round eyewear, holding book, satchel, long coat, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "city-boy",
+    "name": "City Boy",
+    "vibes": { "natural": 2, "street": 2, "cool": 1, "artsy": 1 },
+    "description": "Tokyo's relaxed 'City Boy' look from POPEYE magazine: boxy layers, wide trousers, earthy tones and outdoorsy details worn loose and easy.",
+    "pieces": [
+      "oversized button-up shirt over a tee",
+      "boxy knit cardigan",
+      "coach jacket or chore coat",
+      "fleece vest",
+      "wide-leg chinos or fatigue pants",
+      "canvas sneakers or loafers with white socks"
+    ],
+    "accessories": [
+      "bucket hat or 6-panel cap",
+      "canvas tote bag",
+      "round glasses",
+      "white crew socks",
+      "simple digital watch"
+    ],
+    "palette": ["#E8E1D4", "#6B7A55", "#3E4A5C", "#A67C52", "#2B2B2B"],
+    "music": ["city-pop", "indie", "lo-fi"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, casual, oversized shirt, open shirt, white t-shirt, layered clothes, wide-leg pants, khaki pants, white socks, sneakers, tote bag, round eyewear, earth tones, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "coquette",
+    "name": "Coquette",
+    "vibes": { "romantic": 3, "cute": 2, "elegant": 1 },
+    "description": "Hyper-feminine and flirtatious: satin bows, lace trims, pale pink, ballet flats and pearls with a dreamy, vintage-doll sweetness.",
+    "pieces": [
+      "lace-trim blouse",
+      "puff-sleeve mini dress",
+      "cardigan with bow details",
+      "ruffled mini skirt",
+      "white knee socks",
+      "ballet flats or mary janes"
+    ],
+    "accessories": ["satin hair bows", "pearl necklace", "heart locket", "lace-trimmed socks", "small bow handbag"],
+    "palette": ["#FADADD", "#FFF7F2", "#F4B6C2", "#D98BA5", "#E9DCC9"],
+    "music": ["pop", "indie", "classical"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, coquette, pink dress, frilled dress, lace trim, puffy sleeves, hair bow, pink bow, ribbon, white socks, frilled socks, mary janes, pearl necklace, small handbag, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "visual-kei",
+    "name": "Visual Kei",
+    "vibes": { "gothic": 3, "bold": 2, "edgy": 2, "fantasy": 1 },
+    "description": "Japanese rock-stage glam: dramatic makeup, teased hair, androgynous silhouettes and a mash-up of Victorian, punk and theatrical black-and-silver pieces.",
+    "pieces": [
+      "long buckled black coat",
+      "ruffled Victorian shirt",
+      "asymmetric layered tunic",
+      "leather trousers",
+      "lace or mesh arm sleeves",
+      "platform boots"
+    ],
+    "accessories": ["silver chains", "cross jewelry", "layered studded belts", "leather gloves", "choker"],
+    "palette": ["#0A0A0C", "#5B0E1F", "#3A1E4F", "#BFC3CC", "#F1EEF2"],
+    "music": ["rock", "metal", "j-pop"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, visual kei, black coat, long coat, belt, buckle, frilled shirt, leather pants, platform boots, chain, cross necklace, black gloves, choker, eyeliner, black nails, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "workwear",
+    "name": "Workwear",
+    "vibes": { "street": 2, "natural": 2, "retro": 1 },
+    "description": "Rugged utility classics from the factory floor: chore coats, carpenter pants, raw denim and boots that look better the more you wear them.",
+    "pieces": [
+      "canvas chore coat",
+      "heavy flannel or chambray shirt",
+      "thermal henley",
+      "double-knee carpenter pants",
+      "raw denim jeans",
+      "overalls",
+      "moc-toe work boots"
+    ],
+    "accessories": ["knit watch cap", "canvas tote", "leather belt", "bandana", "carabiner keyring"],
+    "palette": ["#8B5A2B", "#2F3E46", "#4B5D3A", "#1F3A5F", "#D9C7A7"],
+    "music": ["rock", "folk", "hip-hop"],
+    "pixaiPrompt": "1boy, solo, full body, standing, looking at viewer, workwear, brown jacket, canvas jacket, open jacket, plaid shirt, sleeves rolled up, work pants, brown pants, brown boots, bandana, belt, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "avant-garde",
+    "name": "Avant-Garde",
+    "vibes": { "bold": 3, "artsy": 3, "edgy": 1, "fantasy": 1 },
+    "description": "Fashion as wearable art: sculptural silhouettes, deconstructed tailoring, asymmetry and unexpected materials that challenge what clothes should look like.",
+    "pieces": [
+      "sculptural oversized coat",
+      "deconstructed asymmetric blazer",
+      "draped layered tunic",
+      "wide hakama-style trousers",
+      "pleated statement skirt",
+      "architectural platform shoes or split-toe boots"
+    ],
+    "accessories": ["sculptural statement earrings", "geometric bag", "oversized eyewear", "ear cuffs", "long gloves"],
+    "palette": ["#0B0B0B", "#F5F5F2", "#C9C3B8", "#B11226", "#6A6A6A"],
+    "music": ["edm", "indie", "classical"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, avant-garde, high fashion, asymmetrical clothes, oversized coat, layered clothes, black and white, wide sleeves, wide-leg pants, platform shoes, statement earrings, geometric pattern, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "soft-aesthetic",
+    "name": "Soft Aesthetic",
+    "vibes": { "cute": 3, "romantic": 2, "natural": 1 },
+    "description": "Gentle, cozy pastels: fluffy knits, pleated skirts, cloud-soft cardigans and heart details with a dreamy, kawaii warmth.",
+    "pieces": [
+      "fluffy pastel cardigan",
+      "oversized knit sweater",
+      "frilly-collar blouse",
+      "pastel knit vest",
+      "pleated tennis skirt",
+      "soft wide-leg trousers",
+      "white sneakers or mary janes"
+    ],
+    "accessories": ["claw clips and hair clips", "scrunchies", "heart-shaped bag", "plush keychain", "pearl hairpins"],
+    "palette": ["#FCE4EC", "#E3F2FD", "#FFF9C4", "#E1D5F5", "#FFFFFF"],
+    "music": ["k-pop", "lo-fi", "j-pop"],
+    "pixaiPrompt": "1girl, solo, full body, standing, looking at viewer, pastel colors, pink cardigan, fluffy cardigan, white blouse, frilled collar, pleated skirt, white skirt, white socks, loafers, hair clip, heart-shaped bag, smile, simple background, light pink background, soft lighting"
+  }
+]

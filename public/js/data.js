@@ -1,0 +1,109 @@
+// Loads the JSON catalogs once and indexes them. Missing files degrade to empty lists so the
+// rest of the site keeps working (the scan just has fewer options).
+
+const FILES = ['hairstyles', 'anime', 'icons', 'colors', 'fashion', 'taste'];
+const OPTIONAL = ['assets/hair/manifest.json', 'assets/fashion/manifest.json'];
+
+let data = null;
+let loading = null;
+
+export function loadData(onProgress = () => {}) {
+  if (data) return Promise.resolve(data);
+  if (loading) return loading;
+  let done = 0;
+  const total = FILES.length + OPTIONAL.length;
+  const tick = () => onProgress(++done / total);
+
+  const getJson = (url, fallback) =>
+    fetch(url, { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : fallback))
+      .catch(() => fallback)
+      .finally(tick);
+
+  loading = Promise.all([
+    ...FILES.map((f) => getJson(`data/${f}.json`, f === 'taste' ? {} : [])),
+    ...OPTIONAL.map((u) => getJson(u, [])),
+  ]).then((all) => {
+    const [hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt] = all;
+    data = index({ hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt });
+    return data;
+  });
+  return loading;
+}
+
+export function getData() {
+  if (!data) throw new Error('data not loaded yet');
+  return data;
+}
+
+function index(d) {
+  const arr = (x) => (Array.isArray(x) ? x : []);
+  d.hairstyles = arr(d.hairstyles);
+  d.anime = arr(d.anime).map((c) => ({ ...c, kind: 'anime' }));
+  d.icons = arr(d.icons).map((c) => ({ ...c, kind: c.kind === 'fictional' ? 'fictional' : 'irl' }));
+  d.colors = arr(d.colors);
+  d.fashion = arr(d.fashion);
+  d.taste = d.taste && typeof d.taste === 'object' ? d.taste : {};
+  const byId = (list) => new Map(list.map((x) => [x.id, x]));
+  d.hairById = byId(d.hairstyles);
+  d.animeById = byId(d.anime);
+  d.iconById = byId(d.icons);
+  d.colorById = byId(d.colors);
+  d.fashionById = byId(d.fashion);
+  d.hairArt = new Set(arr(d.hairArt));
+  d.fashionArt = new Set(arr(d.fashionArt));
+  // who wears each hairstyle (characters), for detail pages
+  d.wearers = new Map();
+  for (const c of [...d.anime, ...d.icons]) {
+    for (const hid of c.hairstyles || []) {
+      if (!d.wearers.has(hid)) d.wearers.set(hid, []);
+      d.wearers.get(hid).push(c);
+    }
+  }
+  return d;
+}
+
+/** Display label for any taste/profile vocabulary id, from taste.json labels. */
+export function label(group, id) {
+  const l = data?.taste?.labels?.[group]?.[id];
+  if (l) return l;
+  return String(id ?? '').replace(/-/g, ' ').replace(/\b\w/g, (m) => m.toUpperCase());
+}
+export function hint(group, id) { return data?.taste?.hints?.[group]?.[id] || ''; }
+
+export function hairName(id) { return data?.hairById.get(id)?.name || label('hair', id); }
+export function colorName(id) { return data?.colorById.get(id)?.name || label('color', id); }
+
+/** Local illustration for a hairstyle (PixAI art) if we have it. */
+export function hairImage(id) { return data?.hairArt.has(id) ? `assets/hair/${id}.webp` : null; }
+export function fashionImage(id) { return data?.fashionArt.has(id) ? `assets/fashion/${id}.webp` : null; }
+
+export function characterById(kind, id) {
+  if (kind === 'anime') return data?.animeById.get(id) || null;
+  return data?.iconById.get(id) || null;
+}
+
+/** Normalise a character into a scan target. */
+export function characterTarget(c) {
+  const conf = [1, 0.9, 0.7];
+  return {
+    kind: c.kind === 'anime' ? 'anime' : 'icon',
+    id: c.id,
+    name: c.name,
+    image: c.image || null,
+    hairHex: c.hairHex || null,
+    hairstyles: (c.hairstyles || []).slice(0, 3).map((id, i) => ({ id, confidence: conf[i] ?? 0.6 })),
+    hairColors: c.hairColor ? [c.hairColor] : [],
+  };
+}
+
+export function hairstyleTarget(hs) {
+  return {
+    kind: 'hairstyle',
+    id: hs.id,
+    name: hs.name,
+    image: hairImage(hs.id),
+    hairstyles: [{ id: hs.id, confidence: 1 }],
+    hairColors: [],
+  };
+}
