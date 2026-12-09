@@ -10,6 +10,7 @@ import { renderScan } from './ui/scan.js';
 import { renderResult } from './ui/result.js';
 import { renderHairstyles, renderCharacters } from './ui/browse.js';
 import { renderFilms } from './ui/films.js';
+import { renderWigs } from './ui/wigs.js';
 import { renderMe, renderCredits } from './ui/profile.js';
 import { openAuth } from './ui/auth.js';
 import { closeAllModals } from './ui/modal.js';
@@ -95,6 +96,7 @@ route('/result', renderResult);
 route('/hairstyles', renderHairstyles);
 route('/characters', renderCharacters);
 route('/films', renderFilms);
+route('/wigs', renderWigs);
 route('/me', renderMe);
 route('/credits', renderCredits);
 
@@ -114,7 +116,7 @@ function onRoute(path) {
     if (a.dataset.nav === section) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   });
-  const titles = { '': 'Find the haircut that fits you', scan: 'Style scan', result: 'Your report', hairstyles: 'Hairstyles', characters: 'Characters', films: 'Anime & films', me: 'Saved reports', credits: 'Credits' };
+  const titles = { '': 'Find the haircut that fits you', scan: 'Style scan', result: 'Your report', hairstyles: 'Hairstyles', characters: 'Characters', films: 'Anime, movies & games', wigs: 'Wigs', me: 'Saved reports', credits: 'Credits' };
   document.title = `${titles[section] ?? 'Not found'} | CUTSCENE`;
 }
 

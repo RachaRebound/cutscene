@@ -139,3 +139,35 @@
 .film__title { font-size: var(--t-lg); line-height: 1.15; margin: 0; }
 .film__count { font-size: var(--t-sm); font-weight: 700; color: var(--fg-2); }
 .films__examples { margin-top: 10px; align-items: center; }
+
+/* ---- Wigs page ---- */
+.wig-filters { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+.wig-heading { margin: 2.2rem 0 1rem; }
+.wig-foryou { margin-top: 1.6rem; }
+.wig-foryou > h2 { margin-bottom: .3rem; }
+.wigs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 1.1rem; margin-top: 1rem; }
+.wig { display: grid; grid-template-columns: 110px 1fr; gap: .9rem; border: 3px solid #000; border-radius: 22px; padding: .8rem; background: var(--surface, #fff); box-shadow: 4px 4px 0 #000; height: 100%; }
+.wig__img { padding: 0; border: 2px solid #000; border-radius: 14px; overflow: hidden; background: none; cursor: pointer; align-self: start; aspect-ratio: 3 / 4; }
+.wig__img img, .wig__img .ph { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
+.wig__body { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.wig__body > .tag { align-self: flex-start; }
+.wig__title { font-size: 1.1rem; margin: 0; line-height: 1.2; }
+.wig__sub { margin: 0; font-size: .85rem; opacity: .75; }
+.wig__hair { margin: 0; font-size: .85rem; display: flex; align-items: center; gap: .4rem; }
+.wig__swatch { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #000; background: var(--c); flex: none; }
+.wig__shops { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .2rem; }
+.wig__shop { font-size: .78rem; padding: .2rem .55rem; text-decoration: none; display: inline-flex; align-items: center; gap: .25rem; }
+.wig__shop svg { width: 12px; height: 12px; }
+.wig__shop--rent { background: var(--accent-2, #ffe36e); color: #000; }
+.wig__colors { display: flex; flex-wrap: wrap; gap: .35rem; }
+.wig__color { width: 24px; height: 24px; border-radius: 50%; border: 2px solid #000; background: var(--c); cursor: pointer; padding: 0; }
+.wig__color[aria-pressed="true"] { outline: 3px solid var(--accent, #ff5a6a); outline-offset: 2px; }
+.wig__similar { margin-top: .3rem; }
+.who-wears--small button { width: 62px; }
+.who-wears--small span { font-size: .65rem; }
+.wig__picks { display: grid; gap: .3rem; }
+.wig__pick { display: grid; grid-template-columns: 40px 1fr; gap: .1rem .5rem; align-items: center; font-size: .8rem; text-decoration: none; color: inherit; border: 2px solid #000; border-radius: 10px; padding: .25rem; }
+.wig__pick img { width: 40px; height: 40px; object-fit: cover; border-radius: 6px; grid-row: span 2; }
+.wig-note { margin-top: 2rem; font-size: .8rem; opacity: .7; }
+.wig-slot { display: contents; }
+.btn svg { width: 1.1em; height: 1.1em; }

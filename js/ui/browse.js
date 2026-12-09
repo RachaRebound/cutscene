@@ -5,10 +5,28 @@ import { store } from '../state.js';
 import { hairCard, characterCard } from './cards.js';
 import { openHairstyle, openCharacter } from './details.js';
 import { filterChips } from './picker.js';
+import { buildSeries, searchSeries, scoreSeries, norm, textHit } from '../engine/series-search.js';
+
+// One search for every page: a name, a title (or its acronym, e.g. "aot"), or a hairstyle all work everywhere.
+let seriesCache = null;
+function allSeries() {
+  const d = getData();
+  if (!seriesCache || seriesCache.d !== d) seriesCache = { d, list: buildSeries(d.anime, d.icons) };
+  return seriesCache.list;
+}
+/** Characters that match q by their own name or by the title they come from. */
+export function charactersFor(q) {
+  const d = getData();
+  const hits = new Set([...d.anime, ...d.icons].filter((c) => textHit(c.name, q)));
+  // when a name matches, only add titles that match well (not loose typo matches: "gojo" must not bring in JoJo)
+  const min = hits.size ? 45 : 1;
+  for (const s of searchSeries(allSeries(), q)) if (scoreSeries(s, norm(q)) >= min) for (const c of s.chars) hits.add(c);
+  return hits;
+}
 
 const PAGE = 48;
 
-function browsePage(main, { kana, title, lead, items, searchText, filters, sorts, renderItem, emptyText, extraHead }) {
+function browsePage(main, { kana, title, lead, items, searchText, prepare, filters, sorts, renderItem, emptyText, extraHead }) {
   const state = { q: '', shown: PAGE, sort: sorts[0][0], f: Object.fromEntries(filters.map((f) => [f.key, 'all'])) };
   const search = h('input.input', { type: 'search', placeholder: 'Search', 'aria-label': `Search ${title.toLowerCase()}` });
   const sortSel = h('select.select.select--sm', { 'aria-label': 'Sort by' }, sorts.map(([v, t]) => h('option', { value: v }, t)));
@@ -23,7 +41,8 @@ function browsePage(main, { kana, title, lead, items, searchText, filters, sorts
 
   const draw = () => {
     const q = state.q.trim().toLowerCase();
-    let list = items.filter((it) => (!q || searchText(it).includes(q)) && filters.every((f) => state.f[f.key] === 'all' || f.test(it, state.f[f.key])));
+    const extra = q && prepare ? prepare(q) : null;
+    let list = items.filter((it) => (!q || searchText(it).includes(q) || textHit(searchText(it), q) || (extra && extra(it))) && filters.every((f) => state.f[f.key] === 'all' || f.test(it, state.f[f.key])));
     const sorter = sorts.find((s) => s[0] === state.sort)?.[2];
     if (sorter) list = [...list].sort(sorter);
     grid.textContent = '';
@@ -72,6 +91,7 @@ export function renderHairstyles(main) {
     lead: `All ${d.hairstyles.length} cuts, each with face-shape ratings, styling steps and what to tell your barber.${you ? '' : ' Do a style scan to see which suit your face.'}`,
     items: d.hairstyles,
     searchText: (hs) => (hs._q ||= [hs.name, ...(hs.aka || []), hs.description].join(' ').toLowerCase()),
+    prepare: (q) => { const ids = new Set([...charactersFor(q)].flatMap((c) => c.hairstyles || [])); return (hs) => ids.has(hs.id); },
     filters: [
       { key: 'length', name: 'Length', options: lengths, test: (hs, v) => hs.length === v },
       { key: 'pres', name: 'Style', options: [['masc', 'Masculine'], ['fem', 'Feminine'], ['unisex', 'Unisex']], test: (hs, v) => hs.presentation === v },
@@ -106,6 +126,7 @@ export function renderCharacters(main, params, query) {
     extraHead: tabs,
     items,
     searchText: (c) => (c._q ||= [c.name, c.series, c.knownFor, c.country, ...(c.hairstyles || []).map((id) => d.hairById.get(id)?.name)].filter(Boolean).join(' ').toLowerCase()),
+    prepare: (q) => { const hits = charactersFor(q); return (c) => hits.has(c) || [...hits].some((h) => h.id === c.id && h.kind === c.kind); },
     filters,
     sorts: [
       ['az', 'A to Z', (a, b) => a.name.localeCompare(b.name)],
