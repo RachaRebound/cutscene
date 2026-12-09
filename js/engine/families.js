@@ -18,17 +18,17 @@ const VIBE_INDEX = new Map(VIBES.map((v, i) => [v, i]));
 const LENGTHS = ['buzz', 'short', 'medium', 'long', 'extra-long'];
 const TEXTURES = ['straight', 'wavy', 'curly', 'coily'];
 
-// [id, name, description, members]. Each of the 115 canonical ids (docs/DATA_SCHEMA.md, section 2) appears exactly once.
+// [id, name, description, members]. Each of the 118 canonical ids (docs/DATA_SCHEMA.md, section 2) appears exactly once.
 const TABLE = [
   ['fade', 'Fades & undercuts', 'Clipper-short sides that blend or cut sharply into the top.',
-    ['buzz-cut', 'high-and-tight', 'buzz-design', 'taper-fade', 'skin-fade', 'burst-fade', 'undercut',
+    ['bald', 'buzz-cut', 'high-and-tight', 'buzz-design', 'taper-fade', 'skin-fade', 'burst-fade', 'undercut',
       'disconnected-undercut']],
   ['crop', 'Crops & short classics', 'Short, low-fuss cuts with a little texture or fringe on top.',
     ['crew-cut', 'french-crop', 'textured-crop', 'caesar-cut', 'ivy-league', 'edgar-cut']],
   ['k-style', 'K-style cuts', 'Soft Korean-style fringes, parts and perms with a rounded, airy shape.',
     ['two-block', 'comma-hair', 'curtain-hair', 'korean-perm', 'messy-fringe', 'mushroom-cut', 'bowl-cut']],
   ['flow', 'Flow & longer cuts', 'Medium-to-long hair that sweeps back or falls naturally with movement.',
-    ['middle-part-flow', 'bro-flow', 'surfer-hair', 'long-layers-masc', 'tousled-medium']],
+    ['middle-part-flow', 'bro-flow', 'surfer-hair', 'long-layers-masc', 'tousled-medium', 'rocker-long']],
   ['mullet-shag', 'Mullets, shags & wolf cuts', 'Choppy, lived-in layers with weight at the crown or the back.',
     ['mullet', 'wolf-cut', 'shag', 'hush-cut', 'octopus-cut', 'jellyfish-cut']],
   ['bob', 'Bobs & lobs', 'Cuts that end between the jaw and the collarbone.',
@@ -58,7 +58,7 @@ const TABLE = [
   ['punk', 'Punk, emo & alt', 'Spikes, shaved sections and dramatic fringes.',
     ['faux-hawk', 'mohawk', 'liberty-spikes', 'visual-kei', 'emo-fringe', 'scene-hair', 'hair-over-eye', 'side-shave']],
   ['anime-special', 'Anime signatures', 'Iconic anime silhouettes you rarely see on the street.',
-    ['spiky-hair', 'hime-cut', 'drill-curls']],
+    ['spiky-hair', 'hime-cut', 'drill-curls', 'wild-mane']],
 ];
 
 // Families that share real structure (a lob and shoulder layers, cornrows and Dutch braids...). A related pair earns a
@@ -74,7 +74,7 @@ const RELATED_PAIRS = [
 // Minimum length of each canonical style (docs/DATA_SCHEMA.md, section 2). Only used when similarity is asked for bare
 // ids that have no hairstyle object behind them.
 const CANON_LENGTH_TEXT = {
-  buzz: 'buzz-cut high-and-tight buzz-design waves-360',
+  buzz: 'bald buzz-cut high-and-tight buzz-design waves-360',
   short: 'crew-cut french-crop textured-crop caesar-cut ivy-league edgar-cut taper-fade skin-fade burst-fade undercut ' +
     'side-part hard-part-comb-over pompadour quiff slick-back faux-hawk mohawk spiky-hair two-block comma-hair ' +
     'korean-perm messy-fringe mushroom-cut bowl-cut curly-fringe curly-top-fade tapered-afro high-top-fade frohawk ' +
@@ -84,7 +84,7 @@ const CANON_LENGTH_TEXT = {
     'hair-over-eye mullet wolf-cut shag bro-flow surfer-hair tousled-medium afro curly-shag side-shave lob y2k-flip ' +
     'jellyfish-cut hush-cut octopus-cut shoulder-layers feathered-70s curtain-bangs blunt-bangs see-through-bangs ' +
     'side-swept-bangs bettie-bangs half-up-bun victory-rolls',
-  long: 'man-bun top-knot long-layers-masc locs box-braids fulani-braids silk-press spiral-curls hime-cut butterfly-cut ' +
+  long: 'rocker-long wild-mane man-bun top-knot long-layers-masc locs box-braids fulani-braids silk-press spiral-curls hime-cut butterfly-cut ' +
     'long-layers v-cut sleek-straight beach-waves hollywood-waves high-ponytail low-ponytail side-ponytail twin-tails ' +
     'low-pigtails bubble-ponytail braided-ponytail space-buns messy-bun ballerina-bun half-up chignon french-twist ' +
     'elegant-updo drill-curls french-braid dutch-braids fishtail-braid crown-braid side-braid beehive',

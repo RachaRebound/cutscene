@@ -65,6 +65,16 @@ function targetButton(target) {
   return btn;
 }
 
+// A vertical mouse wheel over a sideways row scrolls the row; at either end the page scrolls as usual.
+function wheelSideways(e) {
+  const row = e.currentTarget;
+  if (e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || row.scrollWidth <= row.clientWidth) return;
+  const max = row.scrollWidth - row.clientWidth;
+  if ((e.deltaY < 0 && row.scrollLeft <= 0) || (e.deltaY > 0 && row.scrollLeft >= max - 1)) return;
+  e.preventDefault();
+  row.scrollLeft += e.deltaY;
+}
+
 export function openHairstyle(id, { match } = {}) {
   const d = getData();
   const hs = d.hairById.get(id);
@@ -97,7 +107,7 @@ export function openHairstyle(id, { match } = {}) {
     hs.styling?.length ? h('div', h('h3', 'How to style it'), h('ol.numlist', hs.styling.map((s) => h('li', s)))) : null,
     hs.products?.length ? h('div', h('h3', 'Products'), h('div.tags', hs.products.map((p) => h('span.tag', p)))) : null,
     wearers.length ? h('div', h('h3', 'Characters with this cut'),
-      h('div.who-wears', wearers.map((c) => h('button', { type: 'button', onClick: () => { modal.close(); openCharacter(c.kind, c.id); } },
+      h('div.who-wears', { onWheel: wheelSideways }, wearers.map((c) => h('button', { type: 'button', onClick: () => { modal.close(); openCharacter(c.kind, c.id); } },
         picture({ src: c.image, alt: '', phColor: c.hairHex, phText: c.name.slice(0, 2) }), h('span', c.name))))) : null,
     h('div.detail__actions', targetButton(hairstyleTarget(hs)),
       h('a.btn.btn--ghost', { href: '#/scan', onClick: () => modal.close() }, 'Start style scan')),

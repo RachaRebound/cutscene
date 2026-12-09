@@ -836,11 +836,11 @@
       "smart-casual",
       "old-money"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/NadechKugimiya2014.jpg/500px-NadechKugimiya2014.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Nadech_Kugimiya_Signing_for_Thaitv3_Calendars_2013.JPG/500px-Nadech_Kugimiya_Signing_for_Thaitv3_Calendars_2013.JPG",
     "imageCredit": {
-      "author": "Afropraew",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:NadechKugimiya2014.jpg"
+      "author": "Soluckypictures",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nadech_Kugimiya_Signing_for_Thaitv3_Calendars_2013.JPG"
     },
     "url": "https://en.wikipedia.org/wiki/Nadech_Kugimiya"
   },
@@ -1905,11 +1905,11 @@
       "vintage",
       "punk"
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nirvana_around_1992_%28cropped%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Kurt_Cobain_1986_(cropped).png/500px-Kurt_Cobain_1986_(cropped).png",
     "imageCredit": {
-      "author": "P.B. Rage from USA",
-      "license": "CC BY-SA 2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_%28cropped%29.jpg"
+      "author": "Unknown author",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Kurt_Cobain_1986_(cropped).png"
     },
     "url": "https://en.wikipedia.org/wiki/Kurt_Cobain"
   },
@@ -5158,5 +5158,680 @@
     "image": null,
     "imageCredit": null,
     "url": "https://en.wikipedia.org/wiki/The_Fifth_Element"
+  },
+  {
+    "id": "sek-loso",
+    "name": "Sek Loso",
+    "kind": "irl",
+    "knownFor": "Rock singer & guitarist (Loso)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "rocker-long",
+      "shag"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "Long, loose rock-star hair, often under a bandana or a cap: Thai rock royalty.",
+    "vibes": [
+      "edgy",
+      "retro",
+      "cool"
+    ],
+    "fashion": [
+      "grunge",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sek_Loso_in_concert_2005.jpg",
+    "imageCredit": {
+      "author": "Daniel N. Reid from Koh Samui, Thailand",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sek_Loso_in_concert_2005.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Seksan_Sukpimai"
+  },
+  {
+    "id": "cj-san-andreas",
+    "name": "Carl \"CJ\" Johnson",
+    "kind": "fictional",
+    "knownFor": "Grand Theft Auto: San Andreas (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "buzz-cut",
+      "bald"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "A close buzz down to the skin (the barber-shop \"bald\" option, of course). Grove Street, home.",
+    "vibes": [
+      "street",
+      "bold"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Carl_Johnson_(Grand_Theft_Auto)"
+  },
+  {
+    "id": "kratos",
+    "name": "Kratos",
+    "kind": "fictional",
+    "knownFor": "God of War (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#1A1817",
+    "hairNote": "A shaved bald head and a thick beard: the Ghost of Sparta.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Kratos_(God_of_War)"
+  },
+  {
+    "id": "agent-47",
+    "name": "Agent 47",
+    "kind": "fictional",
+    "knownFor": "Hitman (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151415",
+    "hairNote": "Perfectly bald, with a barcode tattooed on the back of the head.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "smart-casual",
+      "minimalist"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Agent_47"
+  },
+  {
+    "id": "sephiroth",
+    "name": "Sephiroth",
+    "kind": "fictional",
+    "knownFor": "Final Fantasy VII (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "waist-length",
+      "long-layers-masc"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#D5D8DE",
+    "hairNote": "Extremely long, straight silver hair with two strands framing the face.",
+    "vibes": [
+      "elegant",
+      "gothic",
+      "fantasy"
+    ],
+    "fashion": [
+      "gothic",
+      "avant-garde"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Sephiroth_(Final_Fantasy)"
+  },
+  {
+    "id": "zack-fair",
+    "name": "Zack Fair",
+    "kind": "fictional",
+    "knownFor": "Final Fantasy VII (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Long black spikes swept back, with one strand falling forward.",
+    "vibes": [
+      "cool",
+      "sporty"
+    ],
+    "fashion": [
+      "techwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Zack_Fair"
+  },
+  {
+    "id": "kazuya-mishima",
+    "name": "Kazuya Mishima",
+    "kind": "fictional",
+    "knownFor": "Tekken (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "spiky-hair"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Black hair gelled straight up and back into stiff spikes.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Kazuya_Mishima.jpg/500px-Kazuya_Mishima.jpg",
+    "imageCredit": {
+      "author": "Bandai Namco Entertainment America",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kazuya_Mishima.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Kazuya_Mishima"
+  },
+  {
+    "id": "jin-kazama",
+    "name": "Jin Kazama",
+    "kind": "fictional",
+    "knownFor": "Tekken (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Spiky black hair with a pointed fringe falling between the eyes.",
+    "vibes": [
+      "cool",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Jin_Kazama_Tekken_8.png/500px-Jin_Kazama_Tekken_8.png",
+    "imageCredit": {
+      "author": "Bandai Namco Entertainment America",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jin_Kazama_Tekken_8.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jin_Kazama"
+  },
+  {
+    "id": "ryu-street-fighter",
+    "name": "Ryu",
+    "kind": "fictional",
+    "knownFor": "Street Fighter (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#161417",
+    "hairNote": "Short, rough black hair tied with a long red headband.",
+    "vibes": [
+      "sporty",
+      "natural"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Ryu_(Street_Fighter)"
+  },
+  {
+    "id": "ken-masters",
+    "name": "Ken Masters",
+    "kind": "fictional",
+    "knownFor": "Street Fighter (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "bro-flow",
+      "surfer-hair"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E3C063",
+    "hairNote": "Long, flowing blonde hair pushed back: the flashy rival.",
+    "vibes": [
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure",
+      "streetwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Ken_Masters"
+  },
+  {
+    "id": "dante-dmc",
+    "name": "Dante",
+    "kind": "fictional",
+    "knownFor": "Devil May Cry (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "curtain-hair"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#E8E9EE",
+    "hairNote": "Messy white hair parted in the middle and falling over the eyes.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "grunge",
+      "punk"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Dante_(Devil_May_Cry)"
+  },
+  {
+    "id": "vergil-dmc",
+    "name": "Vergil",
+    "kind": "fictional",
+    "knownFor": "Devil May Cry (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "slick-back"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#E9EAEF",
+    "hairNote": "White hair slicked straight back: Dante's colder twin.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "dark-academia",
+      "smart-casual"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Vergil_(Devil_May_Cry)"
+  },
+  {
+    "id": "kazuma-kiryu",
+    "name": "Kazuma Kiryu",
+    "kind": "fictional",
+    "knownFor": "Yakuza / Like a Dragon (game)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "pompadour"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#4A3328",
+    "hairNote": "Brown hair combed up and back in a tidy slick: the Dragon of Dojima.",
+    "vibes": [
+      "cool",
+      "retro"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Kazuma_Kiryu"
+  },
+  {
+    "id": "wolverine",
+    "name": "Wolverine (Logan)",
+    "kind": "fictional",
+    "knownFor": "X-Men (Marvel comics & films)",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "faux-hawk",
+      "spiky-hair"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151316",
+    "hairNote": "Black hair flared up into two points at the sides, plus the mutton chops.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "workwear",
+      "grunge"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Wolverine_(character)"
+  },
+  {
+    "id": "thor-marvel",
+    "name": "Thor",
+    "kind": "fictional",
+    "knownFor": "Marvel comics & films",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "undercut"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D8B45A",
+    "hairNote": "Long golden hair (or a short undercut after Ragnarok).",
+    "vibes": [
+      "bold",
+      "fantasy"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)"
+  },
+  {
+    "id": "loki-marvel",
+    "name": "Loki",
+    "kind": "fictional",
+    "knownFor": "Marvel comics & films",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "long-layers-masc"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#101012",
+    "hairNote": "Black hair slicked back and grown long behind the ears.",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "dark-academia",
+      "smart-casual"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Loki_(Marvel_Comics)"
+  },
+  {
+    "id": "black-widow",
+    "name": "Black Widow (Natasha Romanoff)",
+    "kind": "fictional",
+    "knownFor": "Marvel comics & films",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "lob",
+      "hollywood-waves"
+    ],
+    "hairColor": "copper",
+    "hairHex": "#B5492B",
+    "hairNote": "Red hair in soft, glossy waves around the collarbone.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist",
+      "techwear"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Black_Widow_(Natasha_Romanova)"
+  },
+  {
+    "id": "storm-marvel",
+    "name": "Storm",
+    "kind": "fictional",
+    "knownFor": "X-Men (Marvel comics & films)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "mohawk"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#F1F1F4",
+    "hairNote": "Long, flowing white hair (and, famously, a punk mohawk in the 80s).",
+    "vibes": [
+      "bold",
+      "elegant",
+      "fantasy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+    "id": "scarlet-witch",
+    "name": "Scarlet Witch (Wanda)",
+    "kind": "fictional",
+    "knownFor": "Marvel comics & films",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "beach-waves"
+    ],
+    "hairColor": "auburn",
+    "hairHex": "#7A2E25",
+    "hairNote": "Long auburn hair in loose waves.",
+    "vibes": [
+      "romantic",
+      "fantasy"
+    ],
+    "fashion": [
+      "bohemian"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Scarlet_Witch"
+  },
+  {
+    "id": "superman",
+    "name": "Superman (Clark Kent)",
+    "kind": "fictional",
+    "knownFor": "DC comics & films",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "hard-part-comb-over"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121318",
+    "hairNote": "Short black hair in a clean side part with the famous S-curl in front.",
+    "vibes": [
+      "preppy",
+      "bold"
+    ],
+    "fashion": [
+      "preppy",
+      "smart-casual"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Superman"
+  },
+  {
+    "id": "wonder-woman",
+    "name": "Wonder Woman",
+    "kind": "fictional",
+    "knownFor": "DC comics & films",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "beach-waves"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Long, thick black waves under a golden tiara.",
+    "vibes": [
+      "bold",
+      "elegant"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Wonder_Woman"
+  },
+  {
+    "id": "joker-dc",
+    "name": "The Joker",
+    "kind": "fictional",
+    "knownFor": "DC comics & films",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "shag"
+    ],
+    "hairColor": "emerald",
+    "hairHex": "#3E8A3A",
+    "hairNote": "Green hair slicked back, or shaggy and greasy in the film versions.",
+    "vibes": [
+      "edgy",
+      "gothic",
+      "bold"
+    ],
+    "fashion": [
+      "avant-garde",
+      "vintage"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Joker_(character)"
+  },
+  {
+    "id": "aquaman",
+    "name": "Aquaman",
+    "kind": "fictional",
+    "knownFor": "DC comics & films",
+    "country": null,
+    "gender": "male",
+    "hairstyles": [
+      "rocker-long",
+      "beach-waves"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3E2B",
+    "hairNote": "Long, salty brown waves to the chest with a full beard.",
+    "vibes": [
+      "bold",
+      "natural"
+    ],
+    "fashion": [
+      "bohemian"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Aquaman"
+  },
+  {
+    "id": "raven-dc",
+    "name": "Raven",
+    "kind": "fictional",
+    "knownFor": "Teen Titans (DC)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "blunt-bob"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#5B3F8C",
+    "hairNote": "A short, sleek violet bob under a dark hood.",
+    "vibes": [
+      "gothic",
+      "cool"
+    ],
+    "fashion": [
+      "gothic"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Raven_(DC_Comics)"
+  },
+  {
+    "id": "starfire-dc",
+    "name": "Starfire",
+    "kind": "fictional",
+    "knownFor": "Teen Titans (DC)",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#D2402A",
+    "hairNote": "Extremely long, straight bright-red hair.",
+    "vibes": [
+      "cute",
+      "bold"
+    ],
+    "fashion": [
+      "y2k"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Starfire"
+  },
+  {
+    "id": "poison-ivy",
+    "name": "Poison Ivy",
+    "kind": "fictional",
+    "knownFor": "DC comics",
+    "country": null,
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "hollywood-waves"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#B7322A",
+    "hairNote": "Long, wild red waves woven with leaves.",
+    "vibes": [
+      "romantic",
+      "fantasy"
+    ],
+    "fashion": [
+      "bohemian",
+      "cottagecore"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "url": "https://en.wikipedia.org/wiki/Poison_Ivy_(character)"
   }
 ]
