@@ -813,6 +813,38 @@
     "url": "https://en.wikipedia.org/wiki/Mario_Maurer"
   },
   {
+    "id": "nadech-kugimiya",
+    "name": "Nadech Kugimiya",
+    "kind": "irl",
+    "knownFor": "Actor (Khun Chai Puttipong, Kleun Cheewit)",
+    "country": "Thailand",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "tousled-medium",
+      "two-block"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A22",
+    "hairNote": "Soft, side-swept layers with a light two-block underneath: the polished leading-man look from his lakorn roles.",
+    "vibes": [
+      "romantic",
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/NadechKugimiya2014.jpg/500px-NadechKugimiya2014.jpg",
+    "imageCredit": {
+      "author": "Afropraew",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NadechKugimiya2014.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Nadech_Kugimiya"
+  },
+  {
     "id": "ten-chittaphon",
     "name": "Ten",
     "kind": "irl",
