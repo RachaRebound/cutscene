@@ -350,3 +350,10 @@
 @keyframes pulse { to { box-shadow: 0 0 0 6px rgb(255 194 209 / .25); } }
 @keyframes fade-in { from { opacity: 0; } }
 @media (max-width: 600px) { .processing__card { grid-template-columns: 1fr; justify-items: center; text-align: center; } .pstep { justify-content: flex-start; text-align: left; } }
+
+/* ---------- "prefer not to say" options ---------- */
+.swatch--none .swatch__dot { background: transparent; border-style: dashed; box-shadow: none; }
+.opt--none, .chip--none { border-style: dashed; }
+.opt--none .opt__title, .chip--none { color: var(--fg-2); }
+.opt--none[aria-checked="true"] .opt__title, .chip--none[aria-pressed="true"] { color: inherit; }
+.tray .chip--none { margin-top: 8px; }

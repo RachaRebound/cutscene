@@ -3,3 +3,6 @@ storage/
 .env
 *.log
 .playwright-mcp/
+tools/out/
+tools/out-*.log
+private/

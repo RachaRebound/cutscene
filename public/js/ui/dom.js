@@ -127,7 +127,7 @@ export function picture({ src, alt = '', cls = '', phText = '', phColor = '', lo
 }
 
 /** Make a set of elements behave as an ARIA radio group with roving tabindex and arrow keys. */
-export function radioGroup(container, items, { selected, onSelect, label }) {
+export function radioGroup(container, items, { selected, onSelect, label, deselect = false }) {
   container.setAttribute('role', 'radiogroup');
   if (label) container.setAttribute('aria-label', label);
   const set = (value, focus = false) => {
@@ -140,7 +140,11 @@ export function radioGroup(container, items, { selected, onSelect, label }) {
   };
   items.forEach((it, i) => {
     it.setAttribute('role', 'radio');
-    it.addEventListener('click', () => { set(it.dataset.value); onSelect(it.dataset.value); });
+    it.addEventListener('click', () => {
+      // deselect: clicking the checked option again clears the answer
+      if (deselect && it.getAttribute('aria-checked') === 'true') { set(null); it.tabIndex = 0; onSelect(null); return; }
+      set(it.dataset.value); onSelect(it.dataset.value);
+    });
     it.addEventListener('keydown', (e) => {
       const keys = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
       if (!(e.key in keys)) return;

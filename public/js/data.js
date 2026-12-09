@@ -74,8 +74,18 @@ export function hint(group, id) { return data?.taste?.hints?.[group]?.[id] || ''
 export function hairName(id) { return data?.hairById.get(id)?.name || label('hair', id); }
 export function colorName(id) { return data?.colorById.get(id)?.name || label('color', id); }
 
-/** Local illustration for a hairstyle (PixAI art) if we have it. */
-export function hairImage(id) { return data?.hairArt.has(id) ? `assets/hair/${id}.webp` : null; }
+/**
+ * Picture for a hairstyle, best first: a free real photo (Wikimedia Commons), then a character who wears the cut
+ * (their main hairstyle first), then our PixAI illustration. null means the styled text placeholder.
+ */
+export function hairImage(id) {
+  const hs = data?.hairById.get(id);
+  if (hs?.image) return hs.image;
+  const wearers = (data?.wearers.get(id) || []).filter((c) => c.image);
+  const w = wearers.find((c) => c.hairstyles?.[0] === id) || wearers[0];
+  if (w) return w.image;
+  return data?.hairArt.has(id) ? `assets/hair/${id}.webp` : null;
+}
 export function fashionImage(id) { return data?.fashionArt.has(id) ? `assets/fashion/${id}.webp` : null; }
 
 export function characterById(kind, id) {

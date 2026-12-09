@@ -82,7 +82,9 @@
 .reasons { display: grid; gap: 8px; }
 .reasons li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; align-items: start; }
 .reasons svg { width: 22px; height: 22px; margin-top: 2px; padding: 3px; border-radius: 50%; background: var(--accent-2); color: #000; }
-.warnings li { display: flex; gap: 8px; font-size: var(--t-sm); color: var(--warn); font-weight: 700; }
+.warnings { display: grid; gap: 6px; }
+.warnings li { display: flex; gap: 8px; align-items: flex-start; font-size: var(--t-sm); color: var(--warn); font-weight: 700; }
+.warnings svg { flex: none; width: 18px; height: 18px; margin-top: 2px; }
 .barber {
   position: relative;
   padding: 18px 20px 18px 22px;

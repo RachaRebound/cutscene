@@ -70,7 +70,7 @@ export function openHairstyle(id, { match } = {}) {
   const hs = d.hairById.get(id);
   if (!hs) return;
   const media = h('div.detail__media',
-    picture({ src: hairImage(id), alt: `Illustration of a ${hs.name}`, phText: hs.name, phColor: hairPh(hs), loading: 'eager' }),
+    picture({ src: hairImage(id), alt: `Example of a ${hs.name}`, phText: hs.name, phColor: hairPh(hs), loading: 'eager' }),
     match ? h('span.match', `${match}`, h('small', '%')) : null);
   const mediaPh = media.querySelector('.ph');
   if (mediaPh) mediaPh.classList.add('ph--hair');
