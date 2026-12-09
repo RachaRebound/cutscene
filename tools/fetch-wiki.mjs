@@ -18,6 +18,7 @@
 // Seed format: a JSON array of icons.json entries WITHOUT image / imageCredit / url, plus:
 //   "wiki":    English Wikipedia article title (spaces or underscores), e.g. "Lisa (rapper)"
 //   "noImage": true   (optional) never use the article's lead image (e.g. it does not show the character)
+//   "url":     (optional) the character's page when there is no Wikipedia article (e.g. a game wiki); skips Wikipedia
 //
 // Image size: Wikimedia now only renders thumbnails at standard widths (…, 330, 500, 960, …); a 480px request
 // returns HTTP 400. So the target is the nearest standard step, 500px. Images narrower than that use the original.
@@ -260,7 +261,7 @@ function checkEntry(e, vocab) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.id || '')) problems.push('id is not kebab-case');
   if (!['irl', 'fictional'].includes(e.kind)) problems.push(`bad kind ${e.kind}`);
   if (!['male', 'female', 'nonbinary'].includes(e.gender)) problems.push(`bad gender ${e.gender}`);
-  if (!e.wiki) problems.push('missing wiki title');
+  if (!e.wiki && !e.url) problems.push('missing wiki title');
   if (!/^#[0-9A-F]{6}$/i.test(e.hairHex || '')) problems.push('hairHex must be #RRGGBB');
   if (!vocab) return problems;
   const list = (field, set, min, max) => {
@@ -303,6 +304,10 @@ async function main() {
     if (prev && !ONLY.has(entry.id) && prev.url) {
       const image = entry.noImage ? null : prev.image;
       resolved.push({ entry, url: prev.url, image, credit: image ? prev.imageCredit : null, reused: true });
+      continue;
+    }
+    if (entry.url) { // no Wikipedia article (e.g. game characters): link the given page; the picture comes from tools/fetch-fandom.mjs
+      resolved.push({ entry, url: entry.url, image: null, note: 'page given in seed' });
       continue;
     }
     const title = String(entry.wiki).trim().replace(/ /g, '_');

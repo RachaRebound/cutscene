@@ -110,6 +110,7 @@ export function openHairstyle(id, { match } = {}) {
       h('div.who-wears', { onWheel: wheelSideways }, wearers.map((c) => h('button', { type: 'button', onClick: () => { modal.close(); openCharacter(c.kind, c.id); } },
         picture({ src: c.image, alt: '', phColor: c.hairHex, phText: c.name.slice(0, 2) }), h('span', c.name))))) : null,
     h('div.detail__actions', targetButton(hairstyleTarget(hs)),
+      h('a.btn.btn--ghost', { href: `#/wigs?q=${encodeURIComponent(hs.name)}&type=daily`, onClick: () => modal.close() }, icon('i-wig'), 'Find a wig'),
       h('a.btn.btn--ghost', { href: '#/scan', onClick: () => modal.close() }, 'Start style scan')),
   );
   const modal = openModal(h('div.detail', media, body), { label: hs.name });
@@ -129,6 +130,9 @@ export function openCharacter(kind, id) {
     !isAnime && credit && !c.imageRef ? h('p.detail__credit', 'Photo: ', credit.author || 'Wikimedia Commons', credit.license ? `, ${credit.license}` : '', credit.source ? [' (', h('a', { href: credit.source, target: '_blank', rel: 'noopener' }, 'source'), ')'] : '') : null,
   );
   const color = d.colorById.get(c.hairColor);
+  // hair length: the main look first, then any other lengths their other looks reach
+  const lengths = [...new Set((c.hairstyles || []).map((hid) => d.hairById.get(hid)?.length).filter(Boolean))];
+  const LEN_ORDER = ['buzz', 'short', 'medium', 'long', 'extra-long'];
   const sub = isAnime ? c.series : [c.knownFor, c.country].filter(Boolean).join(', ');
   const kindLabel = isAnime ? 'Anime' : c.kind === 'fictional' ? 'From' : 'Real person';
   const body = h('div.detail__body',
@@ -137,14 +141,20 @@ export function openCharacter(kind, id) {
     c.hairstyles?.length ? h('div', h('h3', c.hairstyles.length > 1 ? 'Their hairstyles' : 'Their hairstyle'),
       h('div.chips', c.hairstyles.map((hid, i) => {
         const hs = d.hairById.get(hid);
-        return hs ? h('button.chip', { type: 'button', title: i ? 'Another version of their hair' : 'The look they are known for', onClick: () => { modal.close(); openHairstyle(hid); } }, i ? '' : '★ ', hs.name) : null;
+        return hs ? h('button.chip', { type: 'button', title: i ? 'Another version of their hair' : 'The look they are known for', onClick: () => { modal.close(); openHairstyle(hid); } }, i ? '' : '★ ', hs.name, h('small.chip__len', label('lengths', hs.length))) : null;
       }))) : null,
     h('div.detail__grid',
+      lengths.length ? h('div', h('h3', 'Hair length'),
+        h('span.len-line', { title: 'Hair length of the look they are known for' },
+          h('span.len-meter', { 'aria-hidden': 'true' }, LEN_ORDER.map((l) => h('i', { class: l === lengths[0] ? 'on' : lengths.includes(l) ? 'alt' : '' }))),
+          label('lengths', lengths[0])),
+        lengths.length > 1 ? h('p.len-also', 'Other looks: ', lengths.slice(1).map((l) => label('lengths', l)).join(', ')) : null) : null,
       (color || c.hairHex) ? h('div', h('h3', 'Hair color'), h('span.swatch-line', h('i', { style: { '--c': c.hairHex || color?.hex } }), color?.name || label('hairColors', c.hairColor))) : null,
       c.vibes?.length ? h('div', h('h3', 'Vibe'), h('div.tags', (Array.isArray(c.vibes) ? c.vibes : Object.keys(c.vibes)).map((v) => h('span.tag', label('vibes', v))))) : null),
     c.fashion?.length ? h('div', h('h3', 'Style'), h('div.tags', c.fashion.map((f) => h('span.tag', label('fashion', f))))) : null,
     h('div.detail__actions',
       targetButton(characterTarget(c)),
+      h('a.btn.btn--ghost', { href: c.kind === 'irl' ? `#/wigs?q=${encodeURIComponent(d.hairById.get(c.hairstyles?.[0])?.name || '')}&type=daily` : `#/wigs?q=${encodeURIComponent(c.name)}&type=cosplay`, onClick: () => modal.close() }, icon('i-wig'), c.kind === 'irl' ? 'Find a wig like this' : 'Find this wig'),
       c.url ? h('a.btn.btn--ghost', { href: c.url, target: '_blank', rel: 'noopener' }, isAnime ? 'View on AniList' : 'Read more') : null),
   );
   const modal = openModal(h('div.detail', media, body), { label: c.name });

@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildSeries, searchSeries, norm, acronyms } from '../public/js/engine/series-search.js';
+import { buildSeries, searchSeries, norm, acronyms, textHit, SERIES_TYPES } from '../public/js/engine/series-search.js';
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../public/data/${f}`, import.meta.url), 'utf8'));
 const anime = load('anime.json').map((c) => ({ ...c, kind: 'anime' }));
@@ -45,4 +45,24 @@ test('an empty query lists everything, biggest cast first', () => {
 
 test('nonsense finds nothing', () => {
   assert.equal(searchSeries(list, 'zzqqxx').length, 0);
+});
+
+test('game short forms', () => {
+  assert.equal(top('genshin'), 'Genshin Impact');
+  assert.equal(top('hsr'), 'Honkai: Star Rail');
+  assert.equal(top('rov'), 'Arena of Valor');
+  assert.equal(top('zzz'), 'Zenless Zone Zero');
+  assert.equal(top('yakuza'), 'Like a Dragon');
+});
+
+test('every title has a known type', () => {
+  for (const s of list) assert.ok(['Anime', ...SERIES_TYPES].includes(s.type), `${s.title}: ${s.type}`);
+  assert.equal(list.find((s) => s.title === 'Arcane')?.type, 'Series');
+  assert.equal(list.find((s) => s.title === 'Fight Club')?.type, 'Movie');
+});
+
+test('textHit ignores case, spaces and punctuation', () => {
+  assert.ok(textHit('Satoru Gojo', 'gojo'));
+  assert.ok(textHit('Long Pixie', 'longpixie'));
+  assert.ok(!textHit('Satoru Gojo', ''));
 });

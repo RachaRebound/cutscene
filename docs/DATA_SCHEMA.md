@@ -327,6 +327,18 @@ beehive | Beehive | long | fem
 Every id from the vocabularies in section 1 must appear. `hairColors` is optional per entry.
 
 ---------------------------------------------------------------------------------------------------------------------
+### wigs.json (optional): hand-picked wig listings
+
+The Wigs page (#/wigs) shows these first on the matching character's card; every card also links to each shop's own search.
+Only real listings that were looked at by hand go here (`checked` is the date), never invented ones.
+
+```json
+{ "id": "gojo-tesshair", "for": ["satoru-gojo"], "type": "cosplay", "title": "TESSHAIR Satoru Gojo fluffy white short wig",
+  "shop": "Amazon", "url": "https://www.amazon.com/...", "price": "optional text", "image": "optional URL", "checked": "2026-12-10" }
+```
+
+- `for`: character ids (anime.json or icons.json). `type`: `cosplay` or `daily`.
+
 ## 4. PixAI prompt style (for `pixaiPrompt`)
 Danbooru tags, comma separated, ONE subject, hair clearly visible, consistent house style:
 `1boy` or `1girl`, `solo`, `upper body` (or `portrait`), `looking at viewer`, then the hairstyle tags

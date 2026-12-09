@@ -35,14 +35,19 @@ async function get(url, json = true) {
 const seed = JSON.parse(readFileSync(resolve(ROOT, 'tools/seeds/fandom-seed.json'), 'utf8'));
 mkdirSync(OUT, { recursive: true });
 const manifest = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : {};
-for (const { id, wiki, title, wikiName } of seed) {
+for (const { id, wiki, title, wikiName, file: pinned } of seed) {
   if (only.size && !only.has(id)) continue;
   const api = `https://${wiki}.fandom.com/api.php?` + new URLSearchParams({
     action: 'query', format: 'json', formatversion: '2', prop: 'pageimages', piprop: 'thumbnail|name', pithumbsize: '500', redirects: '1', titles: title,
   });
   try {
     const page = (await get(api)).query?.pages?.[0];
-    const src = page?.thumbnail?.source;
+    let src = page?.thumbnail?.source;
+    if (pinned) {
+      // a seed may pin one picture from the page (e.g. a particular outfit) instead of the lead image
+      const info = await get(`https://${wiki}.fandom.com/api.php?` + new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', prop: 'imageinfo', iiprop: 'url', iiurlwidth: '500', titles: `File:${pinned}` }));
+      src = info.query?.pages?.[0]?.imageinfo?.[0]?.thumburl || src;
+    }
     if (!src) { console.log(`· ${id}: no lead image on ${wiki} "${title}"${page?.missing ? ' (page missing)' : ''}`); continue; }
     const buf = await get(src, false);
     const ext = (src.match(/\.(png|jpe?g|webp|gif)/i)?.[1] || 'png').toLowerCase().replace('jpeg', 'jpg');

@@ -323,5 +323,1605 @@
     "file": "ippo-makunouchi.png",
     "wiki": "Hajime no Ippo Wiki",
     "page": "https://ippo.fandom.com/wiki/Ippo_Makunouchi"
+  },
+  "aether-genshin": {
+    "file": "aether-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Traveler"
+  },
+  "lumine-genshin": {
+    "file": "lumine-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Traveler"
+  },
+  "paimon-genshin": {
+    "file": "paimon-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Paimon"
+  },
+  "amber-genshin": {
+    "file": "amber-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Amber"
+  },
+  "kaeya-genshin": {
+    "file": "kaeya-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Kaeya"
+  },
+  "lisa-genshin": {
+    "file": "lisa-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Lisa"
+  },
+  "jean-genshin": {
+    "file": "jean-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Jean"
+  },
+  "diluc-genshin": {
+    "file": "diluc-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Diluc"
+  },
+  "venti-genshin": {
+    "file": "venti-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Venti"
+  },
+  "klee-genshin": {
+    "file": "klee-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Klee"
+  },
+  "mona-genshin": {
+    "file": "mona-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Mona"
+  },
+  "fischl-genshin": {
+    "file": "fischl-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Fischl"
+  },
+  "barbara-genshin": {
+    "file": "barbara-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Barbara"
+  },
+  "bennett-genshin": {
+    "file": "bennett-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Bennett"
+  },
+  "noelle-genshin": {
+    "file": "noelle-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Noelle"
+  },
+  "razor-genshin": {
+    "file": "razor-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Razor"
+  },
+  "sucrose-genshin": {
+    "file": "sucrose-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Sucrose"
+  },
+  "albedo-genshin": {
+    "file": "albedo-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Albedo"
+  },
+  "eula-genshin": {
+    "file": "eula-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Eula"
+  },
+  "rosaria-genshin": {
+    "file": "rosaria-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Rosaria"
+  },
+  "zhongli-genshin": {
+    "file": "zhongli-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Zhongli"
+  },
+  "xiao-genshin": {
+    "file": "xiao-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Xiao"
+  },
+  "hu-tao-genshin": {
+    "file": "hu-tao-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Hu_Tao"
+  },
+  "ganyu-genshin": {
+    "file": "ganyu-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Ganyu"
+  },
+  "keqing-genshin": {
+    "file": "keqing-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Keqing"
+  },
+  "ningguang-genshin": {
+    "file": "ningguang-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Ningguang"
+  },
+  "beidou-genshin": {
+    "file": "beidou-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Beidou"
+  },
+  "xiangling-genshin": {
+    "file": "xiangling-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Xiangling"
+  },
+  "xingqiu-genshin": {
+    "file": "xingqiu-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Xingqiu"
+  },
+  "chongyun-genshin": {
+    "file": "chongyun-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Chongyun"
+  },
+  "shenhe-genshin": {
+    "file": "shenhe-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Shenhe"
+  },
+  "yelan-genshin": {
+    "file": "yelan-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Yelan"
+  },
+  "tartaglia-genshin": {
+    "file": "tartaglia-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Tartaglia"
+  },
+  "raiden-shogun-genshin": {
+    "file": "raiden-shogun-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Raiden_Shogun"
+  },
+  "yae-miko-genshin": {
+    "file": "yae-miko-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Yae_Miko"
+  },
+  "kamisato-ayaka-genshin": {
+    "file": "kamisato-ayaka-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Kamisato_Ayaka"
+  },
+  "kamisato-ayato-genshin": {
+    "file": "kamisato-ayato-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Kamisato_Ayato"
+  },
+  "kaedehara-kazuha-genshin": {
+    "file": "kaedehara-kazuha-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Kaedehara_Kazuha"
+  },
+  "arataki-itto-genshin": {
+    "file": "arataki-itto-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Arataki_Itto"
+  },
+  "sangonomiya-kokomi-genshin": {
+    "file": "sangonomiya-kokomi-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Sangonomiya_Kokomi"
+  },
+  "yoimiya-genshin": {
+    "file": "yoimiya-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Yoimiya"
+  },
+  "wanderer-genshin": {
+    "file": "wanderer-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Wanderer"
+  },
+  "nahida-genshin": {
+    "file": "nahida-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Nahida"
+  },
+  "tighnari-genshin": {
+    "file": "tighnari-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Tighnari"
+  },
+  "cyno-genshin": {
+    "file": "cyno-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Cyno"
+  },
+  "alhaitham-genshin": {
+    "file": "alhaitham-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Alhaitham"
+  },
+  "kaveh-genshin": {
+    "file": "kaveh-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Kaveh"
+  },
+  "nilou-genshin": {
+    "file": "nilou-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Nilou"
+  },
+  "dehya-genshin": {
+    "file": "dehya-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Dehya"
+  },
+  "furina-genshin": {
+    "file": "furina-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Furina"
+  },
+  "neuvillette-genshin": {
+    "file": "neuvillette-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Neuvillette"
+  },
+  "wriothesley-genshin": {
+    "file": "wriothesley-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Wriothesley"
+  },
+  "navia-genshin": {
+    "file": "navia-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Navia"
+  },
+  "lyney-genshin": {
+    "file": "lyney-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Lyney"
+  },
+  "lynette-genshin": {
+    "file": "lynette-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Lynette"
+  },
+  "arlecchino-genshin": {
+    "file": "arlecchino-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Arlecchino"
+  },
+  "clorinde-genshin": {
+    "file": "clorinde-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Clorinde"
+  },
+  "mavuika-genshin": {
+    "file": "mavuika-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Mavuika"
+  },
+  "dainsleif-genshin": {
+    "file": "dainsleif-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/Dainsleif"
+  },
+  "la-signora-genshin": {
+    "file": "la-signora-genshin.png",
+    "wiki": "Genshin Impact Wiki",
+    "page": "https://genshin-impact.fandom.com/wiki/La_Signora"
+  },
+  "march-7th-hsr": {
+    "file": "march-7th-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/March_7th"
+  },
+  "dan-heng-hsr": {
+    "file": "dan-heng-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Dan_Heng"
+  },
+  "himeko-hsr": {
+    "file": "himeko-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Himeko"
+  },
+  "welt-hsr": {
+    "file": "welt-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Welt"
+  },
+  "kafka-hsr": {
+    "file": "kafka-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Kafka"
+  },
+  "silver-wolf-hsr": {
+    "file": "silver-wolf-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Silver_Wolf"
+  },
+  "blade-hsr": {
+    "file": "blade-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Blade"
+  },
+  "firefly-hsr": {
+    "file": "firefly-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Firefly"
+  },
+  "bronya-hsr": {
+    "file": "bronya-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Bronya"
+  },
+  "seele-hsr": {
+    "file": "seele-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Seele"
+  },
+  "jing-yuan-hsr": {
+    "file": "jing-yuan-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Jing_Yuan"
+  },
+  "jingliu-hsr": {
+    "file": "jingliu-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Jingliu"
+  },
+  "dan-heng-imbibitor-lunae-hsr": {
+    "file": "dan-heng-imbibitor-lunae-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Dan_Heng_%E2%80%A2_Imbibitor_Lunae"
+  },
+  "fu-xuan-hsr": {
+    "file": "fu-xuan-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Fu_Xuan"
+  },
+  "huohuo-hsr": {
+    "file": "huohuo-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Huohuo"
+  },
+  "ruan-mei-hsr": {
+    "file": "ruan-mei-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Ruan_Mei"
+  },
+  "black-swan-hsr": {
+    "file": "black-swan-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Black_Swan"
+  },
+  "acheron-hsr": {
+    "file": "acheron-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Acheron"
+  },
+  "aventurine-hsr": {
+    "file": "aventurine-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Aventurine"
+  },
+  "dr-ratio-hsr": {
+    "file": "dr-ratio-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Dr._Ratio"
+  },
+  "sparkle-hsr": {
+    "file": "sparkle-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Sparkle"
+  },
+  "robin-hsr": {
+    "file": "robin-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Robin"
+  },
+  "sunday-hsr": {
+    "file": "sunday-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Sunday"
+  },
+  "boothill-hsr": {
+    "file": "boothill-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Boothill"
+  },
+  "topaz-hsr": {
+    "file": "topaz-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Topaz_%26_Numby"
+  },
+  "sampo-hsr": {
+    "file": "sampo-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Sampo"
+  },
+  "gepard-hsr": {
+    "file": "gepard-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Gepard"
+  },
+  "serval-hsr": {
+    "file": "serval-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Serval"
+  },
+  "herta-hsr": {
+    "file": "herta-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Herta"
+  },
+  "argenti-hsr": {
+    "file": "argenti-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Argenti"
+  },
+  "luocha-hsr": {
+    "file": "luocha-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Luocha"
+  },
+  "yanqing-hsr": {
+    "file": "yanqing-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Yanqing"
+  },
+  "qingque-hsr": {
+    "file": "qingque-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Qingque"
+  },
+  "tingyun-hsr": {
+    "file": "tingyun-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Tingyun"
+  },
+  "pela-hsr": {
+    "file": "pela-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Pela"
+  },
+  "natasha-hsr": {
+    "file": "natasha-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Natasha"
+  },
+  "asta-hsr": {
+    "file": "asta-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Asta"
+  },
+  "arlan-hsr": {
+    "file": "arlan-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Arlan"
+  },
+  "lingsha-hsr": {
+    "file": "lingsha-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Lingsha"
+  },
+  "feixiao-hsr": {
+    "file": "feixiao-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Feixiao"
+  },
+  "jade-hsr": {
+    "file": "jade-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Jade"
+  },
+  "yunli-hsr": {
+    "file": "yunli-hsr.png",
+    "wiki": "Honkai: Star Rail Wiki",
+    "page": "https://honkai-star-rail.fandom.com/wiki/Yunli"
+  },
+  "ellen-joe-zzz": {
+    "file": "ellen-joe-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Ellen_Joe"
+  },
+  "anby-demara-zzz": {
+    "file": "anby-demara-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Anby_Demara"
+  },
+  "nicole-demara-zzz": {
+    "file": "nicole-demara-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara"
+  },
+  "billy-kid-zzz": {
+    "file": "billy-kid-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Billy_Kid"
+  },
+  "nekomiya-mana-zzz": {
+    "file": "nekomiya-mana-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Nekomiya_Mana"
+  },
+  "von-lycaon-zzz": {
+    "file": "von-lycaon-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Von_Lycaon"
+  },
+  "corin-wickes-zzz": {
+    "file": "corin-wickes-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Corin_Wickes"
+  },
+  "zhu-yuan-zzz": {
+    "file": "zhu-yuan-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Zhu_Yuan"
+  },
+  "qingyi-zzz": {
+    "file": "qingyi-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Qingyi"
+  },
+  "jane-doe-zzz": {
+    "file": "jane-doe-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Jane_Doe"
+  },
+  "hoshimi-miyabi-zzz": {
+    "file": "hoshimi-miyabi-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Hoshimi_Miyabi"
+  },
+  "tsukishiro-yanagi-zzz": {
+    "file": "tsukishiro-yanagi-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Tsukishiro_Yanagi"
+  },
+  "asaba-harumasa-zzz": {
+    "file": "asaba-harumasa-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Asaba_Harumasa"
+  },
+  "soukaku-zzz": {
+    "file": "soukaku-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Soukaku"
+  },
+  "burnice-white-zzz": {
+    "file": "burnice-white-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Burnice_White"
+  },
+  "caesar-king-zzz": {
+    "file": "caesar-king-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Caesar_King"
+  },
+  "lighter-zzz": {
+    "file": "lighter-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Lighter"
+  },
+  "astra-yao-zzz": {
+    "file": "astra-yao-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Astra_Yao"
+  },
+  "evelyn-chevalier-zzz": {
+    "file": "evelyn-chevalier-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Evelyn_Chevalier"
+  },
+  "grace-howard-zzz": {
+    "file": "grace-howard-zzz.png",
+    "wiki": "Zenless Zone Zero Wiki",
+    "page": "https://zenless-zone-zero.fandom.com/wiki/Grace_Howard"
+  },
+  "takanashi-hoshino-ba": {
+    "file": "takanashi-hoshino-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Takanashi_Hoshino"
+  },
+  "sunaookami-shiroko-ba": {
+    "file": "sunaookami-shiroko-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Sunaookami_Shiroko"
+  },
+  "kuromi-serika-ba": {
+    "file": "kuromi-serika-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Kuromi_Serika"
+  },
+  "izayoi-nonomi-ba": {
+    "file": "izayoi-nonomi-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Izayoi_Nonomi"
+  },
+  "okusora-ayane-ba": {
+    "file": "okusora-ayane-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Okusora_Ayane"
+  },
+  "hayase-yuuka-ba": {
+    "file": "hayase-yuuka-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Hayase_Yuuka"
+  },
+  "tendou-alice-ba": {
+    "file": "tendou-alice-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Tendou_Alice"
+  },
+  "saiba-momoi-ba": {
+    "file": "saiba-momoi-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Saiba_Momoi"
+  },
+  "saiba-midori-ba": {
+    "file": "saiba-midori-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Saiba_Midori"
+  },
+  "sorasaki-hina-ba": {
+    "file": "sorasaki-hina-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Sorasaki_Hina"
+  },
+  "amau-ako-ba": {
+    "file": "amau-ako-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Amau_Ako"
+  },
+  "misono-mika-ba": {
+    "file": "misono-mika-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Misono_Mika"
+  },
+  "kirifuji-nagisa-ba": {
+    "file": "kirifuji-nagisa-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Kirifuji_Nagisa"
+  },
+  "ajitani-hifumi-ba": {
+    "file": "ajitani-hifumi-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Ajitani_Hifumi"
+  },
+  "shiromi-iori-ba": {
+    "file": "shiromi-iori-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Shiromi_Iori"
+  },
+  "asagi-mutsuki-ba": {
+    "file": "asagi-mutsuki-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Asagi_Mutsuki"
+  },
+  "rikuhachima-aru-ba": {
+    "file": "rikuhachima-aru-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Rikuhachima_Aru"
+  },
+  "ichinose-asuna-ba": {
+    "file": "ichinose-asuna-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Ichinose_Asuna"
+  },
+  "kurosaki-koyuki-ba": {
+    "file": "kurosaki-koyuki-ba.png",
+    "wiki": "Blue Archive Wiki",
+    "page": "https://bluearchive.fandom.com/wiki/Kurosaki_Koyuki"
+  },
+  "rapi-nikke": {
+    "file": "rapi-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapi"
+  },
+  "anis-nikke": {
+    "file": "anis-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Anis"
+  },
+  "neon-nikke": {
+    "file": "neon-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Neon"
+  },
+  "marian-nikke": {
+    "file": "marian-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Marian"
+  },
+  "scarlet-nikke": {
+    "file": "scarlet-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Scarlet"
+  },
+  "red-hood-nikke": {
+    "file": "red-hood-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Red_Hood"
+  },
+  "snow-white-nikke": {
+    "file": "snow-white-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Snow_White"
+  },
+  "modernia-nikke": {
+    "file": "modernia-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Modernia"
+  },
+  "dorothy-nikke": {
+    "file": "dorothy-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Dorothy"
+  },
+  "privaty-nikke": {
+    "file": "privaty-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Privaty"
+  },
+  "alice-nikke": {
+    "file": "alice-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Alice"
+  },
+  "helm-nikke": {
+    "file": "helm-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Helm"
+  },
+  "liter-nikke": {
+    "file": "liter-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Liter"
+  },
+  "rupee-nikke": {
+    "file": "rupee-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rupee"
+  },
+  "shifty-nikke": {
+    "file": "shifty-nikke.png",
+    "wiki": "NIKKE Wiki",
+    "page": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Shifty"
+  },
+  "violet-rov": {
+    "file": "violet-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Violet"
+  },
+  "valhein-rov": {
+    "file": "valhein-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Valhein"
+  },
+  "telannas-rov": {
+    "file": "telannas-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Tel'Annas"
+  },
+  "florentino-rov": {
+    "file": "florentino-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Florentino"
+  },
+  "nakroth-rov": {
+    "file": "nakroth-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Nakroth"
+  },
+  "murad-rov": {
+    "file": "murad-rov.png",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Murad"
+  },
+  "airi-rov": {
+    "file": "airi-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Airi"
+  },
+  "lauriel-rov": {
+    "file": "lauriel-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Lauriel"
+  },
+  "liliana-rov": {
+    "file": "liliana-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Liliana"
+  },
+  "natalya-rov": {
+    "file": "natalya-rov.png",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Natalya"
+  },
+  "krixi-rov": {
+    "file": "krixi-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Krixi"
+  },
+  "yorn-rov": {
+    "file": "yorn-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Yorn"
+  },
+  "capheny-rov": {
+    "file": "capheny-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Capheny"
+  },
+  "hayate-rov": {
+    "file": "hayate-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Hayate"
+  },
+  "tulen-rov": {
+    "file": "tulen-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Tulen"
+  },
+  "zata-rov": {
+    "file": "zata-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Zata"
+  },
+  "raz-rov": {
+    "file": "raz-rov.jpg",
+    "wiki": "Arena of Valor Wiki",
+    "page": "https://arenaofvalor.fandom.com/wiki/Raz"
+  },
+  "alok-ff": {
+    "file": "alok-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Alok"
+  },
+  "chrono-ff": {
+    "file": "chrono-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Chrono"
+  },
+  "kelly-ff": {
+    "file": "kelly-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Kelly"
+  },
+  "wukong-ff": {
+    "file": "wukong-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Wukong"
+  },
+  "k-ff": {
+    "file": "k-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/K"
+  },
+  "skyler-ff": {
+    "file": "skyler-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Skyler"
+  },
+  "dasha-ff": {
+    "file": "dasha-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Dasha"
+  },
+  "laura-ff": {
+    "file": "laura-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Laura"
+  },
+  "andrew-ff": {
+    "file": "andrew-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Andrew"
+  },
+  "joseph-ff": {
+    "file": "joseph-ff.png",
+    "wiki": "Free Fire Wiki",
+    "page": "https://freefire.fandom.com/wiki/Joseph"
+  },
+  "peely-fortnite": {
+    "file": "peely-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Peely"
+  },
+  "raven-fortnite": {
+    "file": "raven-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Raven_(disambiguation)"
+  },
+  "drift-fortnite": {
+    "file": "drift-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Drift"
+  },
+  "ramirez-fortnite": {
+    "file": "ramirez-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Ramirez_(disambiguation)"
+  },
+  "renegade-raider-fortnite": {
+    "file": "renegade-raider-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Renegade_Raider"
+  },
+  "skye-fortnite": {
+    "file": "skye-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Skye"
+  },
+  "midas-fortnite": {
+    "file": "midas-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Midas"
+  },
+  "meowscles-fortnite": {
+    "file": "meowscles-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Meowscles"
+  },
+  "lynx-fortnite": {
+    "file": "lynx-fortnite.jpg",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Lynx"
+  },
+  "brite-bomber-fortnite": {
+    "file": "brite-bomber-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Brite_Bomber"
+  },
+  "calamity-fortnite": {
+    "file": "calamity-fortnite.png",
+    "wiki": "Fortnite Wiki",
+    "page": "https://fortnite.fandom.com/wiki/Calamity"
+  },
+  "special-week-uma": {
+    "file": "special-week-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Special_Week"
+  },
+  "silence-suzuka-uma": {
+    "file": "silence-suzuka-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Silence_Suzuka"
+  },
+  "tokai-teio-uma": {
+    "file": "tokai-teio-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Tokai_Teio"
+  },
+  "mejiro-mcqueen-uma": {
+    "file": "mejiro-mcqueen-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Mejiro_McQueen"
+  },
+  "gold-ship-uma": {
+    "file": "gold-ship-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Gold_Ship"
+  },
+  "vodka-uma": {
+    "file": "vodka-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Vodka"
+  },
+  "daiwa-scarlet-uma": {
+    "file": "daiwa-scarlet-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Daiwa_Scarlet"
+  },
+  "oguri-cap-uma": {
+    "file": "oguri-cap-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Oguri_Cap"
+  },
+  "rice-shower-uma": {
+    "file": "rice-shower-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Rice_Shower"
+  },
+  "symboli-rudolf-uma": {
+    "file": "symboli-rudolf-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Symboli_Rudolf"
+  },
+  "haru-urara-uma": {
+    "file": "haru-urara-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Haru_Urara"
+  },
+  "kitasan-black-uma": {
+    "file": "kitasan-black-uma.png",
+    "wiki": "Umamusume Wiki",
+    "page": "https://umamusume.fandom.com/wiki/Kitasan_Black"
+  },
+  "lara-croft-reboot-tr": {
+    "file": "lara-croft-reboot-tr.jpg",
+    "wiki": "Tomb Raider Wiki",
+    "page": "https://tombraider.fandom.com/wiki/Lara_Croft_(Survivor_Timeline)"
+  },
+  "yennefer-of-vengerberg-witcher": {
+    "file": "yennefer-of-vengerberg-witcher.png",
+    "wiki": "Witcher Wiki",
+    "page": "https://witcher.fandom.com/wiki/Yennefer_of_Vengerberg"
+  },
+  "ciri-witcher": {
+    "file": "ciri-witcher.png",
+    "wiki": "Witcher Wiki",
+    "page": "https://witcher.fandom.com/wiki/Ciri"
+  },
+  "triss-merigold-witcher": {
+    "file": "triss-merigold-witcher.png",
+    "wiki": "Witcher Wiki",
+    "page": "https://witcher.fandom.com/wiki/Triss_Merigold"
+  },
+  "dandelion-witcher": {
+    "file": "dandelion-witcher.png",
+    "wiki": "Witcher Wiki",
+    "page": "https://witcher.fandom.com/wiki/Dandelion"
+  },
+  "erend-hzd": {
+    "file": "erend-hzd.png",
+    "wiki": "Horizon Wiki",
+    "page": "https://horizon.fandom.com/wiki/Erend_Vanguardsman"
+  },
+  "rost-hzd": {
+    "file": "rost-hzd.png",
+    "wiki": "Horizon Wiki",
+    "page": "https://horizon.fandom.com/wiki/Rost"
+  },
+  "sylens-hzd": {
+    "file": "sylens-hzd.png",
+    "wiki": "Horizon Wiki",
+    "page": "https://horizon.fandom.com/wiki/Sylens"
+  },
+  "avad-hzd": {
+    "file": "avad-hzd.png",
+    "wiki": "Horizon Wiki",
+    "page": "https://horizon.fandom.com/wiki/Avad"
+  },
+  "joel-miller-tlou": {
+    "file": "joel-miller-tlou.png",
+    "wiki": "The Last of Us Wiki",
+    "page": "https://thelastofus.fandom.com/wiki/Joel_Miller"
+  },
+  "abby-anderson-tlou": {
+    "file": "abby-anderson-tlou.png",
+    "wiki": "The Last of Us Wiki",
+    "page": "https://thelastofus.fandom.com/wiki/Abby_Anderson"
+  },
+  "tommy-miller-tlou": {
+    "file": "tommy-miller-tlou.png",
+    "wiki": "The Last of Us Wiki",
+    "page": "https://thelastofus.fandom.com/wiki/Tommy_Miller"
+  },
+  "dina-tlou": {
+    "file": "dina-tlou.png",
+    "wiki": "The Last of Us Wiki",
+    "page": "https://thelastofus.fandom.com/wiki/Dina"
+  },
+  "v-cp": {
+    "file": "v-cp.png",
+    "wiki": "Cyberpunk Wiki",
+    "page": "https://cyberpunk.fandom.com/wiki/V_(character)"
+  },
+  "judy-alvarez-cp": {
+    "file": "judy-alvarez-cp.jpg",
+    "wiki": "Cyberpunk Wiki",
+    "page": "https://cyberpunk.fandom.com/wiki/Judy_%C3%81lvarez"
+  },
+  "panam-palmer-cp": {
+    "file": "panam-palmer-cp.png",
+    "wiki": "Cyberpunk Wiki",
+    "page": "https://cyberpunk.fandom.com/wiki/Panam_Palmer"
+  },
+  "jackie-welles-cp": {
+    "file": "jackie-welles-cp.png",
+    "wiki": "Cyberpunk Wiki",
+    "page": "https://cyberpunk.fandom.com/wiki/Jackie_Welles"
+  },
+  "rogue-amendiares-cp": {
+    "file": "rogue-amendiares-cp.png",
+    "wiki": "Cyberpunk Wiki",
+    "page": "https://cyberpunk.fandom.com/wiki/Rogue_Amendiares"
+  },
+  "ganondorf-zelda": {
+    "file": "ganondorf-zelda.png",
+    "wiki": "Zelda Wiki",
+    "page": "https://zelda.fandom.com/wiki/Ganondorf"
+  },
+  "mipha-zelda": {
+    "file": "mipha-zelda.png",
+    "wiki": "Zelda Wiki",
+    "page": "https://zelda.fandom.com/wiki/Mipha"
+  },
+  "urbosa-zelda": {
+    "file": "urbosa-zelda.png",
+    "wiki": "Zelda Wiki",
+    "page": "https://zelda.fandom.com/wiki/Urbosa"
+  },
+  "9s-nier": {
+    "file": "9s-nier.png",
+    "wiki": "NieR Wiki",
+    "page": "https://nier.fandom.com/wiki/YoRHa_No.9_Type_S"
+  },
+  "a2-nier": {
+    "file": "a2-nier.png",
+    "wiki": "NieR Wiki",
+    "page": "https://nier.fandom.com/wiki/YoRHa_Type_A_No.2"
+  },
+  "pascal-nier": {
+    "file": "pascal-nier.png",
+    "wiki": "NieR Wiki",
+    "page": "https://nier.fandom.com/wiki/Pascal"
+  },
+  "adam-nier": {
+    "file": "adam-nier.png",
+    "wiki": "NieR Wiki",
+    "page": "https://nier.fandom.com/wiki/Adam"
+  },
+  "jeanne-bayo": {
+    "file": "jeanne-bayo.png",
+    "wiki": "Bayonetta Wiki",
+    "page": "https://bayonetta.fandom.com/wiki/Jeanne"
+  },
+  "luka-redgrave-bayo": {
+    "file": "luka-redgrave-bayo.png",
+    "wiki": "Bayonetta Wiki",
+    "page": "https://bayonetta.fandom.com/wiki/Luka"
+  },
+  "enzo-bayo": {
+    "file": "enzo-bayo.png",
+    "wiki": "Bayonetta Wiki",
+    "page": "https://bayonetta.fandom.com/wiki/Enzo"
+  },
+  "rodin-bayo": {
+    "file": "rodin-bayo.png",
+    "wiki": "Bayonetta Wiki",
+    "page": "https://bayonetta.fandom.com/wiki/Rodin"
+  },
+  "chris-redfield-re": {
+    "file": "chris-redfield-re.png",
+    "wiki": "Resident Evil Wiki",
+    "page": "https://residentevil.fandom.com/wiki/Chris_Redfield"
+  },
+  "claire-redfield-re": {
+    "file": "claire-redfield-re.png",
+    "wiki": "Resident Evil Wiki",
+    "page": "https://residentevil.fandom.com/wiki/Claire_Redfield"
+  },
+  "albert-wesker-re": {
+    "file": "albert-wesker-re.png",
+    "wiki": "Resident Evil Wiki",
+    "page": "https://residentevil.fandom.com/wiki/Albert_Wesker"
+  },
+  "lady-dimitrescu-re": {
+    "file": "lady-dimitrescu-re.png",
+    "wiki": "Resident Evil Wiki",
+    "page": "https://residentevil.fandom.com/wiki/Alcina_Dimitrescu"
+  },
+  "juri-han-sf": {
+    "file": "juri-han-sf.png",
+    "wiki": "Street Fighter Wiki",
+    "page": "https://streetfighter.fandom.com/wiki/Juri_Han"
+  },
+  "guile-sf": {
+    "file": "guile-sf.png",
+    "wiki": "Street Fighter Wiki",
+    "page": "https://streetfighter.fandom.com/wiki/Guile"
+  },
+  "mercy-ow": {
+    "file": "mercy-ow.png",
+    "wiki": "Overwatch Wiki",
+    "page": "https://overwatch.fandom.com/wiki/Mercy"
+  },
+  "dva-ow": {
+    "file": "dva-ow.png",
+    "wiki": "Overwatch Wiki",
+    "page": "https://overwatch.fandom.com/wiki/D.Va"
+  },
+  "widowmaker-ow": {
+    "file": "widowmaker-ow.png",
+    "wiki": "Overwatch Wiki",
+    "page": "https://overwatch.fandom.com/wiki/Widowmaker"
+  },
+  "genji-ow": {
+    "file": "genji-ow.png",
+    "wiki": "Overwatch Wiki",
+    "page": "https://overwatch.fandom.com/wiki/Genji"
+  },
+  "kiriko-ow": {
+    "file": "kiriko-ow.png",
+    "wiki": "Overwatch Wiki",
+    "page": "https://overwatch.fandom.com/wiki/Kiriko"
+  },
+  "sweet-johnson-gta": {
+    "file": "sweet-johnson-gta.png",
+    "wiki": "GTA Wiki",
+    "page": "https://gta.fandom.com/wiki/Sweet_Johnson"
+  },
+  "big-smoke-gta": {
+    "file": "big-smoke-gta.jpg",
+    "wiki": "GTA Wiki",
+    "page": "https://gta.fandom.com/wiki/Big_Smoke"
+  },
+  "ryder-gta": {
+    "file": "ryder-gta.png",
+    "wiki": "GTA Wiki",
+    "page": "https://gta.fandom.com/wiki/Ryder"
+  },
+  "kendl-johnson-gta": {
+    "file": "kendl-johnson-gta.png",
+    "wiki": "GTA Wiki",
+    "page": "https://gta.fandom.com/wiki/Kendl_Johnson"
+  },
+  "atreus-gow": {
+    "file": "atreus-gow.png",
+    "wiki": "God of War Wiki",
+    "page": "https://godofwar.fandom.com/wiki/Atreus"
+  },
+  "freya-gow": {
+    "file": "freya-gow.png",
+    "wiki": "God of War Wiki",
+    "page": "https://godofwar.fandom.com/wiki/Freya"
+  },
+  "thor-god-of-war-gow": {
+    "file": "thor-god-of-war-gow.png",
+    "wiki": "God of War Wiki",
+    "page": "https://godofwar.fandom.com/wiki/Thor"
+  },
+  "baldur-gow": {
+    "file": "baldur-gow.png",
+    "wiki": "God of War Wiki",
+    "page": "https://godofwar.fandom.com/wiki/Baldur"
+  },
+  "diana-burnwood-hitman": {
+    "file": "diana-burnwood-hitman.png",
+    "wiki": "Hitman Wiki",
+    "page": "https://hitman.fandom.com/wiki/Diana_Burnwood"
+  },
+  "lucas-grey-hitman": {
+    "file": "lucas-grey-hitman.png",
+    "wiki": "Hitman Wiki",
+    "page": "https://hitman.fandom.com/wiki/Lucas_Grey"
+  },
+  "olivia-hall-hitman": {
+    "file": "olivia-hall-hitman.png",
+    "wiki": "Hitman Wiki",
+    "page": "https://hitman.fandom.com/wiki/Olivia_Hall"
+  },
+  "heihachi-mishima-tekken": {
+    "file": "heihachi-mishima-tekken.jpg",
+    "wiki": "Tekken Wiki",
+    "page": "https://tekken.fandom.com/wiki/Heihachi_Mishima"
+  },
+  "paul-phoenix-tekken": {
+    "file": "paul-phoenix-tekken.jpg",
+    "wiki": "Tekken Wiki",
+    "page": "https://tekken.fandom.com/wiki/Paul_Phoenix"
+  },
+  "nina-williams-tekken": {
+    "file": "nina-williams-tekken.jpg",
+    "wiki": "Tekken Wiki",
+    "page": "https://tekken.fandom.com/wiki/Nina_Williams"
+  },
+  "lili-tekken": {
+    "file": "lili-tekken.jpg",
+    "wiki": "Tekken Wiki",
+    "page": "https://tekken.fandom.com/wiki/Emilie_de_Rochefort"
+  },
+  "nero-dmc": {
+    "file": "nero-dmc.png",
+    "wiki": "Devil May Cry Wiki",
+    "page": "https://devilmaycry.fandom.com/wiki/Nero"
+  },
+  "lady-dmc": {
+    "file": "lady-dmc.png",
+    "wiki": "Devil May Cry Wiki",
+    "page": "https://devilmaycry.fandom.com/wiki/Lady"
+  },
+  "trish-dmc": {
+    "file": "trish-dmc.png",
+    "wiki": "Devil May Cry Wiki",
+    "page": "https://devilmaycry.fandom.com/wiki/Trish"
+  },
+  "goro-majima-lad": {
+    "file": "goro-majima-lad.jpg",
+    "wiki": "Yakuza Wiki",
+    "page": "https://yakuza.fandom.com/wiki/Goro_Majima"
+  },
+  "ichiban-kasuga-lad": {
+    "file": "ichiban-kasuga-lad.png",
+    "wiki": "Yakuza Wiki",
+    "page": "https://yakuza.fandom.com/wiki/Ichiban_Kasuga"
+  },
+  "haruka-sawamura-lad": {
+    "file": "haruka-sawamura-lad.png",
+    "wiki": "Yakuza Wiki",
+    "page": "https://yakuza.fandom.com/wiki/Haruka_Sawamura"
+  },
+  "taiga-saejima-lad": {
+    "file": "taiga-saejima-lad.png",
+    "wiki": "Yakuza Wiki",
+    "page": "https://yakuza.fandom.com/wiki/Taiga_Saejima"
+  },
+  "caitlyn-arcane": {
+    "file": "caitlyn-arcane.png",
+    "wiki": "League of Legends Wiki",
+    "page": "https://leagueoflegends.fandom.com/wiki/Caitlyn%2FLoL"
+  },
+  "jayce-arcane": {
+    "file": "jayce-arcane.png",
+    "wiki": "League of Legends Wiki",
+    "page": "https://leagueoflegends.fandom.com/wiki/Jayce%2FLoL"
+  },
+  "viktor-arcane": {
+    "file": "viktor-arcane.png",
+    "wiki": "League of Legends Wiki",
+    "page": "https://leagueoflegends.fandom.com/wiki/Viktor%2FLoL"
+  },
+  "ekko-arcane": {
+    "file": "ekko-arcane.png",
+    "wiki": "League of Legends Wiki",
+    "page": "https://leagueoflegends.fandom.com/wiki/Ekko%2FLoL"
+  },
+  "anna-frozen": {
+    "file": "anna-frozen.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Anna"
+  },
+  "kristoff-frozen": {
+    "file": "kristoff-frozen.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Kristoff"
+  },
+  "hans-frozen": {
+    "file": "hans-frozen.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Hans"
+  },
+  "queen-elinor-brave": {
+    "file": "queen-elinor-brave.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Queen_Elinor"
+  },
+  "king-fergus-brave": {
+    "file": "king-fergus-brave.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/King_Fergus"
+  },
+  "flynn-rider-tangled": {
+    "file": "flynn-rider-tangled.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Flynn_Rider"
+  },
+  "mother-gothel-tangled": {
+    "file": "mother-gothel-tangled.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Mother_Gothel"
+  },
+  "maui-moana": {
+    "file": "maui-moana.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Maui"
+  },
+  "gramma-tala-moana": {
+    "file": "gramma-tala-moana.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Gramma_Tala"
+  },
+  "aladdin-aladdin": {
+    "file": "aladdin-aladdin.png",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Aladdin_(character)"
+  },
+  "jafar-aladdin": {
+    "file": "jafar-aladdin.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Jafar"
+  },
+  "anita-radcliffe-dalmatians": {
+    "file": "anita-radcliffe-dalmatians.png",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Anita_Radcliffe"
+  },
+  "roger-radcliffe-dalmatians": {
+    "file": "roger-radcliffe-dalmatians.png",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Roger_Radcliffe"
+  },
+  "gomez-addams-addams": {
+    "file": "gomez-addams-addams.jpg",
+    "wiki": "Addams Family Wiki",
+    "page": "https://addamsfamily.fandom.com/wiki/Gomez_Addams"
+  },
+  "enid-sinclair-addams": {
+    "file": "enid-sinclair-addams.jpg",
+    "wiki": "Addams Family Wiki",
+    "page": "https://addamsfamily.fandom.com/wiki/Enid_Sinclair"
+  },
+  "kim-boggs-scissor": {
+    "file": "kim-boggs-scissor.jpg",
+    "wiki": "Tim Burton Wiki",
+    "page": "https://timburton.fandom.com/wiki/Kim_Boggs"
+  },
+  "peg-boggs-scissor": {
+    "file": "peg-boggs-scissor.jpg",
+    "wiki": "Tim Burton Wiki",
+    "page": "https://timburton.fandom.com/wiki/Peg_Boggs"
+  },
+  "jon-snow-got": {
+    "file": "jon-snow-got.png",
+    "wiki": "Game of Thrones Wiki",
+    "page": "https://gameofthrones.fandom.com/wiki/Jon_Snow"
+  },
+  "cersei-lannister-got": {
+    "file": "cersei-lannister-got.png",
+    "wiki": "Game of Thrones Wiki",
+    "page": "https://gameofthrones.fandom.com/wiki/Cersei_Lannister"
+  },
+  "arya-stark-got": {
+    "file": "arya-stark-got.png",
+    "wiki": "Game of Thrones Wiki",
+    "page": "https://gameofthrones.fandom.com/wiki/Arya_Stark"
+  },
+  "han-solo-sw": {
+    "file": "han-solo-sw.png",
+    "wiki": "Wookieepedia",
+    "page": "https://starwars.fandom.com/wiki/Han_Solo"
+  },
+  "rey-sw": {
+    "file": "rey-sw.png",
+    "wiki": "Wookieepedia",
+    "page": "https://starwars.fandom.com/wiki/Rey_Skywalker"
+  },
+  "padme-amidala-sw": {
+    "file": "padme-amidala-sw.jpg",
+    "wiki": "Wookieepedia",
+    "page": "https://starwars.fandom.com/wiki/Padm%C3%A9_Amidala_Naberrie"
+  },
+  "knives-chau-scott": {
+    "file": "knives-chau-scott.png",
+    "wiki": "Scott Pilgrim Wiki",
+    "page": "https://scottpilgrim.fandom.com/wiki/Knives_Chau"
+  },
+  "homer-simpson-simpsons": {
+    "file": "homer-simpson-simpsons.png",
+    "wiki": "Simpsons Wiki",
+    "page": "https://simpsons.fandom.com/wiki/Homer_Simpson"
+  },
+  "lisa-simpson-simpsons": {
+    "file": "lisa-simpson-simpsons.png",
+    "wiki": "Simpsons Wiki",
+    "page": "https://simpsons.fandom.com/wiki/Lisa_Simpson"
+  },
+  "bart-simpson-simpsons": {
+    "file": "bart-simpson-simpsons.png",
+    "wiki": "Simpsons Wiki",
+    "page": "https://simpsons.fandom.com/wiki/Bart_Simpson"
+  },
+  "peeta-mellark-hg": {
+    "file": "peeta-mellark-hg.jpg",
+    "wiki": "The Hunger Games Wiki",
+    "page": "https://thehungergames.fandom.com/wiki/Peeta_Mellark"
+  },
+  "effie-trinket-hg": {
+    "file": "effie-trinket-hg.jpg",
+    "wiki": "The Hunger Games Wiki",
+    "page": "https://thehungergames.fandom.com/wiki/Effie_Trinket"
+  },
+  "max-mayfield-st": {
+    "file": "max-mayfield-st.png",
+    "wiki": "Stranger Things Wiki",
+    "page": "https://strangerthings.fandom.com/wiki/Max_Mayfield"
+  },
+  "eddie-munson-st": {
+    "file": "eddie-munson-st.jpg",
+    "wiki": "Stranger Things Wiki",
+    "page": "https://strangerthings.fandom.com/wiki/Eddie_Munson"
+  },
+  "elizabeth-swann-potc": {
+    "file": "elizabeth-swann-potc.png",
+    "wiki": "Pirates of the Caribbean Wiki",
+    "page": "https://pirates.fandom.com/wiki/Elizabeth_Swann"
+  },
+  "monica-geller-friends": {
+    "file": "monica-geller-friends.png",
+    "wiki": "Friends Wiki",
+    "page": "https://friends.fandom.com/wiki/Monica_Geller"
+  },
+  "ross-geller-friends": {
+    "file": "ross-geller-friends.jpg",
+    "wiki": "Friends Wiki",
+    "page": "https://friends.fandom.com/wiki/Ross_Geller"
+  },
+  "sandy-olsson-grease": {
+    "file": "sandy-olsson-grease.jpg",
+    "wiki": "Grease Wiki",
+    "page": "https://grease.fandom.com/wiki/Sandy_Olsson"
+  },
+  "rizzo-grease": {
+    "file": "rizzo-grease.jpg",
+    "wiki": "Grease Wiki",
+    "page": "https://grease.fandom.com/wiki/Betty_Rizzo"
+  },
+  "jean-grey-xmen": {
+    "file": "jean-grey-xmen.jpg",
+    "wiki": "X-Men Movies Wiki",
+    "page": "https://xmenmovies.fandom.com/wiki/Jean_Grey"
+  },
+  "rogue-xmen": {
+    "file": "rogue-xmen.jpg",
+    "wiki": "X-Men Movies Wiki",
+    "page": "https://xmenmovies.fandom.com/wiki/Rogue"
+  },
+  "robin-teen-titans-titans": {
+    "file": "robin-teen-titans-titans.png",
+    "wiki": "Teen Titans Wiki",
+    "page": "https://teen-titans.fandom.com/wiki/Robin"
+  },
+  "beast-boy-titans": {
+    "file": "beast-boy-titans.png",
+    "wiki": "Teen Titans Wiki",
+    "page": "https://teen-titans.fandom.com/wiki/Beast_Boy"
+  },
+  "cyborg-titans": {
+    "file": "cyborg-titans.png",
+    "wiki": "Teen Titans Wiki",
+    "page": "https://teen-titans.fandom.com/wiki/Cyborg"
+  },
+  "batman-dc": {
+    "file": "batman-dc.jpg",
+    "wiki": "DC Database",
+    "page": "https://dc.fandom.com/wiki/Bruce_Wayne_(New_Earth)"
+  },
+  "peter-b-parker-spiderverse": {
+    "file": "peter-b-parker-spiderverse.jpg",
+    "wiki": "Spider-Verse Wiki",
+    "page": "https://intothespiderverse.fandom.com/wiki/Peter_Parker_(Earth-616)"
+  },
+  "scott-pilgrim-scott": {
+    "file": "scott-pilgrim-scott.png",
+    "wiki": "Scott Pilgrim Wiki",
+    "page": "https://scottpilgrim.fandom.com/wiki/Scott_Pilgrim"
+  },
+  "will-turner-potc": {
+    "file": "will-turner-potc.jpg",
+    "wiki": "Pirates of the Caribbean Wiki",
+    "page": "https://pirates.fandom.com/wiki/William_Turner_Jr."
+  },
+  "korben-dallas-fifth": {
+    "file": "korben-dallas-fifth.png",
+    "wiki": "The Fifth Element Wiki",
+    "page": "https://fifth-element.fandom.com/wiki/Korben_Dallas"
+  },
+  "ruby-rhod-fifth": {
+    "file": "ruby-rhod-fifth.jpg",
+    "wiki": "The Fifth Element Wiki",
+    "page": "https://fifth-element.fandom.com/wiki/Ruby_Rhod"
+  },
+  "xavier-thorpe-addams": {
+    "file": "xavier-thorpe-addams.jpg",
+    "wiki": "Addams Family Wiki",
+    "page": "https://addamsfamily.fandom.com/wiki/Xavier_Thorpe"
   }
 }

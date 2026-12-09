@@ -2,7 +2,7 @@
 // rest of the site keeps working (the scan just has fewer options).
 
 const FILES = ['hairstyles', 'anime', 'icons', 'colors', 'fashion', 'taste'];
-const OPTIONAL = ['assets/hair/manifest.json', 'assets/fashion/manifest.json', 'assets/chars/manifest.json', 'assets/ref/manifest.json'];
+const OPTIONAL = ['assets/hair/manifest.json', 'assets/fashion/manifest.json', 'assets/chars/manifest.json', 'assets/ref/manifest.json', 'data/wigs.json'];
 
 let data = null;
 let loading = null;
@@ -24,8 +24,8 @@ export function loadData(onProgress = () => {}) {
     ...FILES.map((f) => getJson(`data/${f}.json`, f === 'taste' ? {} : [])),
     ...OPTIONAL.map((u) => getJson(u, [])),
   ]).then((all) => {
-    const [hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt] = all;
-    data = index({ hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt });
+    const [hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt, wigs] = all;
+    data = index({ hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt, wigs });
     return data;
   });
   return loading;
@@ -43,6 +43,7 @@ function index(d) {
   d.icons = arr(d.icons).map((c) => ({ ...c, kind: c.kind === 'fictional' ? 'fictional' : 'irl' }));
   d.colors = arr(d.colors);
   d.fashion = arr(d.fashion);
+  d.wigs = arr(d.wigs); // hand-picked wig listings (data/wigs.json, optional)
   d.taste = d.taste && typeof d.taste === 'object' ? d.taste : {};
   const byId = (list) => new Map(list.map((x) => [x.id, x]));
   d.hairById = byId(d.hairstyles);
@@ -52,11 +53,12 @@ function index(d) {
   d.fashionById = byId(d.fashion);
   d.hairArt = new Set(arr(d.hairArt));
   d.fashionArt = new Set(arr(d.fashionArt));
-  // official art from Fandom wikis (tools/fetch-fandom.mjs) comes first for characters with no free photo
+  // Picture priority (user rule): official art > other copyrighted art > free photos > unofficial > PixAI.
+  // Official art from Fandom wikis (tools/fetch-fandom.mjs) therefore replaces any other picture of that character.
   const refArt = d.refArt && !Array.isArray(d.refArt) ? d.refArt : {};
   for (const c of [...d.icons, ...d.anime]) {
     const r = refArt[c.id];
-    if (r && (!c.image || c.kind === 'anime')) { c.image = `assets/ref/${r.file}`; c.imageRef = true; c.imageCredit = { author: r.wiki, license: 'official art, shown for reference', source: r.page }; }
+    if (r) { c.image = `assets/ref/${r.file}`; c.imageRef = true; c.imageCredit = { author: r.wiki, license: 'official art, shown for reference', source: r.page }; }
   }
   // characters still without a picture get our PixAI fan art (marked so credits can say so)
   const charArt = new Set(arr(d.charArt));

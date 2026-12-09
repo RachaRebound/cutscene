@@ -297,3 +297,14 @@
 
 /* Character pictures: keep the head in frame when a tall full-body render is cropped to a card */
 .pcard__img, .hcard__img, .ccard__frame img, .who-wears img, .pick__img, .report img, .tray__thumb, .detail__media img { object-position: 50% 12%; }
+
+/* hair length on character details */
+.chip__len { margin-left: .4em; font-weight: 500; opacity: .65; font-size: .8em; }
+.len-line { display: inline-flex; align-items: center; gap: .6rem; font-weight: 600; }
+.len-meter { display: inline-flex; gap: 3px; }
+.len-meter i { width: 10px; height: 18px; border: 2px solid currentColor; border-radius: 3px; opacity: .35; }
+.len-meter i.alt { opacity: .7; background: color-mix(in srgb, currentColor 30%, transparent); }
+.len-meter i.on { opacity: 1; background: var(--accent, #ff5a6a); }
+.len-also { margin: .3rem 0 0; font-size: .85rem; opacity: .75; }
+.len-meter { align-items: flex-end; }
+.len-meter i:nth-child(1) { height: 8px; } .len-meter i:nth-child(2) { height: 11px; } .len-meter i:nth-child(3) { height: 14px; } .len-meter i:nth-child(4) { height: 17px; } .len-meter i:nth-child(5) { height: 20px; }

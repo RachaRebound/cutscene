@@ -233,7 +233,12 @@ async function gql(query, aliases) {
     // The quota is per IP and may be shared with other tools: if it is nearly spent, let it refill.
     if (Number.isFinite(remaining) && remaining <= 2) pauseUntil = Date.now() + 61_000;
     const body = await res.json().catch(() => null);
-    if (!body) throw new Error(`AniList returned HTTP ${res.status} without JSON`);
+    if (!body) { // a cut-off or non-JSON reply happens now and then on big batches: retry like a 5xx
+      const backoff = 3000 * 2 ** (attempt - 1);
+      console.warn(`  ! HTTP ${res.status} without JSON; retrying in ${backoff} ms`);
+      await sleep(backoff);
+      continue;
+    }
     if (body.errors?.length) console.warn(`  ! AniList errors: ${body.errors.map((e) => e.message).join('; ')}`);
     return body.data || {};
   }

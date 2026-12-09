@@ -15,6 +15,16 @@ export const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, 
 // Nicknames and other names people type. Keys are titles as they appear in the data (any case/punctuation).
 const ALIASES = {
   'Attack on Titan': ['aot', 'snk', 'shingeki no kyojin'],
+  'Genshin Impact': ['genshin', 'gi'],
+  'Honkai: Star Rail': ['hsr', 'star rail', 'honkai'],
+  'Zenless Zone Zero': ['zzz', 'zenless'],
+  'Blue Archive': ['ba', 'bluearchive'],
+  'Goddess of Victory: NIKKE': ['nikke'],
+  'Arena of Valor': ['rov', 'aov', 'realm of valor', 'liên quân'],
+  'Free Fire': ['ff', 'freefire', 'garena free fire'],
+  'Umamusume: Pretty Derby': ['uma', 'umamusume', 'uma musume'],
+  'Like a Dragon': ['yakuza', 'rgg', 'ryu ga gotoku'],
+  'Arcane': ['league of legends', 'lol'],
   'Jujutsu Kaisen': ['jjk'],
   'My Hero Academia': ['mha', 'bnha', 'boku no hero academia'],
   'Demon Slayer': ['kny', 'kimetsu no yaiba'],
@@ -85,9 +95,17 @@ export function acronyms(title) {
 }
 
 const TYPE_WORDS = [
-  [/game/i, 'Game'], [/comics?/i, 'Comics & film'], [/\bTV\b|series/i, 'TV series'], [/film|movie|pixar|disney/i, 'Film'], [/books?/i, 'Book'],
+  [/game/i, 'Game'], [/comics?/i, 'Comics'], [/\bTV\b|series|show/i, 'Series'], [/film|movie|pixar|disney/i, 'Movie'], [/books?/i, 'Series'],
 ];
-const typeOf = (text) => TYPE_WORDS.find(([re]) => re.test(text))?.[1] || 'Film & TV';
+/** The kinds of title the Films page can filter by, in menu order. */
+export const SERIES_TYPES = ['Anime', 'Movie', 'Series', 'Game', 'Comics'];
+const typeOf = (text) => TYPE_WORDS.find(([re]) => re.test(text))?.[1] || 'Movie';
+
+/** Loose text match: ignores case, spaces and punctuation ("gojo" in "Satoru Gojo", "pixie" in "Long Pixie"). */
+export function textHit(text, q) {
+  const nq = norm(q);
+  return nq.length > 0 && norm(text).includes(nq);
+}
 
 /**
  * Titles from the character data. Anime characters use `series`; fictional icons use the title part of `knownFor`
@@ -112,8 +130,8 @@ export function buildSeries(anime = [], icons = []) {
     if (c.kind === 'fictional') {
       const title = kf.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
       for (const part of title.split(/\s+\/\s+/)) add(part, typeOf(inBrackets || kf), c);
-    } else if (/^Act(or|ress)\b[^(]*\(/i.test(kf) && !/wrestler/i.test(kf)) {
-      for (const film of inBrackets.split(/\s*,\s*/)) add(film, 'Film', c);
+    } else if (/^[^(]*\bact(or|ress)\b[^(]*\(/i.test(kf) && !/wrestler/i.test(kf)) {
+      for (const film of inBrackets.split(/\s*,\s*/)) add(film, 'Movie', c);
     }
   }
   for (const s of map.values()) {
