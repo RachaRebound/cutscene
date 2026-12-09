@@ -82,7 +82,7 @@ function characterCardEl(rep, hs, top, animate) {
   const stat = (name, n10, val, note, pink, aria) => h('div.stat', { role: 'listitem', 'aria-label': aria },
     h('span', { 'aria-hidden': 'true' }, name), teeth(n10, animate, pink), h('span.stat__val', { 'aria-hidden': 'true' }, val), note ? h('span.stat__note', { 'aria-hidden': 'true' }, note) : null);
 
-  const img = picture({ src: hairImage(hs.id), alt: `Illustration of a ${hs.name}`, phText: hs.name, phColor: hairPh(hs), loading: 'eager' });
+  const img = picture({ src: hairImage(hs.id), alt: `Example of a ${hs.name}`, phText: hs.name, phColor: hairPh(hs), loading: 'eager' });
   if (img.classList.contains('ph')) img.classList.add('ph--hair');
   const card = h('article.ccard', { class: animate ? 'is-revealing' : null, 'aria-label': `Your best cut: ${hs.name}, ${top.match}% match` },
     h('div.ccard__frame', img,

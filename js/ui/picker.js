@@ -41,7 +41,13 @@ export function renderPicker(root) {
       h('button.tray__remove', { type: 'button', 'aria-label': `Remove ${x.name}`, onClick: () => store.removeTarget(x.kind, x.id) }, icon('i-close')))));
     for (let i = t.length; i < LIMITS.targets; i++) items.append(h('span.tray__slot', { 'aria-hidden': 'true' }));
     tray.append(items);
-    if (!t.length) tray.append(h('span.hint', 'Nothing picked yet. That is fine: your taste leads instead.'));
+    if (!t.length) {
+      const skip = !!store.profile.skipTargets;
+      tray.append(
+        h('span.hint', skip ? 'Skipped. Your taste leads instead.' : 'Nothing picked yet. That is fine: your taste leads instead.'),
+        h('button.chip.chip--none', { type: 'button', 'aria-pressed': String(skip),
+          onClick: () => { store.updateProfile({ skipTargets: !skip }); drawTray(); } }, 'Prefer not to pick'));
+    }
     trayLive.textContent = t.length ? `Picked: ${t.map((x) => x.name).join(', ')}` : 'No picks';
   };
 

@@ -36,20 +36,28 @@ const complete = {
   face: (p) => !!p.faceShape,
   you: (p) => !!(p.skinDepth && p.undertone && p.hair.texture && p.hair.length && p.presentation),
   taste: (p) => Object.values(p.taste).some((a) => a.length),
-  hair: (p) => p.targets.length > 0,
+  hair: (p) => p.targets.length > 0 || !!p.skipTargets,
 };
+
+// "Prefer not to say": stored as this value, which the engine treats as unanswered.
+export const NONE = 'none';
+const NONE_LABEL = 'Prefer not to say';
+const real = (v) => (v && v !== NONE ? v : null);
 
 function summary(id, p) {
   if (id === 'face') return p.faceShape ? label('faceShapes', p.faceShape) : 'Not picked yet';
   if (id === 'you') {
-    const parts = [p.skinDepth && label('skinDepths', p.skinDepth), p.undertone && `${label('undertones', p.undertone).toLowerCase()} undertone`, p.hair.texture && `${label('textures', p.hair.texture).toLowerCase()} hair`].filter(Boolean);
-    return parts.length ? parts.join(', ') : 'Not answered yet';
+    const parts = [real(p.skinDepth) && label('skinDepths', p.skinDepth), real(p.undertone) && `${label('undertones', p.undertone).toLowerCase()} undertone`, real(p.hair.texture) && `${label('textures', p.hair.texture).toLowerCase()} hair`].filter(Boolean);
+    if (parts.length) return parts.join(', ');
+    return complete.you(p) ? NONE_LABEL : 'Not answered yet';
   }
   if (id === 'taste') {
-    const n = Object.values(p.taste).reduce((s, a) => s + a.length, 0);
-    return n ? `${n} picks` : 'Nothing picked yet';
+    const n = Object.values(p.taste).reduce((s, a) => s + a.filter((x) => x !== NONE).length, 0);
+    if (n) return `${n} picks`;
+    return Object.values(p.taste).some((a) => a.includes(NONE)) ? NONE_LABEL : 'Nothing picked yet';
   }
-  return p.targets.length ? p.targets.map((t) => t.name).join(', ') : 'Optional';
+  if (p.targets.length) return p.targets.map((t) => t.name).join(', ');
+  return p.skipTargets ? 'Prefer not to pick' : 'Optional';
 }
 
 export function firstIncomplete(p = store.profile) {
@@ -202,8 +210,9 @@ function optionGroup({ title, note, group, value, onSelect, compact, icons, name
     icons ? h('span.opt__icon', { 'aria-hidden': 'true' }, icons[k] ? svg('svg', { viewBox: '0 0 40 40' }, svg('path', { d: icons[k], fill: 'none', stroke: 'currentColor', 'stroke-width': 2.4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })) : null) : null,
     h('span.opt__title', names?.[k] || label(group, k)),
     (hints?.[k] ?? hint(group, k)) ? h('span.opt__hint', hints?.[k] ?? hint(group, k)) : null));
+  items.push(h('button.opt.opt--plain.opt--none', { type: 'button', dataset: { value: NONE } }, h('span.opt__title', NONE_LABEL)));
   const wrap = h('div.opts', { class: compact ? 'opts--compact' : null }, items);
-  radioGroup(wrap, items, { selected: value, onSelect, label: title });
+  radioGroup(wrap, items, { selected: value, onSelect, label: title, deselect: true });
   return h('div.qgroup', h('div.qgroup__head', h('h2.qgroup__title', title), note ? h('p.qgroup__note', note) : null), wrap);
 }
 
@@ -227,8 +236,10 @@ function renderYou(root) {
   const skinKeys = Object.keys(getData().taste?.labels?.skinDepths || SKIN);
   const sw = skinKeys.map((k) => h('button.swatch', { type: 'button', dataset: { value: k } },
     h('span.swatch__dot', { style: { '--dot': SKIN[k] || '#ccc' } }), h('span.swatch__label', label('skinDepths', k))));
+  sw.push(h('button.swatch.swatch--none', { type: 'button', dataset: { value: NONE } },
+    h('span.swatch__dot', { 'aria-hidden': 'true' }), h('span.swatch__label', NONE_LABEL)));
   const skinWrap = h('div.swatches', sw);
-  radioGroup(skinWrap, sw, { selected: p.skinDepth, label: 'Skin tone', onSelect: (v) => store.updateProfile({ skinDepth: v }) });
+  radioGroup(skinWrap, sw, { selected: p.skinDepth, label: 'Skin tone', deselect: true, onSelect: (v) => store.updateProfile({ skinDepth: v }) });
 
   mount(root,
     h('div.qgroup', h('div.qgroup__head', h('h2.qgroup__title', 'Skin tone'), h('p.qgroup__note', 'Pick the closest. It helps us choose hair colors that flatter you.')), skinWrap),
@@ -265,7 +276,7 @@ export function quickVibes(profile, taste) {
   profile.taste.fashion.forEach((id) => add(taste.fashion?.[id]?.vibes, 1.5));
   profile.taste.music.forEach((id) => add(taste.music?.[id]?.vibes, 1));
   profile.taste.anime.forEach((id) => add(taste.animeGenres?.[id]?.vibes, 1));
-  profile.taste.vibes.forEach((id) => add({ [id]: 3 }, 2));
+  profile.taste.vibes.filter((id) => id !== NONE).forEach((id) => add({ [id]: 3 }, 2));
   return Object.entries(acc).sort((a, b) => b[1] - a[1]).map(([id]) => id);
 }
 
@@ -288,16 +299,18 @@ function renderTaste(root) {
     const chips = keys.map((k) => h('button.chip', { type: 'button', dataset: { value: k }, 'aria-pressed': String(store.profile.taste[g.key].includes(k)) },
       g.dots ? h('span.chip__dot', { style: { background: FAV_HEX[k] || '#ccc' } }) : null,
       label(g.group, k)));
+    chips.push(h('button.chip.chip--none', { type: 'button', dataset: { value: NONE }, 'aria-pressed': String(store.profile.taste[g.key].includes(NONE)) }, NONE_LABEL));
     const sync = () => {
       const sel = store.profile.taste[g.key];
       chips.forEach((c) => c.setAttribute('aria-pressed', String(sel.includes(c.dataset.value))));
-      count.textContent = `${sel.length} of ${limit}`;
+      count.textContent = sel.includes(NONE) ? NONE_LABEL : `${sel.length} of ${limit}`;
     };
     chips.forEach((c) => c.addEventListener('click', () => {
       const k = c.dataset.value;
-      const sel = store.profile.taste[g.key];
+      const sel = store.profile.taste[g.key].filter((x) => x !== NONE || k === NONE);
       let next;
       if (sel.includes(k)) next = sel.filter((x) => x !== k);
+      else if (k === NONE) next = [NONE]; // "prefer not to say" clears the group
       else if (sel.length >= limit) { toast(`Pick up to ${limit} here. Remove one first.`); return; }
       else next = [...sel, k];
       store.updateProfile({ taste: { [g.key]: next } });

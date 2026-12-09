@@ -84,14 +84,15 @@ export function renderMe(main) {
 
 export function renderCredits(main) {
   const d = getData();
-  const photos = d.icons.filter((c) => c.image && c.imageCredit);
+  // real people and hairstyle example photos, all from Wikimedia Commons
+  const photos = [...d.icons, ...d.hairstyles].filter((c) => c.image && c.imageCredit);
   mount(main,
     h('section.wrap.page-head', h('span.page-head__kana', { 'aria-hidden': 'true' }, 'クレジット'), h('h1', 'Credits'),
       h('p.lead', 'Where the pictures and data on this site come from.')),
     h('section.wrap', { style: { display: 'grid', gap: '28px', maxWidth: '900px' } },
       h('div', h('h2.h-card', 'Illustrations'), h('p', { style: { marginTop: '8px' } }, 'The haircut illustrations, characters and mascot were generated for this site with PixAI.')),
       h('div', h('h2.h-card', 'Anime characters'), h('p', { style: { marginTop: '8px' } }, 'Character names and portraits come from AniList and are shown for reference. They belong to their creators and studios.')),
-      h('div', h('h2.h-card', 'Photos of real people'), h('p', { style: { margin: '8px 0 12px' } }, `${photos.length} photos from Wikimedia Commons under free licenses:`),
+      h('div', h('h2.h-card', 'Photos of real people and hairstyles'), h('p', { style: { margin: '8px 0 12px' } }, `${photos.length} photos from Wikimedia Commons under free licenses:`),
         h('ul.credits', photos.map((c) => h('li',
           h('strong', c.name), ': ',
           c.imageCredit.author || 'Unknown author', c.imageCredit.license ? `, ${c.imageCredit.license}` : '', ' ',

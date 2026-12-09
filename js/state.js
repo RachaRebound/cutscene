@@ -16,6 +16,7 @@ export function emptyProfile() {
     daring: 3,
     taste: { colors: [], fashion: [], music: [], anime: [], vibes: [] },
     targets: [],
+    skipTargets: false, // "prefer not to pick" on the hair-you-love step
   };
 }
 
@@ -78,7 +79,7 @@ export const store = {
   addTarget(target) {
     const t = state.profile.targets.filter((x) => !(x.kind === target.kind && x.id === target.id));
     if (t.length >= LIMITS.targets) return false;
-    this.updateProfile({ targets: [...t, target] });
+    this.updateProfile({ targets: [...t, target], skipTargets: false });
     return true;
   },
   removeTarget(kind, id) {
@@ -110,7 +111,7 @@ export function profileProgress(p = state.profile) {
     !!p.faceShape,
     !!p.skinDepth, !!p.undertone, !!p.hair.texture, !!p.hair.length, !!p.presentation,
     Object.values(p.taste).some((a) => a.length),
-    p.targets.length > 0,
+    p.targets.length > 0 || !!p.skipTargets,
   ];
   return checks.filter(Boolean).length / checks.length;
 }
