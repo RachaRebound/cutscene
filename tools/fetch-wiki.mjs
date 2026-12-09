@@ -26,6 +26,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'CutsceneStudentProject/1.0 (educational, non-commercial)';
@@ -102,6 +103,13 @@ function parseCommonsUrl(src) {
 }
 
 const isLocalEnFile = (src) => /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/en\//.test(src || '');
+
+// Commons stores File:Some_name.jpg under md5(name) folders: /a/ab/Some_name.jpg
+function commonsPath(name) {
+  const file = String(name).replace(/^File:/i, '').trim().replace(/ /g, '_');
+  const md5 = createHash('md5').update(file).digest('hex');
+  return { hash1: md5[0], hash2: md5.slice(0, 2), file: encodeURIComponent(file) };
+}
 
 function originalUrl({ hash1, hash2, file }) {
   return `${COMMONS_PREFIX}${hash1}/${hash2}/${file}`;
@@ -311,8 +319,11 @@ async function main() {
       resolved.push({ ...info, image: null, note: 'disambiguation' });
       continue;
     }
-    const src = s.originalimage?.source || s.thumbnail?.source || '';
+    // "commonsFile" in the seed picks a specific Commons file instead of the article's lead image.
+    const pinned = entry.commonsFile ? commonsPath(entry.commonsFile) : null;
+    const src = pinned ? originalUrl(pinned) : s.originalimage?.source || s.thumbnail?.source || '';
     const commons = parseCommonsUrl(src);
+    if (pinned) s.originalimage = { source: src, width: THUMB_WIDTH + 1 };
     let image = null;
     let note;
     if (entry.noImage) note = 'noImage set in seed';

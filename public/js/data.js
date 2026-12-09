@@ -55,6 +55,8 @@ function index(d) {
   // fictional characters with no free photo get our PixAI fan art (marked so credits can say so)
   const charArt = new Set(arr(d.charArt));
   for (const c of d.icons) if (!c.image && charArt.has(c.id)) { c.image = `assets/chars/${c.id}.webp`; c.imageAi = true; }
+  // anime characters whose official AniList portrait hides the face or hair get our clearer fan art instead
+  for (const c of d.anime) if (charArt.has(c.id)) { c.image = `assets/chars/${c.id}.webp`; c.imageAi = true; }
   // who wears each hairstyle (characters), for detail pages
   d.wearers = new Map();
   for (const c of [...d.anime, ...d.icons]) {

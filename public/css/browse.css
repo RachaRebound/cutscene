@@ -79,7 +79,16 @@
 
 .swatch-line { display: flex; align-items: center; gap: 10px; font-weight: 700; }
 .swatch-line i { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #000; background: var(--c); flex: none; }
-.who-wears { display: grid; grid-auto-flow: column; grid-auto-columns: 92px; gap: 10px; overflow-x: auto; padding-bottom: 6px; }
+/* sections of the detail panel must not grow wider than the panel (a long row would stretch everything) */
+.detail__body > * { min-width: 0; max-width: 100%; }
+.modal__panel, .detail { overflow-x: hidden; }
+.who-wears {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 92px; gap: 10px;
+  max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity; padding-bottom: 8px;
+  scrollbar-width: thin; scrollbar-color: var(--accent) transparent;
+}
+.who-wears button { scroll-snap-align: start; }
 .who-wears button { padding: 0; border: 2px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); text-align: left; color: var(--fg); }
 .who-wears img, .who-wears .ph { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .who-wears span { display: block; padding: 4px 6px 6px; font-size: 11px; font-weight: 700; line-height: 1.2; }

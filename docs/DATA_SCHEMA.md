@@ -69,8 +69,9 @@ lavender, purple, mint, teal, emerald, electric-blue, navy, ice-blue, tangerine,
 Multi-tone: `sunset-ombre, galaxy-ombre, split-dye`
 
 ---------------------------------------------------------------------------------------------------------------------
-## 2. Canonical hairstyle IDs (115) — `id | name | length | presentation`
+## 2. Canonical hairstyle IDs (118) — `id | name | length | presentation`
 
+bald | Bald / Clean-Shaven Head | buzz | unisex
 buzz-cut | Buzz Cut | buzz | unisex
 crew-cut | Crew Cut | short | masc
 french-crop | French Crop | short | masc
@@ -115,6 +116,7 @@ man-bun | Man Bun | long | masc
 top-knot | Samurai Top Knot | long | masc
 long-layers-masc | Long Rocker Layers | long | masc
 tousled-medium | Tousled Textured Medium | medium | unisex
+rocker-long | Long Rocker Hair | long | masc
 curly-fringe | Curly Fringe | short | unisex
 curly-top-fade | Curly Top Fade | short | masc
 afro | Afro | medium | unisex
@@ -178,6 +180,7 @@ chignon | Low Chignon | long | fem
 french-twist | French Twist | long | fem
 elegant-updo | Elegant Updo | long | fem
 drill-curls | Drill Curls (Ojou-sama) | long | fem
+wild-mane | Wild Mane | long | masc
 french-braid | French Braid | long | fem
 dutch-braids | Dutch Boxer Braids | long | unisex
 fishtail-braid | Fishtail Braid | long | fem
