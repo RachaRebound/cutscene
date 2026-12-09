@@ -294,3 +294,6 @@
 .band__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-5); }
 .band h2 { font-size: var(--t-3xl); max-width: 16ch; }
 .band p { margin-top: var(--s-3); color: #D6C8CE; max-width: 46ch; }
+
+/* Character pictures: keep the head in frame when a tall full-body render is cropped to a card */
+.pcard__img, .hcard__img, .ccard__frame img, .who-wears img, .pick__img, .report img, .tray__thumb, .detail__media img { object-position: 50% 12%; }

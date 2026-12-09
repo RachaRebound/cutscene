@@ -18,13 +18,13 @@ const VIBE_INDEX = new Map(VIBES.map((v, i) => [v, i]));
 const LENGTHS = ['buzz', 'short', 'medium', 'long', 'extra-long'];
 const TEXTURES = ['straight', 'wavy', 'curly', 'coily'];
 
-// [id, name, description, members]. Each of the 118 canonical ids (docs/DATA_SCHEMA.md, section 2) appears exactly once.
+// [id, name, description, members]. Each of the 130 canonical ids (docs/DATA_SCHEMA.md, section 2) appears exactly once.
 const TABLE = [
   ['fade', 'Fades & undercuts', 'Clipper-short sides that blend or cut sharply into the top.',
-    ['bald', 'buzz-cut', 'high-and-tight', 'buzz-design', 'taper-fade', 'skin-fade', 'burst-fade', 'undercut',
+    ['blowout-taper', 'drop-fade', 'butch-cut', 'bald', 'buzz-cut', 'high-and-tight', 'buzz-design', 'taper-fade', 'skin-fade', 'burst-fade', 'undercut',
       'disconnected-undercut']],
   ['crop', 'Crops & short classics', 'Short, low-fuss cuts with a little texture or fringe on top.',
-    ['crew-cut', 'french-crop', 'textured-crop', 'caesar-cut', 'ivy-league', 'edgar-cut']],
+    ['flat-top', 'crew-cut', 'french-crop', 'textured-crop', 'caesar-cut', 'ivy-league', 'edgar-cut']],
   ['k-style', 'K-style cuts', 'Soft Korean-style fringes, parts and perms with a rounded, airy shape.',
     ['two-block', 'comma-hair', 'curtain-hair', 'korean-perm', 'messy-fringe', 'mushroom-cut', 'bowl-cut']],
   ['flow', 'Flow & longer cuts', 'Medium-to-long hair that sweeps back or falls naturally with movement.',
@@ -32,33 +32,33 @@ const TABLE = [
   ['mullet-shag', 'Mullets, shags & wolf cuts', 'Choppy, lived-in layers with weight at the crown or the back.',
     ['mullet', 'wolf-cut', 'shag', 'hush-cut', 'octopus-cut', 'jellyfish-cut']],
   ['bob', 'Bobs & lobs', 'Cuts that end between the jaw and the collarbone.',
-    ['bob-cut', 'french-bob', 'blunt-bob', 'a-line-bob', 'asymmetric-bob', 'choppy-bob', 'lob']],
+    ['cleopatra-bob', 'bob-cut', 'french-bob', 'blunt-bob', 'a-line-bob', 'asymmetric-bob', 'choppy-bob', 'lob']],
   ['pixie', 'Pixies', 'Short cropped cuts with a soft shape around the face.',
     ['pixie-cut', 'long-pixie', 'bixie']],
   ['layers', 'Layers & long hair', 'Shoulder-length and longer hair shaped with layers, waves or sleek ends.',
     ['y2k-flip', 'butterfly-cut', 'shoulder-layers', 'long-layers', 'v-cut', 'sleek-straight', 'waist-length',
       'beach-waves']],
   ['bangs', 'Bangs', 'Cuts built around a fringe: curtain, blunt, wispy or side-swept.',
-    ['curtain-bangs', 'blunt-bangs', 'see-through-bangs', 'side-swept-bangs', 'bettie-bangs']],
+    ['baby-bangs', 'curtain-bangs', 'blunt-bangs', 'see-through-bangs', 'side-swept-bangs', 'bettie-bangs']],
   ['ponytail', 'Ponytails & tails', 'Hair gathered into one or two tails.',
-    ['high-ponytail', 'low-ponytail', 'side-ponytail', 'twin-tails', 'low-pigtails', 'bubble-ponytail', 'half-up']],
+    ['samurai-ponytail', 'high-ponytail', 'low-ponytail', 'side-ponytail', 'twin-tails', 'low-pigtails', 'bubble-ponytail', 'half-up']],
   ['bun', 'Buns & updos', 'Hair twisted or knotted up and off the neck.',
     ['man-bun', 'top-knot', 'space-buns', 'messy-bun', 'ballerina-bun', 'half-up-bun', 'chignon', 'french-twist',
       'elegant-updo']],
   ['braid', 'Braids', 'Braided styles, from one plait to crowns and boxer braids.',
-    ['braided-ponytail', 'french-braid', 'dutch-braids', 'fishtail-braid', 'crown-braid', 'side-braid']],
+    ['back-braid', 'twin-braids', 'braided-ponytail', 'french-braid', 'dutch-braids', 'fishtail-braid', 'crown-braid', 'side-braid']],
   ['curl', 'Curly cuts', 'Cuts shaped to show off natural curls.',
     ['curly-fringe', 'curly-top-fade', 'curly-shag', 'curly-bob', 'spiral-curls']],
   ['textured-protective', 'Coily & protective styles', 'Styles made for coily, afro-textured hair, including braids, twists and locs.',
     ['afro', 'tapered-afro', 'high-top-fade', 'frohawk', 'waves-360', 'twists', 'locs', 'cornrows', 'box-braids',
       'fulani-braids', 'bantu-knots', 'silk-press']],
   ['retro', 'Classic & retro', 'Polished classics and vintage shapes, from side parts to victory rolls.',
-    ['side-part', 'hard-part-comb-over', 'pompadour', 'quiff', 'slick-back', 'feathered-70s', 'hollywood-waves',
+    ['long-slick-back', 'side-part', 'hard-part-comb-over', 'pompadour', 'quiff', 'slick-back', 'feathered-70s', 'hollywood-waves',
       'finger-waves', 'victory-rolls', 'beehive']],
   ['punk', 'Punk, emo & alt', 'Spikes, shaved sections and dramatic fringes.',
     ['faux-hawk', 'mohawk', 'liberty-spikes', 'visual-kei', 'emo-fringe', 'scene-hair', 'hair-over-eye', 'side-shave']],
   ['anime-special', 'Anime signatures', 'Iconic anime silhouettes you rarely see on the street.',
-    ['spiky-hair', 'hime-cut', 'drill-curls', 'wild-mane']],
+    ['odango-twintails', 'ahoge', 'spiky-hair', 'hime-cut', 'drill-curls', 'wild-mane']],
 ];
 
 // Families that share real structure (a lob and shoulder layers, cornrows and Dutch braids...). A related pair earns a
@@ -74,17 +74,17 @@ const RELATED_PAIRS = [
 // Minimum length of each canonical style (docs/DATA_SCHEMA.md, section 2). Only used when similarity is asked for bare
 // ids that have no hairstyle object behind them.
 const CANON_LENGTH_TEXT = {
-  buzz: 'bald buzz-cut high-and-tight buzz-design waves-360',
-  short: 'crew-cut french-crop textured-crop caesar-cut ivy-league edgar-cut taper-fade skin-fade burst-fade undercut ' +
+  buzz: 'butch-cut bald buzz-cut high-and-tight buzz-design waves-360',
+  short: 'ahoge cleopatra-bob flat-top blowout-taper drop-fade crew-cut french-crop textured-crop caesar-cut ivy-league edgar-cut taper-fade skin-fade burst-fade undercut ' +
     'side-part hard-part-comb-over pompadour quiff slick-back faux-hawk mohawk spiky-hair two-block comma-hair ' +
     'korean-perm messy-fringe mushroom-cut bowl-cut curly-fringe curly-top-fade tapered-afro high-top-fade frohawk ' +
     'twists cornrows bantu-knots curly-bob pixie-cut long-pixie bixie bob-cut french-bob blunt-bob a-line-bob ' +
     'asymmetric-bob choppy-bob finger-waves',
-  medium: 'disconnected-undercut liberty-spikes curtain-hair middle-part-flow visual-kei emo-fringe scene-hair ' +
+  medium: 'baby-bangs disconnected-undercut liberty-spikes curtain-hair middle-part-flow visual-kei emo-fringe scene-hair ' +
     'hair-over-eye mullet wolf-cut shag bro-flow surfer-hair tousled-medium afro curly-shag side-shave lob y2k-flip ' +
     'jellyfish-cut hush-cut octopus-cut shoulder-layers feathered-70s curtain-bangs blunt-bangs see-through-bangs ' +
     'side-swept-bangs bettie-bangs half-up-bun victory-rolls',
-  long: 'rocker-long wild-mane man-bun top-knot long-layers-masc locs box-braids fulani-braids silk-press spiral-curls hime-cut butterfly-cut ' +
+  long: 'odango-twintails back-braid twin-braids samurai-ponytail long-slick-back rocker-long wild-mane man-bun top-knot long-layers-masc locs box-braids fulani-braids silk-press spiral-curls hime-cut butterfly-cut ' +
     'long-layers v-cut sleek-straight beach-waves hollywood-waves high-ponytail low-ponytail side-ponytail twin-tails ' +
     'low-pigtails bubble-ponytail braided-ponytail space-buns messy-bun ballerina-bun half-up chignon french-twist ' +
     'elegant-updo drill-curls french-braid dutch-braids fishtail-braid crown-braid side-braid beehive',

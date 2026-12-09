@@ -2,7 +2,7 @@
 // rest of the site keeps working (the scan just has fewer options).
 
 const FILES = ['hairstyles', 'anime', 'icons', 'colors', 'fashion', 'taste'];
-const OPTIONAL = ['assets/hair/manifest.json', 'assets/fashion/manifest.json', 'assets/chars/manifest.json'];
+const OPTIONAL = ['assets/hair/manifest.json', 'assets/fashion/manifest.json', 'assets/chars/manifest.json', 'assets/ref/manifest.json'];
 
 let data = null;
 let loading = null;
@@ -24,8 +24,8 @@ export function loadData(onProgress = () => {}) {
     ...FILES.map((f) => getJson(`data/${f}.json`, f === 'taste' ? {} : [])),
     ...OPTIONAL.map((u) => getJson(u, [])),
   ]).then((all) => {
-    const [hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt] = all;
-    data = index({ hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt });
+    const [hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt] = all;
+    data = index({ hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt });
     return data;
   });
   return loading;
@@ -52,11 +52,17 @@ function index(d) {
   d.fashionById = byId(d.fashion);
   d.hairArt = new Set(arr(d.hairArt));
   d.fashionArt = new Set(arr(d.fashionArt));
-  // fictional characters with no free photo get our PixAI fan art (marked so credits can say so)
+  // official art from Fandom wikis (tools/fetch-fandom.mjs) comes first for characters with no free photo
+  const refArt = d.refArt && !Array.isArray(d.refArt) ? d.refArt : {};
+  for (const c of [...d.icons, ...d.anime]) {
+    const r = refArt[c.id];
+    if (r && (!c.image || c.kind === 'anime')) { c.image = `assets/ref/${r.file}`; c.imageRef = true; c.imageCredit = { author: r.wiki, license: 'official art, shown for reference', source: r.page }; }
+  }
+  // characters still without a picture get our PixAI fan art (marked so credits can say so)
   const charArt = new Set(arr(d.charArt));
   for (const c of d.icons) if (!c.image && charArt.has(c.id)) { c.image = `assets/chars/${c.id}.webp`; c.imageAi = true; }
   // anime characters whose official AniList portrait hides the face or hair get our clearer fan art instead
-  for (const c of d.anime) if (charArt.has(c.id)) { c.image = `assets/chars/${c.id}.webp`; c.imageAi = true; }
+  for (const c of d.anime) if (charArt.has(c.id) && !c.imageRef) { c.image = `assets/chars/${c.id}.webp`; c.imageAi = true; }
   // who wears each hairstyle (characters), for detail pages
   d.wearers = new Map();
   for (const c of [...d.anime, ...d.icons]) {

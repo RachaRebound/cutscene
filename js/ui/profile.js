@@ -85,7 +85,8 @@ export function renderMe(main) {
 export function renderCredits(main) {
   const d = getData();
   // real people and hairstyle example photos, all from Wikimedia Commons
-  const photos = [...d.icons, ...d.hairstyles].filter((c) => c.image && c.imageCredit);
+  const photos = [...d.icons, ...d.hairstyles].filter((c) => c.image && c.imageCredit && !c.imageRef);
+  const refs = [...d.icons, ...d.anime].filter((c) => c.imageRef);
   mount(main,
     h('section.wrap.page-head', h('span.page-head__kana', { 'aria-hidden': 'true' }, 'クレジット'), h('h1', 'Credits'),
       h('p.lead', 'Where the pictures and data on this site come from.')),
@@ -97,6 +98,8 @@ export function renderCredits(main) {
           h('strong', c.name), ': ',
           c.imageCredit.author || 'Unknown author', c.imageCredit.license ? `, ${c.imageCredit.license}` : '', ' ',
           c.imageCredit.source ? h('a', { href: c.imageCredit.source, target: '_blank', rel: 'noopener' }, 'source') : null)))),
+      refs.length ? h('div', h('h2.h-card', 'Game, film and comic characters'), h('p', { style: { margin: '8px 0 12px' } }, 'Official artwork from fan wikis on Fandom, shown for reference. The characters and images belong to their publishers and studios:'),
+        h('ul.credits', refs.map((c) => h('li', h('strong', c.name), ': ', c.imageCredit.author, ' ', h('a', { href: c.imageCredit.source, target: '_blank', rel: 'noopener' }, 'source'))))) : null,
       h('div', h('h2.h-card', 'Sound'), h('p', { style: { marginTop: '8px' } }, 'Sound effects were made with ElevenLabs, or are synthesized in your browser.')),
     ));
 }

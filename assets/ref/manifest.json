@@ -1,0 +1,327 @@
+{
+  "cj-san-andreas": {
+    "file": "cj-san-andreas.png",
+    "wiki": "GTA Wiki",
+    "page": "https://gta.fandom.com/wiki/Carl_Johnson"
+  },
+  "kratos": {
+    "file": "kratos.png",
+    "wiki": "God of War Wiki",
+    "page": "https://godofwar.fandom.com/wiki/Kratos"
+  },
+  "agent-47": {
+    "file": "agent-47.jpg",
+    "wiki": "Hitman Wiki",
+    "page": "https://hitman.fandom.com/wiki/Agent_47"
+  },
+  "sephiroth": {
+    "file": "sephiroth.png",
+    "wiki": "Final Fantasy Wiki",
+    "page": "https://finalfantasy.fandom.com/wiki/Sephiroth"
+  },
+  "zack-fair": {
+    "file": "zack-fair.png",
+    "wiki": "Final Fantasy Wiki",
+    "page": "https://finalfantasy.fandom.com/wiki/Zack_Fair"
+  },
+  "ryu-street-fighter": {
+    "file": "ryu-street-fighter.png",
+    "wiki": "Street Fighter Wiki",
+    "page": "https://streetfighter.fandom.com/wiki/Ryu"
+  },
+  "ken-masters": {
+    "file": "ken-masters.png",
+    "wiki": "Street Fighter Wiki",
+    "page": "https://streetfighter.fandom.com/wiki/Ken_Masters"
+  },
+  "dante-dmc": {
+    "file": "dante-dmc.png",
+    "wiki": "Devil May Cry Wiki",
+    "page": "https://devilmaycry.fandom.com/wiki/Dante"
+  },
+  "vergil-dmc": {
+    "file": "vergil-dmc.png",
+    "wiki": "Devil May Cry Wiki",
+    "page": "https://devilmaycry.fandom.com/wiki/Vergil"
+  },
+  "kazuma-kiryu": {
+    "file": "kazuma-kiryu.png",
+    "wiki": "Yakuza Wiki",
+    "page": "https://yakuza.fandom.com/wiki/Kazuma_Kiryu"
+  },
+  "wolverine": {
+    "file": "wolverine.jpg",
+    "wiki": "Marvel Movies Wiki",
+    "page": "https://marvel-movies.fandom.com/wiki/Wolverine"
+  },
+  "thor-marvel": {
+    "file": "thor-marvel.jpg",
+    "wiki": "Marvel Cinematic Universe Wiki",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Thor"
+  },
+  "loki-marvel": {
+    "file": "loki-marvel.png",
+    "wiki": "Marvel Cinematic Universe Wiki",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Loki"
+  },
+  "black-widow": {
+    "file": "black-widow.jpg",
+    "wiki": "Marvel Cinematic Universe Wiki",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Natasha_Romanoff"
+  },
+  "storm-marvel": {
+    "file": "storm-marvel.jpg",
+    "wiki": "X-Men Movies Wiki",
+    "page": "https://xmenmovies.fandom.com/wiki/Storm"
+  },
+  "scarlet-witch": {
+    "file": "scarlet-witch.jpg",
+    "wiki": "Marvel Cinematic Universe Wiki",
+    "page": "https://marvelcinematicuniverse.fandom.com/wiki/Scarlet_Witch"
+  },
+  "superman": {
+    "file": "superman.jpg",
+    "wiki": "DC Extended Universe Wiki",
+    "page": "https://dcextendeduniverse.fandom.com/wiki/Superman"
+  },
+  "wonder-woman": {
+    "file": "wonder-woman.jpg",
+    "wiki": "DC Extended Universe Wiki",
+    "page": "https://dcextendeduniverse.fandom.com/wiki/Wonder_Woman"
+  },
+  "joker-dc": {
+    "file": "joker-dc.jpg",
+    "wiki": "Batman Wiki",
+    "page": "https://batman.fandom.com/wiki/Joker"
+  },
+  "aquaman": {
+    "file": "aquaman.jpg",
+    "wiki": "DC Extended Universe Wiki",
+    "page": "https://dcextendeduniverse.fandom.com/wiki/Aquaman"
+  },
+  "raven-dc": {
+    "file": "raven-dc.png",
+    "wiki": "Teen Titans Wiki",
+    "page": "https://teentitans.fandom.com/wiki/Raven"
+  },
+  "starfire-dc": {
+    "file": "starfire-dc.png",
+    "wiki": "Teen Titans Wiki",
+    "page": "https://teentitans.fandom.com/wiki/Starfire"
+  },
+  "poison-ivy": {
+    "file": "poison-ivy.jpg",
+    "wiki": "Batman Wiki",
+    "page": "https://batman.fandom.com/wiki/Poison_Ivy"
+  },
+  "cruella-de-vil": {
+    "file": "cruella-de-vil.png",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Cruella_De_Vil"
+  },
+  "2b-nier": {
+    "file": "2b-nier.png",
+    "wiki": "NieR Wiki",
+    "page": "https://nier.fandom.com/wiki/YoRHa_No.2_Type_B"
+  },
+  "ada-wong": {
+    "file": "ada-wong.png",
+    "wiki": "Resident Evil Wiki",
+    "page": "https://residentevil.fandom.com/wiki/Ada_Wong"
+  },
+  "aerith-gainsborough": {
+    "file": "aerith-gainsborough.png",
+    "wiki": "Final Fantasy Wiki",
+    "page": "https://finalfantasy.fandom.com/wiki/Aerith_Gainsborough"
+  },
+  "aloy": {
+    "file": "aloy.png",
+    "wiki": "Horizon Wiki",
+    "page": "https://horizon.fandom.com/wiki/Aloy"
+  },
+  "cammy-white": {
+    "file": "cammy-white.png",
+    "wiki": "Street Fighter Wiki",
+    "page": "https://streetfighter.fandom.com/wiki/Cammy"
+  },
+  "chun-li": {
+    "file": "chun-li.png",
+    "wiki": "Street Fighter Wiki",
+    "page": "https://streetfighter.fandom.com/wiki/Chun-Li"
+  },
+  "cloud-strife": {
+    "file": "cloud-strife.png",
+    "wiki": "Final Fantasy Wiki",
+    "page": "https://finalfantasy.fandom.com/wiki/Cloud_Strife"
+  },
+  "daenerys-targaryen": {
+    "file": "daenerys-targaryen.jpg",
+    "wiki": "Game of Thrones Wiki",
+    "page": "https://gameofthrones.fandom.com/wiki/Daenerys_Targaryen"
+  },
+  "danny-zuko": {
+    "file": "danny-zuko.jpg",
+    "wiki": "Grease Wiki",
+    "page": "https://grease.fandom.com/wiki/Danny_Zuko"
+  },
+  "ellie-williams": {
+    "file": "ellie-williams.png",
+    "wiki": "The Last of Us Wiki",
+    "page": "https://thelastofus.fandom.com/wiki/Ellie_Williams"
+  },
+  "elsa-frozen": {
+    "file": "elsa-frozen.png",
+    "wiki": "Frozen Wiki",
+    "page": "https://frozen.fandom.com/wiki/Elsa"
+  },
+  "geralt-of-rivia": {
+    "file": "geralt-of-rivia.jpg",
+    "wiki": "Witcher Wiki",
+    "page": "https://witcher.fandom.com/wiki/Geralt_of_Rivia"
+  },
+  "harley-quinn": {
+    "file": "harley-quinn.jpg",
+    "wiki": "Batman Wiki",
+    "page": "https://batman.fandom.com/wiki/Harley_Quinn"
+  },
+  "jack-sparrow": {
+    "file": "jack-sparrow.png",
+    "wiki": "Pirates of the Caribbean Wiki",
+    "page": "https://pirates.fandom.com/wiki/Jack_Sparrow"
+  },
+  "jill-valentine": {
+    "file": "jill-valentine.png",
+    "wiki": "Resident Evil Wiki",
+    "page": "https://residentevil.fandom.com/wiki/Jill_Valentine"
+  },
+  "jinx-arcane": {
+    "file": "jinx-arcane.png",
+    "wiki": "Arcane Wiki",
+    "page": "https://arcane.fandom.com/wiki/Jinx"
+  },
+  "johnny-silverhand": {
+    "file": "johnny-silverhand.png",
+    "wiki": "Cyberpunk Wiki",
+    "page": "https://cyberpunk.fandom.com/wiki/Johnny_Silverhand"
+  },
+  "katniss-everdeen": {
+    "file": "katniss-everdeen.jpg",
+    "wiki": "The Hunger Games Wiki",
+    "page": "https://thehungergames.fandom.com/wiki/Katniss_Everdeen"
+  },
+  "leia-organa": {
+    "file": "leia-organa.png",
+    "wiki": "Wookieepedia",
+    "page": "https://starwars.fandom.com/wiki/Leia_Skywalker_Organa_Solo"
+  },
+  "leon-s-kennedy": {
+    "file": "leon-s-kennedy.png",
+    "wiki": "Resident Evil Wiki",
+    "page": "https://residentevil.fandom.com/wiki/Leon_Scott_Kennedy"
+  },
+  "link-zelda": {
+    "file": "link-zelda.png",
+    "wiki": "Zelda Wiki",
+    "page": "https://zelda.fandom.com/wiki/Link"
+  },
+  "marge-simpson": {
+    "file": "marge-simpson.png",
+    "wiki": "Simpsons Wiki",
+    "page": "https://simpsons.fandom.com/wiki/Marge_Simpson"
+  },
+  "merida-brave": {
+    "file": "merida-brave.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Merida"
+  },
+  "moana": {
+    "file": "moana.png",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Moana_(character)"
+  },
+  "morticia-addams": {
+    "file": "morticia-addams.jpg",
+    "wiki": "Addams Family Wiki",
+    "page": "https://addamsfamily.fandom.com/wiki/Morticia_Addams"
+  },
+  "princess-jasmine": {
+    "file": "princess-jasmine.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Jasmine"
+  },
+  "princess-zelda": {
+    "file": "princess-zelda.png",
+    "wiki": "Zelda Wiki",
+    "page": "https://zelda.fandom.com/wiki/Princess_Zelda"
+  },
+  "rachel-green": {
+    "file": "rachel-green.jpg",
+    "wiki": "Friends Wiki",
+    "page": "https://friends.fandom.com/wiki/Rachel_Greene"
+  },
+  "ramona-flowers": {
+    "file": "ramona-flowers.png",
+    "wiki": "Scott Pilgrim Wiki",
+    "page": "https://scottpilgrim.fandom.com/wiki/Ramona_Flowers"
+  },
+  "rapunzel-tangled": {
+    "file": "rapunzel-tangled.jpg",
+    "wiki": "Disney Wiki",
+    "page": "https://disney.fandom.com/wiki/Rapunzel"
+  },
+  "tifa-lockhart": {
+    "file": "tifa-lockhart.png",
+    "wiki": "Final Fantasy Wiki",
+    "page": "https://finalfantasy.fandom.com/wiki/Tifa_Lockhart"
+  },
+  "tracer-overwatch": {
+    "file": "tracer-overwatch.png",
+    "wiki": "Overwatch Wiki",
+    "page": "https://overwatch.fandom.com/wiki/Tracer"
+  },
+  "vi-arcane": {
+    "file": "vi-arcane.jpg",
+    "wiki": "Arcane Wiki",
+    "page": "https://arcane.fandom.com/wiki/Vi"
+  },
+  "wednesday-addams": {
+    "file": "wednesday-addams.jpg",
+    "wiki": "Addams Family Wiki",
+    "page": "https://addamsfamily.fandom.com/wiki/Wednesday_Addams"
+  },
+  "toji-fushiguro": {
+    "file": "toji-fushiguro.png",
+    "wiki": "Jujutsu Kaisen Wiki",
+    "page": "https://jujutsu-kaisen.fandom.com/wiki/Toji_Fushiguro"
+  },
+  "garou": {
+    "file": "garou.png",
+    "wiki": "One Punch Man Wiki",
+    "page": "https://onepunchman.fandom.com/wiki/Garou"
+  },
+  "bayonetta": {
+    "file": "bayonetta.png",
+    "wiki": "Bayonetta Wiki",
+    "page": "https://bayonetta.fandom.com/wiki/Bayonetta_(character)"
+  },
+  "edward-scissorhands": {
+    "file": "edward-scissorhands.jpg",
+    "wiki": "Tim Burton Wiki",
+    "page": "https://timburton.fandom.com/wiki/Edward_Scissorhands"
+  },
+  "eleven-stranger-things": {
+    "file": "eleven-stranger-things.png",
+    "wiki": "Stranger Things Wiki",
+    "page": "https://strangerthings.fandom.com/wiki/Eleven"
+  },
+  "steve-harrington": {
+    "file": "steve-harrington.png",
+    "wiki": "Stranger Things Wiki",
+    "page": "https://strangerthings.fandom.com/wiki/Steve_Harrington"
+  },
+  "ippo-makunouchi": {
+    "file": "ippo-makunouchi.png",
+    "wiki": "Hajime no Ippo Wiki",
+    "page": "https://ippo.fandom.com/wiki/Ippo_Makunouchi"
+  }
+}

@@ -131,3 +131,11 @@
 .credits { display: grid; gap: 8px; font-size: var(--t-sm); }
 .credits li { padding: 10px 14px; border-radius: 12px; background: var(--surface); border: 1.5px solid var(--border); }
 .credits a { word-break: break-word; }
+
+/* ---- Anime & films page */
+.films { display: grid; gap: 18px; margin-top: 18px; }
+.film { min-width: 0; padding: 16px 18px 12px; border: 3px solid #000; border-radius: 22px; background: var(--surface); box-shadow: 4px 4px 0 #000; }
+.film__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin-bottom: 12px; }
+.film__title { font-size: var(--t-lg); line-height: 1.15; margin: 0; }
+.film__count { font-size: var(--t-sm); font-weight: 700; color: var(--fg-2); }
+.films__examples { margin-top: 10px; align-items: center; }
