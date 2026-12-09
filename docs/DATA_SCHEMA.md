@@ -69,11 +69,13 @@ lavender, purple, mint, teal, emerald, electric-blue, navy, ice-blue, tangerine,
 Multi-tone: `sunset-ombre, galaxy-ombre, split-dye`
 
 ---------------------------------------------------------------------------------------------------------------------
-## 2. Canonical hairstyle IDs (118) — `id | name | length | presentation`
+## 2. Canonical hairstyle IDs (130) — `id | name | length | presentation`
 
 bald | Bald / Clean-Shaven Head | buzz | unisex
 buzz-cut | Buzz Cut | buzz | unisex
+butch-cut | Butch Cut | buzz | masc
 crew-cut | Crew Cut | short | masc
+flat-top | Flat Top | short | masc
 french-crop | French Crop | short | masc
 textured-crop | Textured Crop | short | unisex
 caesar-cut | Caesar Cut | short | masc
@@ -83,7 +85,9 @@ edgar-cut | Edgar Cut | short | masc
 buzz-design | Shaved Hair Design | buzz | unisex
 taper-fade | Taper Fade | short | masc
 skin-fade | High Skin Fade | short | masc
+drop-fade | Drop Fade | short | masc
 burst-fade | Burst Fade | short | masc
+blowout-taper | Blowout Taper | short | masc
 undercut | Undercut | short | unisex
 disconnected-undercut | Disconnected Undercut | medium | masc
 side-part | Classic Side Part | short | masc
@@ -91,6 +95,7 @@ hard-part-comb-over | Hard Part Comb Over | short | masc
 pompadour | Pompadour | short | unisex
 quiff | Quiff | short | masc
 slick-back | Slicked-Back Hair | short | unisex
+long-slick-back | Long Slicked-Back Hair | long | masc
 faux-hawk | Faux Hawk | short | unisex
 mohawk | Mohawk | short | unisex
 liberty-spikes | Liberty Spikes | medium | unisex
@@ -141,6 +146,7 @@ side-shave | Side Shave | medium | unisex
 bob-cut | Classic Bob | short | fem
 french-bob | French Bob | short | fem
 blunt-bob | Blunt Bob | short | fem
+cleopatra-bob | Cleopatra Bob | short | fem
 a-line-bob | A-Line Bob | short | fem
 asymmetric-bob | Asymmetric Bob | short | fem
 choppy-bob | Choppy Textured Bob | short | unisex
@@ -161,11 +167,13 @@ beach-waves | Beach Waves | long | fem
 hollywood-waves | Hollywood Waves | long | fem
 curtain-bangs | Curtain Bangs | medium | fem
 blunt-bangs | Blunt Bangs | medium | fem
+baby-bangs | Baby Bangs | medium | fem
 see-through-bangs | See-Through Bangs | medium | fem
 side-swept-bangs | Side-Swept Bangs | medium | fem
 bettie-bangs | Bettie Bangs | medium | fem
 high-ponytail | High Ponytail | long | unisex
 low-ponytail | Low Ponytail | long | unisex
+samurai-ponytail | Samurai Ponytail | long | masc
 side-ponytail | Side Ponytail | long | fem
 twin-tails | Twin Tails | long | fem
 low-pigtails | Low Pigtails | long | fem
@@ -180,12 +188,16 @@ chignon | Low Chignon | long | fem
 french-twist | French Twist | long | fem
 elegant-updo | Elegant Updo | long | fem
 drill-curls | Drill Curls (Ojou-sama) | long | fem
+ahoge | Ahoge (Antenna Strand) | short | unisex
+odango-twintails | Odango Twin Tails | long | fem
 wild-mane | Wild Mane | long | masc
 french-braid | French Braid | long | fem
 dutch-braids | Dutch Boxer Braids | long | unisex
 fishtail-braid | Fishtail Braid | long | fem
 crown-braid | Crown Braid | long | fem
 side-braid | Side Braid | long | fem
+twin-braids | Twin Braids | long | fem
+back-braid | Single Back Braid | long | unisex
 finger-waves | Finger Waves | short | fem
 victory-rolls | Victory Rolls | medium | fem
 beehive | Beehive | long | fem
@@ -241,7 +253,7 @@ beehive | Beehive | long | fem
   "url": "https://anilist.co/character/127691"
 }
 ```
-- `gender`: `male | female | nonbinary`. `hairstyles`: 1–3 hairstyle ids, best match first. `vibes`: 1–3 vibe ids.
+- `gender`: `male | female | nonbinary`. `hairstyles`: 1–5 hairstyle ids (the look they are known for first, then other versions of their hair). `vibes`: 1–3 vibe ids.
 - `image` and `anilistId` MUST come from a real AniList API response (no guessing).
 
 ### public/data/icons.json  (real celebrities + non-anime fictional characters)

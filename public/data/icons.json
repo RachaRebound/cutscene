@@ -1485,7 +1485,9 @@
     "gender": "male",
     "hairstyles": [
       "shag",
-      "curly-fringe"
+      "curly-fringe",
+      "curly-shag",
+      "long-layers-masc"
     ],
     "hairColor": "chestnut",
     "hairHex": "#5A3423",
@@ -1548,7 +1550,9 @@
     "gender": "male",
     "hairstyles": [
       "long-layers-masc",
-      "middle-part-flow"
+      "middle-part-flow",
+      "rocker-long",
+      "slick-back"
     ],
     "hairColor": "dark-brown",
     "hairHex": "#2B211C",
@@ -1579,7 +1583,8 @@
     "hairstyles": [
       "long-layers-masc",
       "half-up-bun",
-      "man-bun"
+      "man-bun",
+      "rocker-long"
     ],
     "hairColor": "mocha",
     "hairHex": "#5C4033",
@@ -1611,7 +1616,9 @@
     "hairstyles": [
       "faux-hawk",
       "undercut",
-      "man-bun"
+      "man-bun",
+      "mohawk",
+      "buzz-cut"
     ],
     "hairColor": "ash-brown",
     "hairHex": "#6E5E50",
@@ -1642,7 +1649,8 @@
     "gender": "male",
     "hairstyles": [
       "curtain-hair",
-      "middle-part-flow"
+      "middle-part-flow",
+      "slick-back"
     ],
     "hairColor": "honey-blonde",
     "hairHex": "#B8935A",
@@ -1703,7 +1711,8 @@
     "hairstyles": [
       "taper-fade",
       "waves-360",
-      "buzz-cut"
+      "buzz-cut",
+      "drop-fade"
     ],
     "hairColor": "jet-black",
     "hairHex": "#131112",
@@ -1827,7 +1836,8 @@
     "hairstyles": [
       "waves-360",
       "taper-fade",
-      "buzz-design"
+      "buzz-design",
+      "drop-fade"
     ],
     "hairColor": "jet-black",
     "hairHex": "#121012",
@@ -1890,7 +1900,8 @@
     "hairstyles": [
       "shag",
       "surfer-hair",
-      "tousled-medium"
+      "tousled-medium",
+      "rocker-long"
     ],
     "hairColor": "golden-blonde",
     "hairHex": "#C9A266",
@@ -2018,7 +2029,8 @@
     "hairstyles": [
       "quiff",
       "undercut",
-      "buzz-cut"
+      "buzz-cut",
+      "pompadour"
     ],
     "hairColor": "jet-black",
     "hairHex": "#131113",
@@ -2269,7 +2281,9 @@
     "hairstyles": [
       "skin-fade",
       "textured-crop",
-      "hard-part-comb-over"
+      "hard-part-comb-over",
+      "buzz-design",
+      "slick-back"
     ],
     "hairColor": "dark-brown",
     "hairHex": "#2E221C",
@@ -2425,7 +2439,9 @@
     "hairstyles": [
       "disconnected-undercut",
       "french-crop",
-      "side-part"
+      "side-part",
+      "undercut",
+      "buzz-cut"
     ],
     "hairColor": "dark-brown",
     "hairHex": "#2C221D",
@@ -2644,7 +2660,9 @@
     "hairstyles": [
       "pixie-cut",
       "french-twist",
-      "elegant-updo"
+      "elegant-updo",
+      "baby-bangs",
+      "chignon"
     ],
     "hairColor": "dark-brown",
     "hairHex": "#2F2219",
@@ -2676,7 +2694,8 @@
     "gender": "female",
     "hairstyles": [
       "blunt-bob",
-      "blunt-bangs"
+      "blunt-bangs",
+      "cleopatra-bob"
     ],
     "hairColor": "jet-black",
     "hairHex": "#121012",
@@ -2772,7 +2791,8 @@
     "hairstyles": [
       "shag",
       "wolf-cut",
-      "curtain-bangs"
+      "curtain-bangs",
+      "jellyfish-cut"
     ],
     "hairColor": "jet-black",
     "hairHex": "#121114",
@@ -2804,7 +2824,8 @@
     "gender": "female",
     "hairstyles": [
       "high-top-fade",
-      "buzz-cut"
+      "buzz-cut",
+      "flat-top"
     ],
     "hairColor": "jet-black",
     "hairHex": "#121011",
@@ -5199,7 +5220,8 @@
     "gender": "male",
     "hairstyles": [
       "buzz-cut",
-      "bald"
+      "bald",
+      "butch-cut"
     ],
     "hairColor": "jet-black",
     "hairHex": "#151315",
@@ -5561,7 +5583,8 @@
     "gender": "male",
     "hairstyles": [
       "slick-back",
-      "long-layers-masc"
+      "long-layers-masc",
+      "long-slick-back"
     ],
     "hairColor": "jet-black",
     "hairHex": "#101012",
@@ -5767,7 +5790,8 @@
     "gender": "female",
     "hairstyles": [
       "bob-cut",
-      "blunt-bob"
+      "blunt-bob",
+      "cleopatra-bob"
     ],
     "hairColor": "purple",
     "hairHex": "#5B3F8C",
@@ -5833,5 +5857,987 @@
     "image": null,
     "imageCredit": null,
     "url": "https://en.wikipedia.org/wiki/Poison_Ivy_(character)"
+  },
+  {
+    "id": "brad-pitt",
+    "name": "Brad Pitt",
+    "kind": "irl",
+    "knownFor": "Actor (Fight Club, Troy, F1)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "butch-cut",
+      "long-layers-masc",
+      "slick-back",
+      "bro-flow"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#BFA27A",
+    "hairNote": "Every hair era: the tousled 90s cut, Fight Club's butch buzz, Troy's long locks, Fury's slick undercut and the grown-out flow.",
+    "vibes": [
+      "cool",
+      "natural",
+      "retro"
+    ],
+    "fashion": [
+      "smart-casual",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/500px-Brad_Pitt-69858.jpg",
+    "imageCredit": {
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Brad_Pitt"
+  },
+  {
+    "id": "johnny-depp",
+    "name": "Johnny Depp",
+    "kind": "irl",
+    "knownFor": "Actor (Pirates of the Caribbean)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "rocker-long",
+      "shag",
+      "slick-back"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A22",
+    "hairNote": "Long, messy rocker hair with bandanas and hats; slicked back for the red carpet.",
+    "vibes": [
+      "edgy",
+      "artsy",
+      "retro"
+    ],
+    "fashion": [
+      "bohemian",
+      "grunge"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Johnny_Depp_2020.jpg",
+    "imageCredit": {
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Johnny_Depp"
+  },
+  {
+    "id": "tom-hardy",
+    "name": "Tom Hardy",
+    "kind": "irl",
+    "knownFor": "Actor (Mad Max: Fury Road, Venom)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "butch-cut",
+      "buzz-cut",
+      "textured-crop"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3E2E25",
+    "hairNote": "A short butch cut or buzz most of the time, longer and messy between films.",
+    "vibes": [
+      "bold",
+      "cool"
+    ],
+    "fashion": [
+      "workwear",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tom_Hardy_by_Gage_Skidmore_in_2018.jpg/500px-Tom_Hardy_by_Gage_Skidmore_in_2018.jpg",
+    "imageCredit": {
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Hardy_by_Gage_Skidmore_in_2018.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Tom_Hardy"
+  },
+  {
+    "id": "ryan-gosling",
+    "name": "Ryan Gosling",
+    "kind": "irl",
+    "knownFor": "Actor (Drive, La La Land, Barbie)",
+    "country": "Canada",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "side-part",
+      "textured-crop"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#B79B70",
+    "hairNote": "Short sides with a combed-back top in Drive, soft side part in La La Land, bleached for Ken.",
+    "vibes": [
+      "cool",
+      "retro"
+    ],
+    "fashion": [
+      "smart-casual",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg/500px-GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Raph_PH",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Ryan_Gosling"
+  },
+  {
+    "id": "henry-cavill",
+    "name": "Henry Cavill",
+    "kind": "irl",
+    "knownFor": "Actor (Superman, The Witcher)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "curly-fringe",
+      "long-layers-masc"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151318",
+    "hairNote": "A neat side part with the Superman curl, or long white hair as Geralt.",
+    "vibes": [
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "smart-casual",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Henry_Cavill_%2848417913146%29_%28cropped%29.jpg/500px-Henry_Cavill_%2848417913146%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Gage Skidmore from Peoria, AZ, United States of America",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Henry_Cavill_%2848417913146%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Henry_Cavill"
+  },
+  {
+    "id": "chris-hemsworth",
+    "name": "Chris Hemsworth",
+    "kind": "irl",
+    "knownFor": "Actor (Thor)",
+    "country": "Australia",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "undercut",
+      "textured-crop"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#C9A85E",
+    "hairNote": "Long golden Thor hair, then a short undercut after Ragnarok.",
+    "vibes": [
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Hemsworth_-_Crime_101.jpg/500px-Chris_Hemsworth_-_Crime_101.jpg",
+    "imageCredit": {
+      "author": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Chris_Hemsworth"
+  },
+  {
+    "id": "robert-pattinson",
+    "name": "Robert Pattinson",
+    "kind": "irl",
+    "knownFor": "Actor (The Batman, Twilight)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "messy-fringe",
+      "pompadour"
+    ],
+    "hairColor": "ash-brown",
+    "hairHex": "#7C6550",
+    "hairNote": "Messy, piecey hair that is always slightly undone (a tall quiff in Twilight).",
+    "vibes": [
+      "cool",
+      "gothic",
+      "artsy"
+    ],
+    "fashion": [
+      "grunge",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg/500px-Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg",
+    "imageCredit": {
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Robert_Pattinson"
+  },
+  {
+    "id": "christian-bale",
+    "name": "Christian Bale",
+    "kind": "irl",
+    "knownFor": "Actor (American Psycho, The Dark Knight)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "side-part",
+      "textured-crop"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2B22",
+    "hairNote": "American Psycho's perfect slicked side part; short and neat as Bruce Wayne.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "old-money",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Christian_Bale-7837.jpg/500px-Christian_Bale-7837.jpg",
+    "imageCredit": {
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Christian_Bale"
+  },
+  {
+    "id": "tom-cruise",
+    "name": "Tom Cruise",
+    "kind": "irl",
+    "knownFor": "Actor (Top Gun, Mission: Impossible)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "side-part",
+      "textured-crop"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A21",
+    "hairNote": "Thick, swept hair with lots of volume: Maverick forever.",
+    "vibes": [
+      "sporty",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/500px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+    "imageCredit": {
+      "author": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Tom_Cruise"
+  },
+  {
+    "id": "hugh-jackman",
+    "name": "Hugh Jackman",
+    "kind": "irl",
+    "knownFor": "Actor (Wolverine, The Greatest Showman)",
+    "country": "Australia",
+    "gender": "male",
+    "hairstyles": [
+      "faux-hawk",
+      "side-part",
+      "textured-crop"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A20",
+    "hairNote": "Wolverine's two flared points, or a short polished side part.",
+    "vibes": [
+      "bold",
+      "elegant"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg/500px-Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Hugh_Jackman"
+  },
+  {
+    "id": "dwayne-johnson",
+    "name": "Dwayne Johnson",
+    "kind": "irl",
+    "knownFor": "Actor & wrestler (The Rock)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "bald",
+      "buzz-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#171516",
+    "hairNote": "A gleaming shaved head (early-career flat top aside).",
+    "vibes": [
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg/500px-Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg",
+    "imageCredit": {
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson"
+  },
+  {
+    "id": "jason-statham",
+    "name": "Jason Statham",
+    "kind": "irl",
+    "knownFor": "Actor (The Transporter, Fast & Furious)",
+    "country": "UK",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-cut",
+      "bald"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2C22",
+    "hairNote": "A close buzz or a fully shaved head with stubble.",
+    "vibes": [
+      "cool",
+      "bold"
+    ],
+    "fashion": [
+      "minimalist",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Jason_Statham_2018.jpg/500px-Jason_Statham_2018.jpg",
+    "imageCredit": {
+      "author": "MTV International",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jason_Statham_2018.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jason_Statham"
+  },
+  {
+    "id": "vin-diesel",
+    "name": "Vin Diesel",
+    "kind": "irl",
+    "knownFor": "Actor (Fast & Furious)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#171516",
+    "hairNote": "A shaved bald head. Family.",
+    "vibes": [
+      "bold",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Vin_Diesel_by_Gage_Skidmore_2.jpg/500px-Vin_Diesel_by_Gage_Skidmore_2.jpg",
+    "imageCredit": {
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Vin_Diesel"
+  },
+  {
+    "id": "samuel-l-jackson",
+    "name": "Samuel L. Jackson",
+    "kind": "irl",
+    "knownFor": "Actor (Pulp Fiction)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "bald",
+      "afro"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#171516",
+    "hairNote": "Pulp Fiction's jheri curls, an afro, and a shaved head with a Kangol cap.",
+    "vibes": [
+      "cool",
+      "retro"
+    ],
+    "fashion": [
+      "vintage",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/SamuelLJackson.jpg/500px-SamuelLJackson.jpg",
+    "imageCredit": {
+      "author": "Philip Romano",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Samuel_L._Jackson"
+  },
+  {
+    "id": "denzel-washington",
+    "name": "Denzel Washington",
+    "kind": "irl",
+    "knownFor": "Actor (Training Day, Malcolm X)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-cut",
+      "taper-fade"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "A short, clean buzz with a neat taper.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg/500px-Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
+    "imageCredit": {
+      "author": "Gabriel Hutchinson",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Denzel_Washington"
+  },
+  {
+    "id": "will-smith",
+    "name": "Will Smith",
+    "kind": "irl",
+    "knownFor": "Actor & rapper (The Fresh Prince, Men in Black)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "high-top-fade",
+      "buzz-cut",
+      "waves-360"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "The Fresh Prince's high-top fade, then a short buzz with waves.",
+    "vibes": [
+      "bold",
+      "street",
+      "retro"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg/500px-TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "TechCrunch",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Will_Smith"
+  },
+  {
+    "id": "pedro-pascal",
+    "name": "Pedro Pascal",
+    "kind": "irl",
+    "knownFor": "Actor (The Last of Us, The Mandalorian)",
+    "country": "Chile",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "curly-fringe",
+      "side-part"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A22",
+    "hairNote": "Thick, wavy salt-and-pepper hair pushed back, with the moustache.",
+    "vibes": [
+      "natural",
+      "romantic"
+    ],
+    "fashion": [
+      "smart-casual",
+      "workwear"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg/500px-Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+    "imageCredit": {
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Pedro_Pascal"
+  },
+  {
+    "id": "austin-butler",
+    "name": "Austin Butler",
+    "kind": "irl",
+    "knownFor": "Actor (Elvis, Dune: Part Two)",
+    "country": "USA",
+    "gender": "male",
+    "hairstyles": [
+      "pompadour",
+      "bald",
+      "tousled-medium"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#A88C68",
+    "hairNote": "Elvis's black pompadour, a shaved head as Feyd-Rautha, wavy blond off screen.",
+    "vibes": [
+      "retro",
+      "edgy"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg/500px-Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg",
+    "imageCredit": {
+      "author": "Gabriel Hutchinson",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Austin_Butler"
+  },
+  {
+    "id": "jacob-elordi",
+    "name": "Jacob Elordi",
+    "kind": "irl",
+    "knownFor": "Actor (Euphoria, Saltburn)",
+    "country": "Australia",
+    "gender": "male",
+    "hairstyles": [
+      "curly-fringe",
+      "tousled-medium",
+      "butch-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151318",
+    "hairNote": "Dark, curly-wavy hair worn messy, or buzzed short.",
+    "vibes": [
+      "cool",
+      "romantic"
+    ],
+    "fashion": [
+      "old-money",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/JacobElordi-TIFF2025-01_%28cropped_2%29.png/500px-JacobElordi-TIFF2025-01_%28cropped_2%29.png",
+    "imageCredit": {
+      "author": "JoshPopov",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:JacobElordi-TIFF2025-01_%28cropped_2%29.png"
+    },
+    "url": "https://en.wikipedia.org/wiki/Jacob_Elordi"
+  },
+  {
+    "id": "mads-mikkelsen",
+    "name": "Mads Mikkelsen",
+    "kind": "irl",
+    "knownFor": "Actor (Hannibal, Casino Royale)",
+    "country": "Denmark",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "side-part",
+      "long-layers-masc"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3D2C23",
+    "hairNote": "Hannibal's slicked-back hair, or longer and swept back.",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "old-money",
+      "dark-academia"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Mads_Mikkelsen_at_82nd_Venice_International_Film_Festival_%28cropped2%29.jpg/500px-Mads_Mikkelsen_at_82nd_Venice_International_Film_Festival_%28cropped2%29.jpg",
+    "imageCredit": {
+      "author": "LucaFazPhoto",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mads_Mikkelsen_at_82nd_Venice_International_Film_Festival_%28cropped2%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Mads_Mikkelsen"
+  },
+  {
+    "id": "tony-leung",
+    "name": "Tony Leung Chiu-wai",
+    "kind": "irl",
+    "knownFor": "Actor (In the Mood for Love, Shang-Chi)",
+    "country": "Hong Kong",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "slick-back"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "A soft, classic side part with a gentle sweep back.",
+    "vibes": [
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "old-money",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Tony_Leung_as_the_President_of_the_International_Competition_Jury_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2024_%2854578353950%29.jpg/500px-Tony_Leung_as_the_President_of_the_International_Competition_Jury_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2024_%2854578353950%29.jpg",
+    "imageCredit": {
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tony_Leung_as_the_President_of_the_International_Competition_Jury_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2024_%2854578353950%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Tony_Leung_Chiu-wai"
+  },
+  {
+    "id": "takeshi-kaneshiro",
+    "name": "Takeshi Kaneshiro",
+    "kind": "irl",
+    "knownFor": "Actor (Chungking Express, Red Cliff)",
+    "country": "Taiwan",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "curtain-hair",
+      "long-layers-masc"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131216",
+    "hairNote": "Soft, longer hair with a loose middle part: the 90s heartthrob.",
+    "vibes": [
+      "romantic",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Takeshi_Kaneshiro_at_BIFF_Square%2C_2011_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Jens-Olaf Walter",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Takeshi_Kaneshiro_at_BIFF_Square%2C_2011_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Takeshi_Kaneshiro"
+  },
+  {
+    "id": "donnie-yen",
+    "name": "Donnie Yen",
+    "kind": "irl",
+    "knownFor": "Actor (Ip Man, Rogue One)",
+    "country": "Hong Kong",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "A short, neat side part: Ip Man's quiet look.",
+    "vibes": [
+      "elegant",
+      "sporty"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Donnie_Yen_20250323.jpg",
+    "imageCredit": {
+      "author": "Will629",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Donnie_Yen_20250323.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Donnie_Yen"
+  },
+  {
+    "id": "gong-yoo",
+    "name": "Gong Yoo",
+    "kind": "irl",
+    "knownFor": "Actor (Goblin, Train to Busan, Squid Game)",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "comma-hair",
+      "two-block",
+      "side-part"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141216",
+    "hairNote": "A soft comma fringe or a neat side part: the K-drama gentleman.",
+    "vibes": [
+      "romantic",
+      "elegant"
+    ],
+    "fashion": [
+      "smart-casual",
+      "k-fashion"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Gong_Yoo_in_2026.jpg/500px-Gong_Yoo_in_2026.jpg",
+    "imageCredit": {
+      "author": "Republic of Korea",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2026.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Gong_Yoo"
+  },
+  {
+    "id": "lee-jung-jae",
+    "name": "Lee Jung-jae",
+    "kind": "irl",
+    "knownFor": "Actor (Squid Game)",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "slick-back",
+      "tousled-medium"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151316",
+    "hairNote": "A slick side part on the red carpet; red-dyed and grown out in Squid Game 2.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/240305_Lee_Jung-jae_%28cropped%29.jpg/500px-240305_Lee_Jung-jae_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "K-POPIT 케이팝잇",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:240305_Lee_Jung-jae_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Lee_Jung-jae"
+  },
+  {
+    "id": "hyun-bin",
+    "name": "Hyun Bin",
+    "kind": "irl",
+    "knownFor": "Actor (Crash Landing on You)",
+    "country": "South Korea",
+    "gender": "male",
+    "hairstyles": [
+      "two-block",
+      "comma-hair",
+      "side-part"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141215",
+    "hairNote": "A clean two-block cut with a soft fringe.",
+    "vibes": [
+      "romantic",
+      "cool"
+    ],
+    "fashion": [
+      "k-fashion",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg/500px-Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "John Sears",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Hyun_Bin"
+  },
+  {
+    "id": "zendaya",
+    "name": "Zendaya",
+    "kind": "irl",
+    "knownFor": "Actress (Euphoria, Dune)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "curly-bob",
+      "sleek-straight",
+      "hollywood-waves"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A22",
+    "hairNote": "Every look: natural curls, sleek straight lengths, short curly bobs and red-carpet waves.",
+    "vibes": [
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "avant-garde",
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/500px-Zendaya-byPhilipRomano.jpg",
+    "imageCredit": {
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Zendaya"
+  },
+  {
+    "id": "margot-robbie",
+    "name": "Margot Robbie",
+    "kind": "irl",
+    "knownFor": "Actress (Barbie, Harley Quinn)",
+    "country": "Australia",
+    "gender": "female",
+    "hairstyles": [
+      "hollywood-waves",
+      "twin-tails",
+      "beach-waves"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E3C77E",
+    "hairNote": "Barbie's glossy blonde flip, Harley Quinn's two-tone pigtails.",
+    "vibes": [
+      "romantic",
+      "bold"
+    ],
+    "fashion": [
+      "coquette",
+      "vintage"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg/500px-Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Ondine Goat",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Margot_Robbie"
+  },
+  {
+    "id": "anya-taylor-joy",
+    "name": "Anya Taylor-Joy",
+    "kind": "irl",
+    "knownFor": "Actress (The Queen's Gambit, Furiosa)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "sleek-straight",
+      "buzz-cut"
+    ],
+    "hairColor": "cherry-red",
+    "hairHex": "#9E3A2C",
+    "hairNote": "Beth Harmon's copper bob, platinum lengths, and Furiosa's shaved head.",
+    "vibes": [
+      "elegant",
+      "artsy"
+    ],
+    "fashion": [
+      "vintage",
+      "dark-academia"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg/500px-Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg",
+    "imageCredit": {
+      "author": "Sara Komatsu",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy"
+  },
+  {
+    "id": "charlize-theron",
+    "name": "Charlize Theron",
+    "kind": "irl",
+    "knownFor": "Actress (Mad Max: Fury Road, Atomic Blonde)",
+    "country": "South Africa",
+    "gender": "female",
+    "hairstyles": [
+      "buzz-cut",
+      "bob-cut",
+      "long-layers"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#E9DFC2",
+    "hairNote": "Furiosa's shaved head, Atomic Blonde's platinum bob.",
+    "vibes": [
+      "bold",
+      "cool"
+    ],
+    "fashion": [
+      "minimalist",
+      "smart-casual"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/CharlizeTheron-byPhilipRomano2.jpg/500px-CharlizeTheron-byPhilipRomano2.jpg",
+    "imageCredit": {
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Charlize_Theron"
+  },
+  {
+    "id": "natalie-portman",
+    "name": "Natalie Portman",
+    "kind": "irl",
+    "knownFor": "Actress (Léon, V for Vendetta, Black Swan)",
+    "country": "Israel",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "bald",
+      "chignon"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2A21",
+    "hairNote": "Mathilda's bob in Léon, a shaved head in V for Vendetta, the ballet bun in Black Swan.",
+    "vibes": [
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "minimalist",
+      "old-money"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/NataliePortman.jpg/500px-NataliePortman.jpg",
+    "imageCredit": {
+      "author": "Colleen Sturtevant",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NataliePortman.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Natalie_Portman"
+  },
+  {
+    "id": "scarlett-johansson",
+    "name": "Scarlett Johansson",
+    "kind": "irl",
+    "knownFor": "Actress (Black Widow, Lost in Translation)",
+    "country": "USA",
+    "gender": "female",
+    "hairstyles": [
+      "lob",
+      "hollywood-waves",
+      "pixie-cut"
+    ],
+    "hairColor": "copper",
+    "hairHex": "#B05A35",
+    "hairNote": "Black Widow's red waves, a pixie, and soft blonde lobs.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Scarlett_Johansson-8588.jpg/500px-Scarlett_Johansson-8588.jpg",
+    "imageCredit": {
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg"
+    },
+    "url": "https://en.wikipedia.org/wiki/Scarlett_Johansson"
   }
 ]

@@ -38,7 +38,7 @@ const ALIAS_BUDGET = 24; // aliases per rolling minute (AniList limit: 30, each 
 const SEARCH_BATCH = 8; // search aliases per HTTP request
 const SEARCH_CANDIDATES = 5; // candidates looked at per search
 const ID_CHUNK = 50; // ids per Page(id_in:) alias (AniList perPage maximum)
-const MAX_PER_SERIES = 14; // main + side characters per series
+const MAX_PER_SERIES = 40; // main + side characters per series
 const IMAGE_PREFIX = 'https://s4.anilist.co/';
 const GENDERS = ['male', 'female', 'nonbinary'];
 
@@ -151,7 +151,7 @@ function validateEntries(entries, vocab, { output }) {
       if (new Set(v).size !== v.length) bad(`${k} has duplicates`);
       for (const x of v) if (!set.has(x)) bad(`${k}: unknown id "${x}"`);
     };
-    list('hairstyles', vocab.hairstyles, 1, 3);
+    list('hairstyles', vocab.hairstyles, 1, 5);
     list('vibes', vocab.vibes, 1, 3);
     list('fashion', vocab.fashion, 1, 3);
     if (!vocab.hairColors.has(e.hairColor)) bad(`hairColor: unknown id "${e.hairColor}"`);

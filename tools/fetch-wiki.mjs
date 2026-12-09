@@ -268,7 +268,7 @@ function checkEntry(e, vocab) {
     if (!Array.isArray(v) || v.length < min || v.length > max) problems.push(`${field} needs ${min}–${max} items`);
     for (const id of v || []) if (!set.has(id)) problems.push(`unknown ${field} id "${id}"`);
   };
-  list('hairstyles', vocab.hairstyles, 1, 3);
+  list('hairstyles', vocab.hairstyles, 1, 5);
   list('vibes', vocab.vibes, 1, 3);
   list('fashion', vocab.fashion, 1, 3);
   if (!vocab.hairColors.has(e.hairColor)) problems.push(`unknown hairColor "${e.hairColor}"`);

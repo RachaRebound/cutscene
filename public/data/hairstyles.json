@@ -64,6 +64,65 @@
     "pixaiPrompt": "1boy, solo, upper body, looking at viewer, buzz cut, very short hair, black hair, t-shirt, simple background, light pink background, soft lighting"
   },
   {
+    "id": "butch-cut",
+    "name": "Butch Cut",
+    "aka": [
+      "Long Buzz",
+      "Number 4 All Over"
+    ],
+    "length": "buzz",
+    "presentation": "masc",
+    "textures": [
+      "straight",
+      "wavy",
+      "curly",
+      "coily"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 2,
+      "square": 5,
+      "heart": 3,
+      "diamond": 4,
+      "oblong": 4,
+      "triangle": 3
+    },
+    "vibes": {
+      "sporty": 3,
+      "natural": 2,
+      "cool": 1
+    },
+    "maintenance": 1,
+    "daring": 2,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "dark-brown",
+      "ash-brown"
+    ],
+    "fashion": [
+      "athleisure",
+      "workwear",
+      "minimalist"
+    ],
+    "description": "An even clipper cut all over, a little longer than a buzz (around 10-13 mm), so the hair still has some colour and texture.",
+    "whyItWorks": "Shows off a strong jaw and cheekbones without the starkness of a zero buzz. Easy to love on square, oval and diamond faces.",
+    "barberTalk": "Clipper the whole head with a number 4 (13 mm) guard, or a 3 if you want it tighter. Square off the neckline and clean around the ears.",
+    "styling": [
+      "Towel-dry and go.",
+      "Optional: a pea-sized bit of matte cream for texture.",
+      "Get it re-clippered every 2-3 weeks to keep it even."
+    ],
+    "products": [
+      "matte cream",
+      "mild shampoo"
+    ],
+    "pixaiPrompt": "1boy, solo, upper body, looking at viewer, very short hair, buzz cut, even short hair, t-shirt, simple background, light pink background, soft lighting"
+  },
+  {
     "id": "crew-cut",
     "name": "Crew Cut",
     "aka": [
@@ -128,6 +187,65 @@
       "2-in-1 shampoo"
     ],
     "pixaiPrompt": "1boy, solo, upper body, looking at viewer, very short hair, crew cut, brown hair, white shirt, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "flat-top",
+    "name": "Flat Top",
+    "aka": [
+      "Flattop",
+      "High-Top Flat"
+    ],
+    "length": "short",
+    "presentation": "masc",
+    "textures": [
+      "straight",
+      "wavy",
+      "curly",
+      "coily"
+    ],
+    "faceShapes": {
+      "oval": 4,
+      "round": 4,
+      "square": 3,
+      "heart": 3,
+      "diamond": 3,
+      "oblong": 1,
+      "triangle": 4
+    },
+    "vibes": {
+      "retro": 3,
+      "bold": 2,
+      "sporty": 2
+    },
+    "maintenance": 4,
+    "daring": 4,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "dark-brown",
+      "ash-blonde"
+    ],
+    "fashion": [
+      "vintage",
+      "workwear",
+      "athleisure"
+    ],
+    "description": "Short sides and a top cut perfectly level, like a deck. A classic from 50s servicemen and 80s athletes.",
+    "whyItWorks": "The square shape adds height and corners, which helps round faces. It makes an already long face look longer.",
+    "barberTalk": "Clipper the sides short (a 1-2), then flat-top the crown with a flat-top comb so it stands up and sits level, about 2-3 cm high. Square the corners.",
+    "styling": [
+      "Brush the top straight up while damp.",
+      "Use a stiff wax or butch wax so it stays flat and upright.",
+      "Book a touch-up every 2 weeks: the flat line grows out fast."
+    ],
+    "products": [
+      "butch wax",
+      "strong gel"
+    ],
+    "pixaiPrompt": "1boy, solo, upper body, looking at viewer, very short hair, flat top, square haircut, tank top, simple background, light pink background, soft lighting"
   },
   {
     "id": "french-crop",
@@ -766,6 +884,67 @@
     "pixaiPrompt": "1boy, solo, upper body, looking at viewer, short hair, undercut, hair up, black hair, from side, simple background, light pink background, soft lighting"
   },
   {
+    "id": "drop-fade",
+    "name": "Drop Fade",
+    "aka": [
+      "Drop Taper",
+      "Curved Fade"
+    ],
+    "length": "short",
+    "presentation": "masc",
+    "textures": [
+      "straight",
+      "wavy",
+      "curly",
+      "coily"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 4,
+      "square": 4,
+      "heart": 4,
+      "diamond": 4,
+      "oblong": 3,
+      "triangle": 3
+    },
+    "vibes": {
+      "street": 3,
+      "cool": 2,
+      "sporty": 1
+    },
+    "maintenance": 4,
+    "daring": 3,
+    "thickness": [
+      "fine",
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "dark-brown",
+      "platinum-blonde",
+      "ash-blonde"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure",
+      "city-boy"
+    ],
+    "description": "A fade that curves down behind the ear towards the nape, so the shortest part 'drops' lower at the back. Pairs with almost any top.",
+    "whyItWorks": "The curve follows the head's shape and keeps weight around the crown, which flatters round and heart faces more than a straight-line fade.",
+    "barberTalk": "Drop fade from skin (or a 0.5) at the nape, curving down behind the ears, blended up to a 2-3 at the temples. Keep 4-6 cm on top and texturise it.",
+    "styling": [
+      "Refresh the fade every 2-3 weeks.",
+      "Style the top with a light paste, pushed forward or to the side.",
+      "Sleep on a silk pillowcase or wear a durag to keep the line sharp."
+    ],
+    "products": [
+      "light paste",
+      "sea salt spray"
+    ],
+    "pixaiPrompt": "1boy, solo, upper body, looking at viewer, short hair, fade haircut, shaved sides, textured top, hoodie, simple background, light pink background, soft lighting"
+  },
+  {
     "id": "burst-fade",
     "name": "Burst Fade",
     "aka": [
@@ -826,6 +1005,65 @@
       "matte paste"
     ],
     "pixaiPrompt": "1boy, solo, upper body, looking at viewer, dark skin, dark-skinned male, short hair, curly hair, mohawk, undercut, black hair, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "blowout-taper",
+    "name": "Blowout Taper",
+    "aka": [
+      "Brooklyn Blowout",
+      "Blowout"
+    ],
+    "length": "short",
+    "presentation": "masc",
+    "textures": [
+      "straight",
+      "wavy",
+      "curly"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 4,
+      "square": 4,
+      "heart": 3,
+      "diamond": 4,
+      "oblong": 2,
+      "triangle": 4
+    },
+    "vibes": {
+      "street": 3,
+      "bold": 2,
+      "idol": 1
+    },
+    "maintenance": 3,
+    "daring": 3,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "dark-brown",
+      "platinum-blonde"
+    ],
+    "fashion": [
+      "streetwear",
+      "y2k",
+      "athleisure"
+    ],
+    "description": "A low taper with a full top blow-dried up and outwards for big, airy volume. A TikTok favourite with a 90s attitude.",
+    "whyItWorks": "Height on top lengthens round faces and balances a wide jaw; skip it on long faces, where the volume makes them look longer.",
+    "barberTalk": "Low taper around the ears and neckline, about a 1 blended to a 3. Leave 6-8 cm on top and point-cut it so it can be blown up and back.",
+    "styling": [
+      "Blow-dry the top upwards and back with a round brush or your fingers.",
+      "Lock in with a little clay and a mist of hairspray.",
+      "Wash every other day; second-day hair holds volume better."
+    ],
+    "products": [
+      "blow-dry spray",
+      "clay",
+      "hairspray"
+    ],
+    "pixaiPrompt": "1boy, solo, upper body, looking at viewer, short hair, voluminous hair, hair up, low taper, streetwear, simple background, light pink background, soft lighting"
   },
   {
     "id": "undercut",
@@ -1258,6 +1496,65 @@
       "fine-tooth comb"
     ],
     "pixaiPrompt": "1boy, solo, upper body, looking at viewer, hair slicked back, short hair, forehead, black hair, suit, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "long-slick-back",
+    "name": "Long Slicked-Back Hair",
+    "aka": [
+      "Slicked-Back Long",
+      "Villain Slick"
+    ],
+    "length": "long",
+    "presentation": "masc",
+    "textures": [
+      "straight",
+      "wavy"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 2,
+      "square": 4,
+      "heart": 4,
+      "diamond": 5,
+      "oblong": 3,
+      "triangle": 3
+    },
+    "vibes": {
+      "elegant": 3,
+      "gothic": 2,
+      "bold": 2
+    },
+    "maintenance": 3,
+    "daring": 4,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "platinum-blonde",
+      "silver",
+      "golden-blonde"
+    ],
+    "fashion": [
+      "old-money",
+      "dark-academia",
+      "gothic"
+    ],
+    "description": "Hair past the ears or the collar, combed straight back off the face with gel or oil. The elegant villain look.",
+    "whyItWorks": "Opening the forehead shows off strong brows and cheekbones. Best on oval and diamond faces; it can make a round face look wider.",
+    "barberTalk": "Keep it at least chin length all around, with no layers shorter than the ears. Trim only 1 cm off the ends and remove bulk underneath so it lies flat when combed back.",
+    "styling": [
+      "Apply gel or pomade to damp hair.",
+      "Comb straight back with a fine comb and let the ends fall behind the ears or shoulders.",
+      "Wash with a gentle shampoo; oil buildup makes long hair look stringy."
+    ],
+    "products": [
+      "water-based pomade",
+      "hair oil",
+      "fine comb"
+    ],
+    "pixaiPrompt": "1boy, solo, upper body, looking at viewer, long hair, hair slicked back, forehead, elegant, black coat, simple background, light pink background, soft lighting"
   },
   {
     "id": "faux-hawk",
@@ -4360,6 +4657,64 @@
     "pixaiPrompt": "1girl, solo, upper body, looking at viewer, bob cut, short hair, straight hair, blunt ends, black hair, simple background, light pink background, soft lighting"
   },
   {
+    "id": "cleopatra-bob",
+    "name": "Cleopatra Bob",
+    "aka": [
+      "Bob with Blunt Bangs",
+      "Egyptian Bob"
+    ],
+    "length": "short",
+    "presentation": "fem",
+    "textures": [
+      "straight"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 2,
+      "square": 3,
+      "heart": 4,
+      "diamond": 4,
+      "oblong": 5,
+      "triangle": 2
+    },
+    "vibes": {
+      "elegant": 3,
+      "gothic": 2,
+      "bold": 2
+    },
+    "maintenance": 3,
+    "daring": 3,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "blue-black",
+      "burgundy",
+      "purple"
+    ],
+    "fashion": [
+      "gothic",
+      "minimalist",
+      "avant-garde"
+    ],
+    "description": "A sleek chin-length bob with a heavy straight fringe at the brows, cut in one clean line all around.",
+    "whyItWorks": "The straight lines frame the eyes and shorten a long face. It needs straight hair, or a flat iron, to stay crisp.",
+    "barberTalk": "One-length bob at the chin, cut blunt with no layers. Add a full straight fringe that just touches the brows. Keep the line level all around.",
+    "styling": [
+      "Blow-dry smooth with a round brush, ends tucked under.",
+      "Flat-iron the fringe and finish with shine spray.",
+      "Trim every 4-6 weeks to keep the line razor-straight."
+    ],
+    "products": [
+      "smoothing cream",
+      "shine spray",
+      "flat iron"
+    ],
+    "pixaiPrompt": "1girl, solo, upper body, looking at viewer, bob cut, blunt bangs, short hair, straight hair, sleek hair, simple background, light pink background, soft lighting"
+  },
+  {
     "id": "a-line-bob",
     "name": "A-Line Bob",
     "aka": [
@@ -5589,6 +5944,65 @@
     "pixaiPrompt": "1girl, solo, upper body, looking at viewer, blunt bangs, medium hair, straight hair, black hair, simple background, light pink background, soft lighting"
   },
   {
+    "id": "baby-bangs",
+    "name": "Baby Bangs",
+    "aka": [
+      "Micro Bangs",
+      "Micro Fringe"
+    ],
+    "length": "medium",
+    "presentation": "fem",
+    "textures": [
+      "straight",
+      "wavy"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 1,
+      "square": 2,
+      "heart": 3,
+      "diamond": 4,
+      "oblong": 4,
+      "triangle": 2
+    },
+    "vibes": {
+      "artsy": 3,
+      "edgy": 2,
+      "retro": 2
+    },
+    "maintenance": 4,
+    "daring": 5,
+    "thickness": [
+      "fine",
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "cherry-red",
+      "platinum-blonde",
+      "burgundy"
+    ],
+    "fashion": [
+      "avant-garde",
+      "vintage",
+      "e-style"
+    ],
+    "description": "A very short, straight fringe that stops well above the eyebrows. Bold, arty and a little punk.",
+    "whyItWorks": "Shows the whole brow and makes the eyes the focus. Lovely on oval and long faces; it can make round faces look wider.",
+    "barberTalk": "Cut a straight fringe about 2-3 cm long, ending halfway up the forehead, from a triangle section at the front. Blunt-cut it, then soften the line with a little point-cutting.",
+    "styling": [
+      "Blow-dry the fringe flat with a paddle brush straight down.",
+      "Trim every 2 weeks so it stays micro.",
+      "Leave the fringe dry when you wash the rest on off days to keep its shape."
+    ],
+    "products": [
+      "light hairspray",
+      "dry shampoo"
+    ],
+    "pixaiPrompt": "1girl, solo, upper body, looking at viewer, short bangs, very short bangs, blunt bangs, forehead, medium hair, simple background, light pink background, soft lighting"
+  },
+  {
     "id": "see-through-bangs",
     "name": "See-Through Bangs",
     "aka": [
@@ -5899,6 +6313,64 @@
       "light hairspray"
     ],
     "pixaiPrompt": "1boy, solo, upper body, looking at viewer, low ponytail, long hair, hair over shoulder, sidelocks, grey hair, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "samurai-ponytail",
+    "name": "Samurai Ponytail",
+    "aka": [
+      "Warrior Ponytail",
+      "High Ponytail (Masc)"
+    ],
+    "length": "long",
+    "presentation": "masc",
+    "textures": [
+      "straight",
+      "wavy"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 3,
+      "square": 5,
+      "heart": 3,
+      "diamond": 4,
+      "oblong": 3,
+      "triangle": 4
+    },
+    "vibes": {
+      "cool": 3,
+      "fantasy": 2,
+      "bold": 2
+    },
+    "maintenance": 2,
+    "daring": 3,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "jet-black",
+      "fire-red",
+      "dark-brown",
+      "silver"
+    ],
+    "fashion": [
+      "streetwear",
+      "techwear",
+      "workwear"
+    ],
+    "description": "Long hair pulled up into a high or mid ponytail with loose pieces left at the front. A warrior look straight out of samurai and shinigami stories.",
+    "whyItWorks": "Pulling hair up shows the jaw and lifts the face. Front strands soften strong features and narrow a wide forehead.",
+    "barberTalk": "Grow it at least to the shoulders. Keep long layers so the tail is full, and leave two longer face-framing pieces at the front, about chin length.",
+    "styling": [
+      "Brush everything back and tie it high with a strong elastic.",
+      "Pull the front pieces loose and add a bit of texture spray.",
+      "Switch the tie height now and then so the elastic does not dent or break the hair."
+    ],
+    "products": [
+      "strong hair ties",
+      "texture spray"
+    ],
+    "pixaiPrompt": "1boy, solo, upper body, looking at viewer, long hair, high ponytail, hair between eyes, sidelocks, simple background, light pink background, soft lighting"
   },
   {
     "id": "side-ponytail",
@@ -6787,6 +7259,126 @@
     "pixaiPrompt": "1girl, solo, upper body, looking at viewer, drill hair, twin drills, long hair, hair bow, blonde hair, simple background, light pink background, soft lighting"
   },
   {
+    "id": "ahoge",
+    "name": "Ahoge (Antenna Strand)",
+    "aka": [
+      "Antenna Hair",
+      "Idiot Hair",
+      "Cowlick Strand"
+    ],
+    "length": "short",
+    "presentation": "unisex",
+    "textures": [
+      "straight",
+      "wavy"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 5,
+      "square": 4,
+      "heart": 5,
+      "diamond": 4,
+      "oblong": 3,
+      "triangle": 4
+    },
+    "vibes": {
+      "cute": 3,
+      "fantasy": 2,
+      "natural": 1
+    },
+    "maintenance": 2,
+    "daring": 3,
+    "thickness": [
+      "fine",
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "golden-blonde",
+      "chestnut",
+      "jet-black",
+      "pastel-pink"
+    ],
+    "fashion": [
+      "harajuku",
+      "preppy",
+      "soft-aesthetic"
+    ],
+    "description": "A single strand or tuft that springs up from the crown like an antenna. In anime it signals an airhead, a hero, or both.",
+    "whyItWorks": "Adds a playful bit of height to any cut; a small one adds lift on round faces. It is an accent, so it fits almost everyone.",
+    "barberTalk": "Keep your usual cut, but leave a small section at the crown about 2-3 cm longer than the rest and don't thin it.",
+    "styling": [
+      "Twist the crown section with a strong gel and point it up.",
+      "Set it with a blast of cold air and hairspray.",
+      "Leave it be on lazy days: a natural cowlick does the job."
+    ],
+    "products": [
+      "strong gel",
+      "hairspray"
+    ],
+    "pixaiPrompt": "1girl, solo, upper body, looking at viewer, ahoge, medium hair, bangs, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "odango-twintails",
+    "name": "Odango Twin Tails",
+    "aka": [
+      "Bun Twin Tails",
+      "Meatball Head",
+      "Moon Buns"
+    ],
+    "length": "long",
+    "presentation": "fem",
+    "textures": [
+      "straight",
+      "wavy"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 3,
+      "square": 4,
+      "heart": 5,
+      "diamond": 4,
+      "oblong": 4,
+      "triangle": 3
+    },
+    "vibes": {
+      "cute": 3,
+      "idol": 2,
+      "fantasy": 2
+    },
+    "maintenance": 4,
+    "daring": 5,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "golden-blonde",
+      "pastel-pink",
+      "platinum-blonde",
+      "lavender"
+    ],
+    "fashion": [
+      "harajuku",
+      "coquette",
+      "y2k"
+    ],
+    "description": "Two round buns high on the head with long tails hanging from each. The magical-girl classic.",
+    "whyItWorks": "The buns add height and width at the top, balancing a narrow chin or a long face. Needs very long hair, or clip-in extensions.",
+    "barberTalk": "Very long hair, past the chest, with minimal layers so the buns and tails stay full. Ask for a clean centre part.",
+    "styling": [
+      "Make two high pigtails.",
+      "Twist part of each into a bun and pin it, letting the rest hang as a tail.",
+      "Fix with hairspray."
+    ],
+    "products": [
+      "bobby pins",
+      "hair ties",
+      "hairspray"
+    ],
+    "pixaiPrompt": "1girl, solo, upper body, looking at viewer, double bun, twintails, hair bun, very long hair, simple background, light pink background, soft lighting"
+  },
+  {
     "id": "wild-mane",
     "name": "Wild Mane",
     "aka": [
@@ -7158,6 +7750,127 @@
       "small elastics"
     ],
     "pixaiPrompt": "1girl, solo, upper body, looking at viewer, side braid, single braid, hair over shoulder, long hair, brown hair, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "twin-braids",
+    "name": "Twin Braids",
+    "aka": [
+      "Pigtail Braids",
+      "Two Braids"
+    ],
+    "length": "long",
+    "presentation": "fem",
+    "textures": [
+      "straight",
+      "wavy",
+      "curly",
+      "coily"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 3,
+      "square": 4,
+      "heart": 5,
+      "diamond": 4,
+      "oblong": 4,
+      "triangle": 3
+    },
+    "vibes": {
+      "cute": 3,
+      "natural": 2,
+      "sporty": 1
+    },
+    "maintenance": 2,
+    "daring": 2,
+    "thickness": [
+      "fine",
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "chestnut",
+      "pastel-pink",
+      "honey-blonde",
+      "jet-black"
+    ],
+    "fashion": [
+      "cottagecore",
+      "preppy",
+      "harajuku"
+    ],
+    "description": "Hair parted down the middle and woven into two long braids, one on each side. Sweet, practical and very anime.",
+    "whyItWorks": "Braids pull hair off the face and add soft vertical lines, flattering most faces, especially heart and oval.",
+    "barberTalk": "Long hair, at least past the shoulders, with light layers only so the braids stay full to the ends. Ask for a clean centre part.",
+    "styling": [
+      "Part in the middle.",
+      "Braid each side (three-strand or French) and tie off with small elastics.",
+      "Pull the braids gently to widen them."
+    ],
+    "products": [
+      "small elastics",
+      "texture spray",
+      "light hair oil"
+    ],
+    "pixaiPrompt": "1girl, solo, upper body, looking at viewer, twin braids, long hair, braid, center part, simple background, light pink background, soft lighting"
+  },
+  {
+    "id": "back-braid",
+    "name": "Single Back Braid",
+    "aka": [
+      "Warrior Braid",
+      "Long Braid"
+    ],
+    "length": "long",
+    "presentation": "unisex",
+    "textures": [
+      "straight",
+      "wavy",
+      "curly"
+    ],
+    "faceShapes": {
+      "oval": 5,
+      "round": 4,
+      "square": 4,
+      "heart": 4,
+      "diamond": 5,
+      "oblong": 3,
+      "triangle": 4
+    },
+    "vibes": {
+      "fantasy": 3,
+      "cool": 2,
+      "natural": 1
+    },
+    "maintenance": 2,
+    "daring": 3,
+    "thickness": [
+      "medium",
+      "thick"
+    ],
+    "bestColors": [
+      "golden-blonde",
+      "jet-black",
+      "fire-red",
+      "dark-brown"
+    ],
+    "fashion": [
+      "bohemian",
+      "workwear",
+      "techwear"
+    ],
+    "description": "All the hair gathered into one long braid down the back, with a few short pieces at the front. Worn by alchemists, fighters and princes.",
+    "whyItWorks": "Clears the face and adds a long, neat line. Works on most faces; front pieces soften a strong jaw.",
+    "barberTalk": "Grow it past the shoulders with long, even layers. Leave a fringe or two face-framing pieces at the front so it doesn't look severe.",
+    "styling": [
+      "Brush back and braid from the nape (or French-braid from the crown).",
+      "Tie off with a small elastic and leave the front pieces loose.",
+      "Take it down at night and brush gently to avoid tangles."
+    ],
+    "products": [
+      "elastics",
+      "light hair oil"
+    ],
+    "pixaiPrompt": "1boy, solo, upper body, looking at viewer, long hair, single braid, braided ponytail, bangs, simple background, light pink background, soft lighting"
   },
   {
     "id": "finger-waves",

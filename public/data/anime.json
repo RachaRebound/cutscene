@@ -6,7 +6,9 @@
     "gender": "male",
     "hairstyles": [
       "spiky-hair",
-      "messy-fringe"
+      "messy-fringe",
+      "slick-back",
+      "tousled-medium"
     ],
     "hairColor": "snow-white",
     "hairHex": "#F1F1F4",
@@ -449,7 +451,8 @@
     "gender": "female",
     "hairstyles": [
       "braided-ponytail",
-      "dutch-braids"
+      "dutch-braids",
+      "twin-braids"
     ],
     "hairColor": "pastel-pink",
     "hairHex": "#F28DB6",
@@ -523,7 +526,8 @@
     "gender": "male",
     "hairstyles": [
       "spiky-hair",
-      "long-layers-masc"
+      "long-layers-masc",
+      "wild-mane"
     ],
     "hairColor": "sunset-ombre",
     "hairHex": "#F2B33D",
@@ -547,7 +551,8 @@
     "gender": "male",
     "hairstyles": [
       "crew-cut",
-      "textured-crop"
+      "textured-crop",
+      "butch-cut"
     ],
     "hairColor": "emerald",
     "hairHex": "#4E9A5B",
@@ -648,7 +653,8 @@
     "gender": "male",
     "hairstyles": [
       "spiky-hair",
-      "messy-fringe"
+      "messy-fringe",
+      "butch-cut"
     ],
     "hairColor": "golden-blonde",
     "hairHex": "#F4C430",
@@ -672,7 +678,9 @@
     "gender": "male",
     "hairstyles": [
       "spiky-hair",
-      "emo-fringe"
+      "emo-fringe",
+      "hair-over-eye",
+      "long-layers-masc"
     ],
     "hairColor": "blue-black",
     "hairHex": "#1B1F2E",
@@ -772,7 +780,8 @@
     "gender": "male",
     "hairstyles": [
       "spiky-hair",
-      "messy-fringe"
+      "messy-fringe",
+      "long-layers-masc"
     ],
     "hairColor": "tangerine",
     "hairHex": "#F08A24",
@@ -796,7 +805,8 @@
     "gender": "male",
     "hairstyles": [
       "high-ponytail",
-      "spiky-hair"
+      "spiky-hair",
+      "samurai-ponytail"
     ],
     "hairColor": "fire-red",
     "hairHex": "#C8213A",
@@ -920,7 +930,8 @@
     "hairstyles": [
       "half-up-bun",
       "man-bun",
-      "messy-fringe"
+      "messy-fringe",
+      "long-layers-masc"
     ],
     "hairColor": "dark-brown",
     "hairHex": "#3E2A1F",
@@ -944,7 +955,8 @@
     "gender": "female",
     "hairstyles": [
       "bob-cut",
-      "choppy-bob"
+      "choppy-bob",
+      "long-layers"
     ],
     "hairColor": "jet-black",
     "hairHex": "#141418",
@@ -1649,6 +1661,7 @@
     "series": "Sailor Moon",
     "gender": "female",
     "hairstyles": [
+      "odango-twintails",
       "space-buns",
       "twin-tails"
     ],
@@ -1699,7 +1712,8 @@
     "gender": "male",
     "hairstyles": [
       "tousled-medium",
-      "curly-fringe"
+      "curly-fringe",
+      "shag"
     ],
     "hairColor": "emerald",
     "hairHex": "#2F4B3A",
@@ -1748,7 +1762,9 @@
     "gender": "male",
     "hairstyles": [
       "braided-ponytail",
-      "long-layers-masc"
+      "long-layers-masc",
+      "back-braid",
+      "high-ponytail"
     ],
     "hairColor": "golden-blonde",
     "hairHex": "#F3C64B",
@@ -2016,7 +2032,8 @@
     "gender": "female",
     "hairstyles": [
       "space-buns",
-      "braided-ponytail"
+      "braided-ponytail",
+      "twin-braids"
     ],
     "hairColor": "teal",
     "hairHex": "#2F8FA8",
@@ -3248,7 +3265,8 @@
     "gender": "male",
     "hairstyles": [
       "spiky-hair",
-      "messy-fringe"
+      "messy-fringe",
+      "butch-cut"
     ],
     "hairColor": "jet-black",
     "hairHex": "#131214",
@@ -3346,7 +3364,8 @@
     "gender": "male",
     "hairstyles": [
       "spiky-hair",
-      "wolf-cut"
+      "wolf-cut",
+      "shag"
     ],
     "hairColor": "silver",
     "hairHex": "#C9CCD3",
@@ -3588,7 +3607,8 @@
     "series": "The Quintessential Quintuplets",
     "gender": "female",
     "hairstyles": [
-      "long-layers"
+      "long-layers",
+      "ahoge"
     ],
     "hairColor": "cherry-red",
     "hairHex": "#C24A4E",
@@ -4152,7 +4172,8 @@
     "gender": "female",
     "hairstyles": [
       "french-braid",
-      "chignon"
+      "chignon",
+      "ahoge"
     ],
     "hairColor": "golden-blonde",
     "hairHex": "#E3C25E",
@@ -5795,7 +5816,8 @@
     "series": "Death Note",
     "gender": "male",
     "hairstyles": [
-      "blunt-bob"
+      "blunt-bob",
+      "cleopatra-bob"
     ],
     "hairColor": "golden-blonde",
     "hairHex": "#E3CA7E",
@@ -5842,7 +5864,8 @@
     "gender": "male",
     "hairstyles": [
       "comma-hair",
-      "side-swept-bangs"
+      "side-swept-bangs",
+      "samurai-ponytail"
     ],
     "hairColor": "jet-black",
     "hairHex": "#121115",
@@ -6263,5 +6286,4462 @@
     "anilistId": 184313,
     "image": "https://s4.anilist.co/file/anilistcdn/character/large/b184313-CQl6GSt4RSny.jpg",
     "url": "https://anilist.co/character/184313"
+  },
+  {
+    "id": "kaede-rukawa",
+    "name": "Kaede Rukawa",
+    "series": "Slam Dunk",
+    "gender": "male",
+    "hairstyles": [
+      "curtain-hair",
+      "middle-part-flow"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Straight black hair parted in the middle and falling over the eyes: the cool, sleepy ace.",
+    "vibes": [
+      "cool",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure",
+      "minimalist"
+    ],
+    "anilistId": 311,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b311-uxwHnw9lXk4e.png",
+    "url": "https://anilist.co/character/311"
+  },
+  {
+    "id": "takenori-akagi",
+    "name": "Takenori Akagi",
+    "series": "Slam Dunk",
+    "gender": "male",
+    "hairstyles": [
+      "flat-top",
+      "butch-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151417",
+    "hairNote": "A short, squared-off flat top: the Gorilla captain.",
+    "vibes": [
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 314,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b314-MPvsR4ndNZDd.png",
+    "url": "https://anilist.co/character/314"
+  },
+  {
+    "id": "ryota-miyagi",
+    "name": "Ryota Miyagi",
+    "series": "Slam Dunk",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "undercut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Short black hair slicked up and back over shaved sides, with an earring.",
+    "vibes": [
+      "street",
+      "sporty",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear",
+      "athleisure"
+    ],
+    "anilistId": 312,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b312-QZ0Jv451096U.png",
+    "url": "https://anilist.co/character/312"
+  },
+  {
+    "id": "hisashi-mitsui",
+    "name": "Hisashi Mitsui",
+    "series": "Slam Dunk",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "long-layers-masc"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131216",
+    "hairNote": "Short, messy black hair, after cutting off his long delinquent hair to come back to the team.",
+    "vibes": [
+      "sporty",
+      "edgy"
+    ],
+    "fashion": [
+      "athleisure",
+      "streetwear"
+    ],
+    "anilistId": 313,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b313-D720Nz8fAUxw.jpg",
+    "url": "https://anilist.co/character/313"
+  },
+  {
+    "id": "haruko-akagi",
+    "name": "Haruko Akagi",
+    "series": "Slam Dunk",
+    "gender": "female",
+    "hairstyles": [
+      "sleek-straight",
+      "long-layers"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5E3A26",
+    "hairNote": "Long, straight brown hair with soft bangs.",
+    "vibes": [
+      "cute",
+      "natural"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 8485,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/8485.jpg",
+    "url": "https://anilist.co/character/8485"
+  },
+  {
+    "id": "akira-sendoh",
+    "name": "Akira Sendoh",
+    "series": "Slam Dunk",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "slick-back"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Black hair gelled straight up into tall spikes, with an easy smile.",
+    "vibes": [
+      "cool",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 3403,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3403-YkPE1BmqEGGn.png",
+    "url": "https://anilist.co/character/3403"
+  },
+  {
+    "id": "ikkaku-madarame",
+    "name": "Ikkaku Madarame",
+    "series": "Bleach",
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "Shaved bald with red markings by his eyes: lives for the fight.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 1151,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1151-izBrO6oWMvDv.png",
+    "url": "https://anilist.co/character/1151"
+  },
+  {
+    "id": "yumichika-ayasegawa",
+    "name": "Yumichika Ayasegawa",
+    "series": "Bleach",
+    "gender": "male",
+    "hairstyles": [
+      "bob-cut",
+      "cleopatra-bob"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#141218",
+    "hairNote": "A sleek black bob with coloured feathers at the brow: beauty above all.",
+    "vibes": [
+      "elegant",
+      "artsy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 3911,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3911-MPzJX9ra7TRN.png",
+    "url": "https://anilist.co/character/3911"
+  },
+  {
+    "id": "sosuke-aizen",
+    "name": "Sosuke Aizen",
+    "series": "Bleach",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "side-part"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#4E2F22",
+    "hairNote": "Brown hair slicked back with one strand falling over the face (soft and parted with glasses before).",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "old-money",
+      "dark-academia"
+    ],
+    "anilistId": 1086,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png",
+    "url": "https://anilist.co/character/1086"
+  },
+  {
+    "id": "shunsui-kyoraku",
+    "name": "Shunsui Kyoraku",
+    "series": "Bleach",
+    "gender": "male",
+    "hairstyles": [
+      "low-ponytail",
+      "long-layers-masc"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A21",
+    "hairNote": "Long, wavy brown hair tied loosely low, under a straw hat with a pink kimono.",
+    "vibes": [
+      "natural",
+      "romantic"
+    ],
+    "fashion": [
+      "bohemian"
+    ],
+    "anilistId": 1088,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1088-6oO10CmxZ1lP.jpg",
+    "url": "https://anilist.co/character/1088"
+  },
+  {
+    "id": "jushiro-ukitake",
+    "name": "Jushiro Ukitake",
+    "series": "Bleach",
+    "gender": "male",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EEEFF2",
+    "hairNote": "Very long, straight white hair with a soft centre part.",
+    "vibes": [
+      "elegant",
+      "natural"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 2682,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2682-4BB6qdB296iG.png",
+    "url": "https://anilist.co/character/2682"
+  },
+  {
+    "id": "rangiku-matsumoto",
+    "name": "Rangiku Matsumoto",
+    "series": "Bleach",
+    "gender": "female",
+    "hairstyles": [
+      "beach-waves",
+      "long-layers"
+    ],
+    "hairColor": "strawberry-blonde",
+    "hairHex": "#E2A15F",
+    "hairNote": "Long, wavy strawberry-blonde hair with a strand across the face.",
+    "vibes": [
+      "romantic",
+      "bold"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 904,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b904-bdfi2xqHicCj.png",
+    "url": "https://anilist.co/character/904"
+  },
+  {
+    "id": "kisuke-urahara",
+    "name": "Kisuke Urahara",
+    "series": "Bleach",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "messy-fringe"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#C7B48A",
+    "hairNote": "Messy, shaggy light-blonde hair under a striped bucket hat.",
+    "vibes": [
+      "natural",
+      "cool"
+    ],
+    "fashion": [
+      "bohemian",
+      "vintage"
+    ],
+    "anilistId": 210,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b210-mw01NrQfRjzT.png",
+    "url": "https://anilist.co/character/210"
+  },
+  {
+    "id": "shinji-hirako",
+    "name": "Shinji Hirako",
+    "series": "Bleach",
+    "gender": "male",
+    "hairstyles": [
+      "cleopatra-bob",
+      "blunt-bob"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E8CE6B",
+    "hairNote": "A perfectly straight blonde bob with blunt bangs (long hair before the cut).",
+    "vibes": [
+      "cool",
+      "artsy"
+    ],
+    "fashion": [
+      "vintage",
+      "smart-casual"
+    ],
+    "anilistId": 1084,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1084-36qzqGdvxVLI.jpg",
+    "url": "https://anilist.co/character/1084"
+  },
+  {
+    "id": "momo-hinamori",
+    "name": "Momo Hinamori",
+    "series": "Bleach",
+    "gender": "female",
+    "hairstyles": [
+      "chignon",
+      "messy-bun"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3C2A22",
+    "hairNote": "Dark hair tied in a neat bun covered with a cloth.",
+    "vibes": [
+      "cute",
+      "natural"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 1092,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/1092.jpg",
+    "url": "https://anilist.co/character/1092"
+  },
+  {
+    "id": "nelliel-tu-odelschwanck",
+    "name": "Nelliel Tu Odelschwanck",
+    "series": "Bleach",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "beach-waves"
+    ],
+    "hairColor": "teal",
+    "hairHex": "#4FA79C",
+    "hairNote": "Long, wavy sea-green hair under a skull mask.",
+    "vibes": [
+      "fantasy",
+      "cute"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 4730,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4730-zvzowqOHaQL2.png",
+    "url": "https://anilist.co/character/4730"
+  },
+  {
+    "id": "cu-chulainn",
+    "name": "Cu Chulainn",
+    "series": "Fate/stay night",
+    "gender": "male",
+    "hairstyles": [
+      "low-ponytail",
+      "spiky-hair"
+    ],
+    "hairColor": "navy",
+    "hairHex": "#28356B",
+    "hairNote": "Spiky blue hair with a long, thin ponytail down his back: Lancer.",
+    "vibes": [
+      "cool",
+      "sporty",
+      "fantasy"
+    ],
+    "fashion": [
+      "techwear"
+    ],
+    "anilistId": 499,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b499-gS5RAdupSKWQ.png",
+    "url": "https://anilist.co/character/499"
+  },
+  {
+    "id": "kiritsugu-emiya",
+    "name": "Kiritsugu Emiya",
+    "series": "Fate/Zero",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151417",
+    "hairNote": "Unkempt black hair and stubble: the tired Magus Killer.",
+    "vibes": [
+      "cool",
+      "natural"
+    ],
+    "fashion": [
+      "smart-casual",
+      "grunge"
+    ],
+    "anilistId": 10010,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10010-fNspzan5MzNk.png",
+    "url": "https://anilist.co/character/10010"
+  },
+  {
+    "id": "kirei-kotomine",
+    "name": "Kirei Kotomine",
+    "series": "Fate/Zero",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "messy-fringe"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2B22",
+    "hairNote": "Short, neat dark-brown hair: the priest with empty eyes.",
+    "vibes": [
+      "gothic",
+      "cool"
+    ],
+    "fashion": [
+      "gothic",
+      "minimalist"
+    ],
+    "anilistId": 506,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b506-qeg0TqitdCMS.png",
+    "url": "https://anilist.co/character/506"
+  },
+  {
+    "id": "iskandar",
+    "name": "Iskandar",
+    "series": "Fate/Zero",
+    "gender": "male",
+    "hairstyles": [
+      "wild-mane",
+      "shag"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#B5332A",
+    "hairNote": "A huge mane of red hair and beard: the King of Conquerors.",
+    "vibes": [
+      "bold",
+      "fantasy"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 16021,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16021-w5Jn1eb807vt.png",
+    "url": "https://anilist.co/character/16021"
+  },
+  {
+    "id": "waver-velvet",
+    "name": "Waver Velvet",
+    "series": "Fate/Zero",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "shoulder-layers"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131216",
+    "hairNote": "Long, straight black hair to the shoulders (later Lord El-Melloi II).",
+    "vibes": [
+      "natural",
+      "artsy"
+    ],
+    "fashion": [
+      "dark-academia",
+      "smart-casual"
+    ],
+    "anilistId": 16023,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16023-gfwOgU1743ff.png",
+    "url": "https://anilist.co/character/16023"
+  },
+  {
+    "id": "jeanne-d-arc",
+    "name": "Jeanne d'Arc",
+    "series": "Fate/Apocrypha",
+    "gender": "female",
+    "hairstyles": [
+      "back-braid",
+      "long-layers"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#EAD07A",
+    "hairNote": "Long blonde hair in one thick braid down the back: the Ruler.",
+    "vibes": [
+      "elegant",
+      "fantasy"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 67769,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b67769-6TSfn8kz4KVf.jpg",
+    "url": "https://anilist.co/character/67769"
+  },
+  {
+    "id": "astolfo",
+    "name": "Astolfo",
+    "series": "Fate/Apocrypha",
+    "gender": "male",
+    "hairstyles": [
+      "back-braid",
+      "long-layers"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#EFA6C2",
+    "hairNote": "Long pink hair with a black bow and a single braid behind.",
+    "vibes": [
+      "cute",
+      "idol",
+      "fantasy"
+    ],
+    "fashion": [
+      "coquette",
+      "harajuku"
+    ],
+    "anilistId": 79995,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n79995-UtAWfXTwgTMf.jpg",
+    "url": "https://anilist.co/character/79995"
+  },
+  {
+    "id": "illyasviel-von-einzbern",
+    "name": "Illyasviel von Einzbern",
+    "series": "Fate/stay night",
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#F2EFF2",
+    "hairNote": "Very long, straight silver-white hair and red eyes.",
+    "vibes": [
+      "cute",
+      "fantasy"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 503,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b503-SmS87yq6l2tD.png",
+    "url": "https://anilist.co/character/503"
+  },
+  {
+    "id": "sakura-matou",
+    "name": "Sakura Matou",
+    "series": "Fate/stay night",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "side-swept-bangs"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#6A4E8C",
+    "hairNote": "Long purple hair with a red ribbon on one side.",
+    "vibes": [
+      "cute",
+      "gothic"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 500,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b500-NQrLbnBr1sDv.png",
+    "url": "https://anilist.co/character/500"
+  },
+  {
+    "id": "ritsuka-fujimaru",
+    "name": "Ritsuka Fujimaru",
+    "series": "Fate/Grand Order",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131216",
+    "hairNote": "Short, messy black hair: the last Master.",
+    "vibes": [
+      "natural",
+      "cute"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 120734,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b120734-c6G802LzxRNG.jpg",
+    "url": "https://anilist.co/character/120734"
+  },
+  {
+    "id": "nero-claudius",
+    "name": "Nero Claudius",
+    "series": "Fate/Extra",
+    "gender": "female",
+    "hairstyles": [
+      "chignon",
+      "ahoge"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E9CB62",
+    "hairNote": "Golden hair tied up in a bun with a red ribbon and a cheeky ahoge.",
+    "vibes": [
+      "bold",
+      "elegant"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 51523,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b51523-OhQqE1WMw6qW.jpg",
+    "url": "https://anilist.co/character/51523"
+  },
+  {
+    "id": "kishibe",
+    "name": "Kishibe",
+    "series": "Chainsaw Man",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "messy-fringe"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#BFC1C6",
+    "hairNote": "Short, rough grey hair, scars and a flask: the strongest devil hunter.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 144593,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144593-hdCTT9t54z0s.png",
+    "url": "https://anilist.co/character/144593"
+  },
+  {
+    "id": "kobeni-higashiyama",
+    "name": "Kobeni Higashiyama",
+    "series": "Chainsaw Man",
+    "gender": "female",
+    "hairstyles": [
+      "low-ponytail",
+      "see-through-bangs"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3D2A22",
+    "hairNote": "Dark hair tied back in a small ponytail with wispy bangs; very nervous.",
+    "vibes": [
+      "cute",
+      "natural"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 144594,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144594-0dbO1NSYeZ12.png",
+    "url": "https://anilist.co/character/144594"
+  },
+  {
+    "id": "himeno",
+    "name": "Himeno",
+    "series": "Chainsaw Man",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "hair-over-eye"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121116",
+    "hairNote": "A short black bob with an eyepatch over one eye.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 144596,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144596-kvL6SD2litJu.png",
+    "url": "https://anilist.co/character/144596"
+  },
+  {
+    "id": "asa-mitaka",
+    "name": "Asa Mitaka",
+    "series": "Chainsaw Man",
+    "gender": "female",
+    "hairstyles": [
+      "low-pigtails"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Black hair in two low, neat tails, a scar across the face.",
+    "vibes": [
+      "cute",
+      "gothic"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 282389,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b282389-Mr4vAa8Du2Jx.jpg",
+    "url": "https://anilist.co/character/282389"
+  },
+  {
+    "id": "quanxi",
+    "name": "Quanxi",
+    "series": "Chainsaw Man",
+    "gender": "female",
+    "hairstyles": [
+      "sleek-straight",
+      "hair-over-eye"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EDEDF0",
+    "hairNote": "Long, straight white hair over an eyepatch: the first devil hunter.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 162123,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162123-GmQLb9p2iWxQ.jpg",
+    "url": "https://anilist.co/character/162123"
+  },
+  {
+    "id": "angel-devil",
+    "name": "Angel Devil",
+    "series": "Chainsaw Man",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "shoulder-layers"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#D9A86A",
+    "hairNote": "Soft, shoulder-length light hair and a halo.",
+    "vibes": [
+      "natural",
+      "fantasy"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 152231,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b152231-xNV2YsTRzEcS.png",
+    "url": "https://anilist.co/character/152231"
+  },
+  {
+    "id": "hirofumi-yoshida",
+    "name": "Hirofumi Yoshida",
+    "series": "Chainsaw Man",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Short, messy black hair over calm eyes and a mouth piercing.",
+    "vibes": [
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual",
+      "city-boy"
+    ],
+    "anilistId": 162080,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162080-fbX6t96GUQpo.jpg",
+    "url": "https://anilist.co/character/162080"
+  },
+  {
+    "id": "jonathan-joestar",
+    "name": "Jonathan Joestar",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "messy-fringe"
+    ],
+    "hairColor": "navy",
+    "hairHex": "#2A3550",
+    "hairNote": "Thick, wavy dark-blue hair: the gentleman of Part 1.",
+    "vibes": [
+      "natural",
+      "elegant"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 8087,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8087-GTrObHQvujB5.png",
+    "url": "https://anilist.co/character/8087"
+  },
+  {
+    "id": "joseph-joestar",
+    "name": "Joseph Joestar",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "textured-crop"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3826",
+    "hairNote": "Short, scruffy brown hair (and a headband in Battle Tendency).",
+    "vibes": [
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "streetwear",
+      "vintage"
+    ],
+    "anilistId": 6356,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png",
+    "url": "https://anilist.co/character/6356"
+  },
+  {
+    "id": "caesar-anthonio-zeppeli",
+    "name": "Caesar Anthonio Zeppeli",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "curtain-hair",
+      "tousled-medium"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E3C46C",
+    "hairNote": "Swept blond hair under a feathered bandana: the Italian charmer.",
+    "vibes": [
+      "romantic",
+      "cool"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 21959,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21959-Cm9Rlh0EFAQw.png",
+    "url": "https://anilist.co/character/21959"
+  },
+  {
+    "id": "lisa-lisa",
+    "name": "Lisa Lisa",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "hollywood-waves"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Long, glossy black waves: Joseph's cool teacher.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 21960,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21960-3stfLc0uwgoT.png",
+    "url": "https://anilist.co/character/21960"
+  },
+  {
+    "id": "wamuu",
+    "name": "Wamuu",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "back-braid",
+      "long-layers-masc"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#6A4A30",
+    "hairNote": "Long hair in braided locks under a horned headpiece: the honourable Pillar Man.",
+    "vibes": [
+      "bold",
+      "fantasy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 21965,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b21965-waQaIDkSC77a.png",
+    "url": "https://anilist.co/character/21965"
+  },
+  {
+    "id": "kars",
+    "name": "Kars",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#5C3E7A",
+    "hairNote": "Very long, flowing purple-black hair: the leader of the Pillar Men.",
+    "vibes": [
+      "gothic",
+      "elegant"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 21966,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n21966-ZvYmd1Dwp613.png",
+    "url": "https://anilist.co/character/21966"
+  },
+  {
+    "id": "jotaro-kujo",
+    "name": "Jotaro Kujo",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "shag"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Black hair that merges with his school cap. Yare yare daze.",
+    "vibes": [
+      "cool",
+      "bold"
+    ],
+    "fashion": [
+      "vintage",
+      "streetwear"
+    ],
+    "anilistId": 4003,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4003-gWDSEGbeOAll.png",
+    "url": "https://anilist.co/character/4003"
+  },
+  {
+    "id": "noriaki-kakyoin",
+    "name": "Noriaki Kakyoin",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "hair-over-eye",
+      "comma-hair"
+    ],
+    "hairColor": "cherry-red",
+    "hairHex": "#B03A3E",
+    "hairNote": "Red hair with one long curled strand falling over the face.",
+    "vibes": [
+      "elegant",
+      "artsy"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 8945,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/8945-gyPfrVpCb5CF.jpg",
+    "url": "https://anilist.co/character/8945"
+  },
+  {
+    "id": "jean-pierre-polnareff",
+    "name": "Jean Pierre Polnareff",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "flat-top",
+      "spiky-hair"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#D1D3D8",
+    "hairNote": "Silver hair stacked straight up in a tall column.",
+    "vibes": [
+      "bold",
+      "retro"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 4368,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b4368-1KToX8uSi1U1.png",
+    "url": "https://anilist.co/character/4368"
+  },
+  {
+    "id": "muhammad-avdol",
+    "name": "Muhammad Avdol",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "locs",
+      "back-braid"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "Long black locs gathered under a headband.",
+    "vibes": [
+      "cool",
+      "natural"
+    ],
+    "fashion": [
+      "bohemian"
+    ],
+    "anilistId": 8946,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b8946-BumWgNGkPP9W.jpg",
+    "url": "https://anilist.co/character/8946"
+  },
+  {
+    "id": "okuyasu-nijimura",
+    "name": "Okuyasu Nijimura",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-design",
+      "butch-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151416",
+    "hairNote": "Short black hair shaved into shapes at the sides.",
+    "vibes": [
+      "street",
+      "bold"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 28991,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n28991-IYMZXahuCel5.png",
+    "url": "https://anilist.co/character/28991"
+  },
+  {
+    "id": "koichi-hirose",
+    "name": "Koichi Hirose",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#CDBE9A",
+    "hairNote": "Short, light silver-blond hair with a pointed fringe.",
+    "vibes": [
+      "cute",
+      "natural"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 24496,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b24496-h2oMSeBxyYUc.jpg",
+    "url": "https://anilist.co/character/24496"
+  },
+  {
+    "id": "rohan-kishibe",
+    "name": "Rohan Kishibe",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "middle-part-flow",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Green-tinted black hair under a zigzag headband: the manga artist.",
+    "vibes": [
+      "artsy",
+      "edgy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 12659,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12659-hgT3g7q7oHnU.png",
+    "url": "https://anilist.co/character/12659"
+  },
+  {
+    "id": "yoshikage-kira",
+    "name": "Yoshikage Kira",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "ivy-league"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#D9C8A3",
+    "hairNote": "Neat, tidy light-blond hair: a quiet life above all.",
+    "vibes": [
+      "elegant",
+      "preppy"
+    ],
+    "fashion": [
+      "smart-casual",
+      "old-money"
+    ],
+    "anilistId": 12055,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12055-eCEkIVV4qoCu.png",
+    "url": "https://anilist.co/character/12055"
+  },
+  {
+    "id": "bruno-bucciarati",
+    "name": "Bruno Bucciarati",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "cleopatra-bob",
+      "bob-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "A sleek black bob with straight bangs and golden hairclips.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 13045,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13045-TIpIF82cMkG9.png",
+    "url": "https://anilist.co/character/13045"
+  },
+  {
+    "id": "guido-mista",
+    "name": "Guido Mista",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131216",
+    "hairNote": "Black hair always hidden under a knitted cap.",
+    "vibes": [
+      "street",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 13084,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13084-DMCv7SP1uRBq.png",
+    "url": "https://anilist.co/character/13084"
+  },
+  {
+    "id": "narancia-ghirga",
+    "name": "Narancia Ghirga",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Short black hair under an orange bandana.",
+    "vibes": [
+      "cute",
+      "street"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 11895,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11895-qLSpMN3gVLHP.png",
+    "url": "https://anilist.co/character/11895"
+  },
+  {
+    "id": "leone-abbacchio",
+    "name": "Leone Abbacchio",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "sleek-straight"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#C9CAD0",
+    "hairNote": "Long, straight silver hair and dark lipstick.",
+    "vibes": [
+      "gothic",
+      "cool"
+    ],
+    "fashion": [
+      "gothic"
+    ],
+    "anilistId": 17525,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17525-mlrTtUKPeEOb.png",
+    "url": "https://anilist.co/character/17525"
+  },
+  {
+    "id": "pannacotta-fugo",
+    "name": "Pannacotta Fugo",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "curly-fringe",
+      "textured-crop"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#D8C99D",
+    "hairNote": "Short, wavy blond hair: the genius with a temper.",
+    "vibes": [
+      "preppy",
+      "edgy"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 13083,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13083-vEmGajGdXqCu.jpg",
+    "url": "https://anilist.co/character/13083"
+  },
+  {
+    "id": "trish-una",
+    "name": "Trish Una",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "choppy-bob"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#E7A2BE",
+    "hairNote": "A short pink bob with a jagged, choppy fringe.",
+    "vibes": [
+      "cute",
+      "bold"
+    ],
+    "fashion": [
+      "y2k"
+    ],
+    "anilistId": 27153,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27153-D3ru0eppKXRu.png",
+    "url": "https://anilist.co/character/27153"
+  },
+  {
+    "id": "diavolo",
+    "name": "Diavolo",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "shag"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#E3A0AE",
+    "hairNote": "Long, pink hair spotted with green: the hidden boss.",
+    "vibes": [
+      "edgy",
+      "gothic"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 27155,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b27155-ZqYlVLxAZjzV.png",
+    "url": "https://anilist.co/character/27155"
+  },
+  {
+    "id": "ermes-costello",
+    "name": "Ermes Costello",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "female",
+    "hairstyles": [
+      "cornrows",
+      "box-braids"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "Braided black hair: Jolyne's fierce friend.",
+    "vibes": [
+      "bold",
+      "street"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 13369,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13369-7lNj3c1ohOVz.png",
+    "url": "https://anilist.co/character/13369"
+  },
+  {
+    "id": "enrico-pucci",
+    "name": "Enrico Pucci",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-design",
+      "butch-cut"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#E9E9EC",
+    "hairNote": "Short white hair shaved in stripes: the priest.",
+    "vibes": [
+      "gothic",
+      "bold"
+    ],
+    "fashion": [
+      "gothic"
+    ],
+    "anilistId": 17676,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17676-6m5VaQl0SR20.jpg",
+    "url": "https://anilist.co/character/17676"
+  },
+  {
+    "id": "weather-report",
+    "name": "Weather Report",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "curly-shag",
+      "tousled-medium"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EEEEF0",
+    "hairNote": "Fluffy white curls under a cloud-shaped hat.",
+    "vibes": [
+      "natural",
+      "cool"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 17675,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17675-rrayRQnq2awa.png",
+    "url": "https://anilist.co/character/17675"
+  },
+  {
+    "id": "johnny-joestar",
+    "name": "Johnny Joestar",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "tousled-medium",
+      "messy-fringe"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E1C774",
+    "hairNote": "Blond hair under a star-patterned helmet hat.",
+    "vibes": [
+      "cool",
+      "retro"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 19492,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b19492-gvMnKxhUhT9V.jpg",
+    "url": "https://anilist.co/character/19492"
+  },
+  {
+    "id": "gyro-zeppeli",
+    "name": "Gyro Zeppeli",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "back-braid",
+      "long-layers-masc"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E0C15E",
+    "hairNote": "Long blond hair in braided strands, gold teeth and a jockey hat.",
+    "vibes": [
+      "cool",
+      "bold"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 11772,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b11772-p7MO37Mk0f5g.png",
+    "url": "https://anilist.co/character/11772"
+  },
+  {
+    "id": "robert-e-o-speedwagon",
+    "name": "Robert E. O. Speedwagon",
+    "series": "JoJo's Bizarre Adventure",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "textured-crop"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D8B860",
+    "hairNote": "Short blond hair under a bowler hat, a scar across the face.",
+    "vibes": [
+      "retro",
+      "natural"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 21938,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n21938-7iTMOJ4i6ET8.png",
+    "url": "https://anilist.co/character/21938"
+  },
+  {
+    "id": "subaru-natsuki",
+    "name": "Subaru Natsuki",
+    "series": "Re:Zero",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131216",
+    "hairNote": "Short, spiky black hair pushed back: tracksuit and Return by Death.",
+    "vibes": [
+      "natural",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 88573,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88573-F8yMTK9GhnTA.png",
+    "url": "https://anilist.co/character/88573"
+  },
+  {
+    "id": "ram",
+    "name": "Ram",
+    "series": "Re:Zero",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "hair-over-eye"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#EFA7B7",
+    "hairNote": "A short pink bob swept over one eye, with a white headdress.",
+    "vibes": [
+      "cute",
+      "cool"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 88576,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png",
+    "url": "https://anilist.co/character/88576"
+  },
+  {
+    "id": "roswaal-l-mathers",
+    "name": "Roswaal L. Mathers",
+    "series": "Re:Zero",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "sleek-straight"
+    ],
+    "hairColor": "navy",
+    "hairHex": "#2C3B78",
+    "hairNote": "Long dark-blue hair with a clown's make-up.",
+    "vibes": [
+      "artsy",
+      "gothic"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 90182,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90182-Ho0NS06tc6NL.png",
+    "url": "https://anilist.co/character/90182"
+  },
+  {
+    "id": "reinhard-van-astrea",
+    "name": "Reinhard van Astrea",
+    "series": "Re:Zero",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#C42F2A",
+    "hairNote": "Short, bright red hair: the Sword Saint.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 88577,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88577-nrwzPBVwqAfO.png",
+    "url": "https://anilist.co/character/88577"
+  },
+  {
+    "id": "echidna",
+    "name": "Echidna",
+    "series": "Re:Zero",
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#F1F0F3",
+    "hairNote": "Very long, straight white hair: the Witch of Greed.",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "gothic"
+    ],
+    "anilistId": 129330,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129330-ZUtYw4n7N0uH.png",
+    "url": "https://anilist.co/character/129330"
+  },
+  {
+    "id": "felix-argyle",
+    "name": "Felix Argyle",
+    "series": "Re:Zero",
+    "gender": "male",
+    "hairstyles": [
+      "bob-cut",
+      "see-through-bangs"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#9A6B4A",
+    "hairNote": "A soft brown bob framing cat ears.",
+    "vibes": [
+      "cute",
+      "idol"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 90184,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90184-o1ZFF6osCZX7.png",
+    "url": "https://anilist.co/character/90184"
+  },
+  {
+    "id": "priscilla-barielle",
+    "name": "Priscilla Barielle",
+    "series": "Re:Zero",
+    "gender": "female",
+    "hairstyles": [
+      "chignon",
+      "elegant-updo"
+    ],
+    "hairColor": "tangerine",
+    "hairHex": "#E69043",
+    "hairNote": "Orange hair pinned up in an elegant updo.",
+    "vibes": [
+      "elegant",
+      "bold"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 90186,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90186-yr2PT4gI2qa3.png",
+    "url": "https://anilist.co/character/90186"
+  },
+  {
+    "id": "petelgeuse-romanee-conti",
+    "name": "Petelgeuse Romanee-Conti",
+    "series": "Re:Zero",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "mushroom-cut"
+    ],
+    "hairColor": "emerald",
+    "hairHex": "#3F6E48",
+    "hairNote": "Messy, dark-green hair: the Archbishop of Sloth.",
+    "vibes": [
+      "edgy",
+      "gothic"
+    ],
+    "fashion": [
+      "gothic"
+    ],
+    "anilistId": 90170,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90170-sHsO9ojQDLa3.jpg",
+    "url": "https://anilist.co/character/90170"
+  },
+  {
+    "id": "all-might",
+    "name": "All Might",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "slick-back"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#EBCD52",
+    "hairNote": "Blond hair slicked back with two tall bangs standing up like antennae.",
+    "vibes": [
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 89224,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg",
+    "url": "https://anilist.co/character/89224"
+  },
+  {
+    "id": "tomura-shigaraki",
+    "name": "Tomura Shigaraki",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "long-layers-masc"
+    ],
+    "hairColor": "ice-blue",
+    "hairHex": "#AFC1CF",
+    "hairNote": "Messy, pale blue-grey hair over a cracked face.",
+    "vibes": [
+      "gothic",
+      "edgy"
+    ],
+    "fashion": [
+      "grunge"
+    ],
+    "anilistId": 89226,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg",
+    "url": "https://anilist.co/character/89226"
+  },
+  {
+    "id": "hawks",
+    "name": "Hawks",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "messy-fringe"
+    ],
+    "hairColor": "honey-blonde",
+    "hairHex": "#D8A557",
+    "hairNote": "Messy, feathery ash-gold hair and red wings.",
+    "vibes": [
+      "cool",
+      "street"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 128299,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b128299-eMEsWazNXE56.png",
+    "url": "https://anilist.co/character/128299"
+  },
+  {
+    "id": "endeavor",
+    "name": "Endeavor",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "butch-cut"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#C1311F",
+    "hairNote": "Short, spiky red hair and a beard of flame.",
+    "vibes": [
+      "bold"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 126158,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126158-Wix9rh7unTDQ.png",
+    "url": "https://anilist.co/character/126158"
+  },
+  {
+    "id": "shota-aizawa",
+    "name": "Shota Aizawa",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "rocker-long",
+      "long-layers-masc"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Shoulder-length, messy black hair and a tired face: Eraser Head.",
+    "vibes": [
+      "natural",
+      "cool"
+    ],
+    "fashion": [
+      "grunge",
+      "minimalist"
+    ],
+    "anilistId": 89225,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89225-XBgvUhI9naVI.png",
+    "url": "https://anilist.co/character/89225"
+  },
+  {
+    "id": "momo-yaoyorozu",
+    "name": "Momo Yaoyorozu",
+    "series": "My Hero Academia",
+    "gender": "female",
+    "hairstyles": [
+      "high-ponytail"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Long black hair in a high, spiky ponytail.",
+    "vibes": [
+      "elegant",
+      "preppy"
+    ],
+    "fashion": [
+      "preppy",
+      "old-money"
+    ],
+    "anilistId": 89241,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89241-Q8KzAfX4Qe2y.png",
+    "url": "https://anilist.co/character/89241"
+  },
+  {
+    "id": "denki-kaminari",
+    "name": "Denki Kaminari",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "textured-crop"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#EDCC5A",
+    "hairNote": "Blond hair with a black lightning-bolt streak.",
+    "vibes": [
+      "cute",
+      "street"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 89249,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png",
+    "url": "https://anilist.co/character/89249"
+  },
+  {
+    "id": "kyoka-jiro",
+    "name": "Kyoka Jiro",
+    "series": "My Hero Academia",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "choppy-bob"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#4E3970",
+    "hairNote": "A short, choppy dark-purple bob.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "punk",
+      "grunge"
+    ],
+    "anilistId": 89897,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89897-5vU7N3ayiKRr.png",
+    "url": "https://anilist.co/character/89897"
+  },
+  {
+    "id": "tenya-iida",
+    "name": "Tenya Iida",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "crew-cut",
+      "side-part"
+    ],
+    "hairColor": "navy",
+    "hairHex": "#24315D",
+    "hairNote": "Short, neat dark-blue hair and glasses: class rep.",
+    "vibes": [
+      "preppy",
+      "sporty"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 89222,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89222-TL8MQM3wJgEB.png",
+    "url": "https://anilist.co/character/89222"
+  },
+  {
+    "id": "present-mic",
+    "name": "Present Mic",
+    "series": "My Hero Academia",
+    "gender": "male",
+    "hairstyles": [
+      "pompadour",
+      "long-slick-back"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#ECD261",
+    "hairNote": "Blond hair combed into one huge vertical pompadour.",
+    "vibes": [
+      "bold",
+      "retro"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 127425,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b127425-POL7I9NC4emH.png",
+    "url": "https://anilist.co/character/127425"
+  },
+  {
+    "id": "edward-wong-hau-pepelu-tivrusky-iv",
+    "name": "Edward Wong Hau Pepelu Tivrusky IV",
+    "series": "Cowboy Bebop",
+    "gender": "female",
+    "hairstyles": [
+      "shag",
+      "messy-fringe"
+    ],
+    "hairColor": "copper",
+    "hairHex": "#B4552F",
+    "hairNote": "Short, wild red hair and goggles: the crew's hacker kid.",
+    "vibes": [
+      "cute",
+      "cyber"
+    ],
+    "fashion": [
+      "harajuku"
+    ],
+    "anilistId": 16,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16-80wd87nl1Rue.png",
+    "url": "https://anilist.co/character/16"
+  },
+  {
+    "id": "vicious",
+    "name": "Vicious",
+    "series": "Cowboy Bebop",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "sleek-straight"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#C9CBD1",
+    "hairNote": "Long, straight silver hair and a katana: Spike's old partner.",
+    "vibes": [
+      "gothic",
+      "cool"
+    ],
+    "fashion": [
+      "gothic",
+      "minimalist"
+    ],
+    "anilistId": 2734,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2734-aglO8RKNVxnn.jpg",
+    "url": "https://anilist.co/character/2734"
+  },
+  {
+    "id": "julia",
+    "name": "Julia",
+    "series": "Cowboy Bebop",
+    "gender": "female",
+    "hairstyles": [
+      "hollywood-waves",
+      "long-layers"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E5C56F",
+    "hairNote": "Long, glamorous blonde waves.",
+    "vibes": [
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 2735,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2735-0NRiXHK4PSWs.png",
+    "url": "https://anilist.co/character/2735"
+  },
+  {
+    "id": "ryo-mashiba",
+    "name": "Ryo Mashiba",
+    "series": "Hajime no Ippo",
+    "gender": "male",
+    "hairstyles": [
+      "butch-cut",
+      "buzz-cut"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A20",
+    "hairNote": "Short, cropped hair and long arms: the Grim Reaper.",
+    "vibes": [
+      "edgy",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 1817,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1817-zHq0XMkq9ETg.jpg",
+    "url": "https://anilist.co/character/1817"
+  },
+  {
+    "id": "tatsuya-kimura",
+    "name": "Tatsuya Kimura",
+    "series": "Hajime no Ippo",
+    "gender": "male",
+    "hairstyles": [
+      "pompadour"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#4A3222",
+    "hairNote": "A big brown pompadour from his delinquent days.",
+    "vibes": [
+      "retro",
+      "street"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 847,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b847-Rp9l5vkXT79E.jpg",
+    "url": "https://anilist.co/character/847"
+  },
+  {
+    "id": "genji-kamogawa",
+    "name": "Genji Kamogawa",
+    "series": "Hajime no Ippo",
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#E6E6E6",
+    "hairNote": "Bald, with a cane and a scowl: Coach.",
+    "vibes": [
+      "retro",
+      "bold"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 10156,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10156-um8cGNzGHxW5.png",
+    "url": "https://anilist.co/character/10156"
+  },
+  {
+    "id": "alexander-volg-zangief",
+    "name": "Alexander Volg Zangief",
+    "series": "Hajime no Ippo",
+    "gender": "male",
+    "hairstyles": [
+      "butch-cut",
+      "textured-crop"
+    ],
+    "hairColor": "ash-blonde",
+    "hairHex": "#C9B895",
+    "hairNote": "Short, light-brown hair: the gentle Russian boxer.",
+    "vibes": [
+      "natural",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 10446,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b10446-D1EvOLDWrSko.jpg",
+    "url": "https://anilist.co/character/10446"
+  },
+  {
+    "id": "manabu-itagaki",
+    "name": "Manabu Itagaki",
+    "series": "Hajime no Ippo",
+    "gender": "male",
+    "hairstyles": [
+      "mushroom-cut",
+      "bowl-cut"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#5A3C2A",
+    "hairNote": "A round, fluffy brown mushroom cut.",
+    "vibes": [
+      "cute",
+      "sporty"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 5184,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5184-ZllG2KJqeuc2.jpg",
+    "url": "https://anilist.co/character/5184"
+  },
+  {
+    "id": "bryan-hawk",
+    "name": "Bryan Hawk",
+    "series": "Hajime no Ippo",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "slick-back"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E2BD4E",
+    "hairNote": "Wild, spiky blond hair swept back and a cruel grin: the arrogant champion.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 17569,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b17569-l6tAQQtXSuoW.png",
+    "url": "https://anilist.co/character/17569"
+  },
+  {
+    "id": "maine",
+    "name": "Maine",
+    "series": "Cyberpunk: Edgerunners",
+    "gender": "male",
+    "hairstyles": [
+      "buzz-cut",
+      "butch-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151416",
+    "hairNote": "A short buzz and heavy chrome: the crew boss.",
+    "vibes": [
+      "bold",
+      "cyber"
+    ],
+    "fashion": [
+      "techwear"
+    ],
+    "anilistId": 284159,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b284159-RvuKShSpDOS5.png",
+    "url": "https://anilist.co/character/284159"
+  },
+  {
+    "id": "kiwi",
+    "name": "Kiwi",
+    "series": "Cyberpunk: Edgerunners",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "choppy-bob"
+    ],
+    "hairColor": "lavender",
+    "hairHex": "#B6A7D9",
+    "hairNote": "A choppy, pale-lilac bob over cyber jaw lines.",
+    "vibes": [
+      "cool",
+      "cyber"
+    ],
+    "fashion": [
+      "techwear"
+    ],
+    "anilistId": 284161,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b284161-QlVuoXKKONLM.jpg",
+    "url": "https://anilist.co/character/284161"
+  },
+  {
+    "id": "falco",
+    "name": "Falco",
+    "series": "Cyberpunk: Edgerunners",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151316",
+    "hairNote": "Black hair combed straight back and a thick moustache: the getaway driver.",
+    "vibes": [
+      "cool",
+      "retro"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 287420,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b287420-AzHYB6Sjt2Vj.jpg",
+    "url": "https://anilist.co/character/287420"
+  },
+  {
+    "id": "pilar",
+    "name": "Pilar",
+    "series": "Cyberpunk: Edgerunners",
+    "gender": "male",
+    "hairstyles": [
+      "pompadour",
+      "textured-crop"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E0C060",
+    "hairNote": "A blond quiff and chrome arms: the joker of the crew.",
+    "vibes": [
+      "bold",
+      "cyber"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 284162,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b284162-KnRpkNpdbqx8.png",
+    "url": "https://anilist.co/character/284162"
+  },
+  {
+    "id": "bang",
+    "name": "Bang",
+    "series": "One-Punch Man",
+    "gender": "male",
+    "hairstyles": [
+      "long-slick-back"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EDEDEF",
+    "hairNote": "Long white hair slicked straight back: Silver Fang.",
+    "vibes": [
+      "elegant",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 81141,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n81141-1ml7Q6X2B508.png",
+    "url": "https://anilist.co/character/81141"
+  },
+  {
+    "id": "speed-o-sound-sonic",
+    "name": "Speed-o'-Sound Sonic",
+    "series": "One-Punch Man",
+    "gender": "male",
+    "hairstyles": [
+      "samurai-ponytail",
+      "high-ponytail"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Long black hair in a high ponytail: the ninja who never gives up.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "techwear"
+    ],
+    "anilistId": 74167,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b74167-FE8EtGtHUM77.png",
+    "url": "https://anilist.co/character/74167"
+  },
+  {
+    "id": "mumen-rider",
+    "name": "Mumen Rider",
+    "series": "One-Punch Man",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3C2C22",
+    "hairNote": "Short, flat brown hair under a bicycle helmet.",
+    "vibes": [
+      "natural",
+      "cute"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 81935,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b81935-NGDgB9J4MMlF.png",
+    "url": "https://anilist.co/character/81935"
+  },
+  {
+    "id": "metal-bat",
+    "name": "Metal Bat",
+    "series": "One-Punch Man",
+    "gender": "male",
+    "hairstyles": [
+      "pompadour"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "A tall delinquent pompadour and a metal baseball bat.",
+    "vibes": [
+      "street",
+      "bold"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 89156,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89156-kGKJyhWnCTHy.png",
+    "url": "https://anilist.co/character/89156"
+  },
+  {
+    "id": "amai-mask",
+    "name": "Amai Mask",
+    "series": "One-Punch Man",
+    "gender": "male",
+    "hairstyles": [
+      "curtain-hair",
+      "side-swept-bangs"
+    ],
+    "hairColor": "ice-blue",
+    "hairHex": "#8DB5E0",
+    "hairNote": "Soft, light-blue idol hair falling around a perfect face.",
+    "vibes": [
+      "idol",
+      "elegant"
+    ],
+    "fashion": [
+      "k-fashion"
+    ],
+    "anilistId": 86031,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b86031-7NpSkSSrT7ZJ.png",
+    "url": "https://anilist.co/character/86031"
+  },
+  {
+    "id": "atomic-samurai",
+    "name": "Atomic Samurai",
+    "series": "One-Punch Man",
+    "gender": "male",
+    "hairstyles": [
+      "top-knot",
+      "samurai-ponytail"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131215",
+    "hairNote": "Black hair tied in a samurai topknot.",
+    "vibes": [
+      "cool",
+      "retro"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 154767,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b154767-B8TieN81pfMI.png",
+    "url": "https://anilist.co/character/154767"
+  },
+  {
+    "id": "kotaro-katsura",
+    "name": "Kotaro Katsura",
+    "series": "Gintama",
+    "gender": "male",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121116",
+    "hairNote": "Very long, straight black hair. It's not Zura, it's Katsura!",
+    "vibes": [
+      "elegant",
+      "natural"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 1533,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1533-tSqUrj2DOK5p.png",
+    "url": "https://anilist.co/character/1533"
+  },
+  {
+    "id": "shinpachi-shimura",
+    "name": "Shinpachi Shimura",
+    "series": "Gintama",
+    "gender": "male",
+    "hairstyles": [
+      "mushroom-cut",
+      "side-part"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151416",
+    "hairNote": "Plain black hair and glasses. The glasses are the main character.",
+    "vibes": [
+      "natural",
+      "preppy"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 673,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b673-nScArSMt85kd.jpg",
+    "url": "https://anilist.co/character/673"
+  },
+  {
+    "id": "sougo-okita",
+    "name": "Sougo Okita",
+    "series": "Gintama",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "curtain-hair"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#9A6A43",
+    "hairNote": "Soft, light-brown hair falling over sadistic eyes.",
+    "vibes": [
+      "cool",
+      "cute"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 2282,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2282-X0uYqwmwxiPo.png",
+    "url": "https://anilist.co/character/2282"
+  },
+  {
+    "id": "shinsuke-takasugi",
+    "name": "Shinsuke Takasugi",
+    "series": "Gintama",
+    "gender": "male",
+    "hairstyles": [
+      "hair-over-eye",
+      "messy-fringe"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#3E2E52",
+    "hairNote": "Dark purple hair over a bandaged eye.",
+    "vibes": [
+      "gothic",
+      "edgy"
+    ],
+    "fashion": [
+      "gothic"
+    ],
+    "anilistId": 2948,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2948-Er1xnL05k1oU.png",
+    "url": "https://anilist.co/character/2948"
+  },
+  {
+    "id": "isao-kondo",
+    "name": "Isao Kondo",
+    "series": "Gintama",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "crew-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151416",
+    "hairNote": "Short, spiky black hair: the gorilla commander.",
+    "vibes": [
+      "bold",
+      "natural"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 2943,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2943-QVEHBh0T6hPC.jpg",
+    "url": "https://anilist.co/character/2943"
+  },
+  {
+    "id": "kamui",
+    "name": "Kamui",
+    "series": "Gintama",
+    "gender": "male",
+    "hairstyles": [
+      "back-braid",
+      "ahoge"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#C64A35",
+    "hairNote": "A long red braid, an ahoge and a constant smile.",
+    "vibes": [
+      "cute",
+      "edgy"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 12946,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12946-wqrTLWsy7dW5.jpg",
+    "url": "https://anilist.co/character/12946"
+  },
+  {
+    "id": "tatsuma-sakamoto",
+    "name": "Tatsuma Sakamoto",
+    "series": "Gintama",
+    "gender": "male",
+    "hairstyles": [
+      "curly-fringe",
+      "curly-shag"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3B2A20",
+    "hairNote": "Messy, curly dark hair and sunglasses.",
+    "vibes": [
+      "natural",
+      "bold"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 2945,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2945-HS6t9u16Tdce.jpg",
+    "url": "https://anilist.co/character/2945"
+  },
+  {
+    "id": "tsukuyo",
+    "name": "Tsukuyo",
+    "series": "Gintama",
+    "gender": "female",
+    "hairstyles": [
+      "chignon",
+      "elegant-updo"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E3C67B",
+    "hairNote": "Blonde hair pinned up with kunai: the courtesans' guard.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 18823,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18823-EHKT9u7r91s0.png",
+    "url": "https://anilist.co/character/18823"
+  },
+  {
+    "id": "chrollo-lucilfer",
+    "name": "Chrollo Lucilfer",
+    "series": "Hunter x Hunter",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Black hair slicked back (or down and soft in casual clothes).",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "gothic",
+      "smart-casual"
+    ],
+    "anilistId": 58,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b58-USOmsz3nursi.jpg",
+    "url": "https://anilist.co/character/58"
+  },
+  {
+    "id": "leorio-paradinight",
+    "name": "Leorio Paradinight",
+    "series": "Hunter x Hunter",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "spiky-hair"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151416",
+    "hairNote": "Short, spiky black hair, a suit and round sunglasses.",
+    "vibes": [
+      "natural",
+      "bold"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 29,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg",
+    "url": "https://anilist.co/character/29"
+  },
+  {
+    "id": "isaac-netero",
+    "name": "Isaac Netero",
+    "series": "Hunter x Hunter",
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#ECECEC",
+    "hairNote": "Bald with a long white beard and a small topknot.",
+    "vibes": [
+      "retro",
+      "natural"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 14489,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b14489-WgGsdlQJka65.jpg",
+    "url": "https://anilist.co/character/14489"
+  },
+  {
+    "id": "biscuit-krueger",
+    "name": "Biscuit Krueger",
+    "series": "Hunter x Hunter",
+    "gender": "female",
+    "hairstyles": [
+      "twin-tails"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#ECCD70",
+    "hairNote": "Blonde hair in two pigtails: looks twelve, actually fifty-seven.",
+    "vibes": [
+      "cute",
+      "idol"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 13898,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13898-nHq3fRmp9uPD.png",
+    "url": "https://anilist.co/character/13898"
+  },
+  {
+    "id": "machi-komacine",
+    "name": "Machi Komacine",
+    "series": "Hunter x Hunter",
+    "gender": "female",
+    "hairstyles": [
+      "high-ponytail"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#E59AB2",
+    "hairNote": "Pink hair in a high ponytail: the Spider's threadmaster.",
+    "vibes": [
+      "cool"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 5830,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5830-IEl8BCasHZvG.png",
+    "url": "https://anilist.co/character/5830"
+  },
+  {
+    "id": "neferpitou",
+    "name": "Neferpitou",
+    "series": "Hunter x Hunter",
+    "gender": "nonbinary",
+    "hairstyles": [
+      "curly-bob"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EFEFF1",
+    "hairNote": "Short, curly white hair between cat ears.",
+    "vibes": [
+      "cute",
+      "edgy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 12300,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b12300-kYzopQUTLa9A.png",
+    "url": "https://anilist.co/character/12300"
+  },
+  {
+    "id": "kite",
+    "name": "Kite",
+    "series": "Hunter x Hunter",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "sleek-straight"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EAEAEE",
+    "hairNote": "Long white hair under a cap: Ging's student.",
+    "vibes": [
+      "natural",
+      "cool"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 20594,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b20594-QQJBR3LYobbv.jpg",
+    "url": "https://anilist.co/character/20594"
+  },
+  {
+    "id": "usopp",
+    "name": "Usopp",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "curly-shag",
+      "locs"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131215",
+    "hairNote": "Thick, curly black hair under a bandana.",
+    "vibes": [
+      "natural",
+      "cute"
+    ],
+    "fashion": [
+      "bohemian"
+    ],
+    "anilistId": 724,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg",
+    "url": "https://anilist.co/character/724"
+  },
+  {
+    "id": "franky",
+    "name": "Franky",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "pompadour"
+    ],
+    "hairColor": "electric-blue",
+    "hairHex": "#3E8CD8",
+    "hairNote": "A towering blue pompadour that grows back with cola. SUPER!",
+    "vibes": [
+      "bold",
+      "retro"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 64,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png",
+    "url": "https://anilist.co/character/64"
+  },
+  {
+    "id": "brook",
+    "name": "Brook",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "afro"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "A huge black afro on a skeleton. Yohohoho!",
+    "vibes": [
+      "retro",
+      "bold"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 5627,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5627-av8oD3zhKvDl.png",
+    "url": "https://anilist.co/character/5627"
+  },
+  {
+    "id": "kaido",
+    "name": "Kaido",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "wild-mane"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#131215",
+    "hairNote": "A huge black mane, horns and a beard: the strongest creature.",
+    "vibes": [
+      "bold"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 46109,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46109-MT7Hm4Bk93In.png",
+    "url": "https://anilist.co/character/46109"
+  },
+  {
+    "id": "yamato",
+    "name": "Yamato",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "high-ponytail",
+      "long-layers"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EFEFF0",
+    "hairNote": "Long white hair with green-blue tips in a high ponytail.",
+    "vibes": [
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 176840,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176840-8KRqXXLJeLOg.png",
+    "url": "https://anilist.co/character/176840"
+  },
+  {
+    "id": "dracule-mihawk",
+    "name": "Dracule Mihawk",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "side-part"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Short black hair swept back, with a thin moustache and hawk eyes.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 2064,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png",
+    "url": "https://anilist.co/character/2064"
+  },
+  {
+    "id": "crocodile",
+    "name": "Crocodile",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Black hair slicked back over a stitched scar.",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 2749,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2749-e8ebEBN1SlS2.png",
+    "url": "https://anilist.co/character/2749"
+  },
+  {
+    "id": "donquixote-doflamingo",
+    "name": "Donquixote Doflamingo",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "crew-cut"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E5C35A",
+    "hairNote": "Short, cropped blond hair, pink feathers and shades.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 2754,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2754-B4gGSlNYgsyh.jpg",
+    "url": "https://anilist.co/character/2754"
+  },
+  {
+    "id": "smoker",
+    "name": "Smoker",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "textured-crop"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#E7E7E9",
+    "hairNote": "Short white hair pushed back and two cigars.",
+    "vibes": [
+      "cool",
+      "bold"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 2753,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2753-Y2ja8Pl6PRs0.jpg",
+    "url": "https://anilist.co/character/2753"
+  },
+  {
+    "id": "marco",
+    "name": "Marco",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "faux-hawk",
+      "mohawk"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E1C05E",
+    "hairNote": "A blond pineapple tuft on top: the Phoenix.",
+    "vibes": [
+      "natural",
+      "cool"
+    ],
+    "fashion": [
+      "bohemian"
+    ],
+    "anilistId": 9323,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b9323-tGArly93xBZv.png",
+    "url": "https://anilist.co/character/9323"
+  },
+  {
+    "id": "sabo",
+    "name": "Sabo",
+    "series": "One Piece",
+    "gender": "male",
+    "hairstyles": [
+      "curly-fringe",
+      "shag"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E3C46A",
+    "hairNote": "Wavy blond hair under a top hat.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 32893,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32893-3weZS61cdwLD.png",
+    "url": "https://anilist.co/character/32893"
+  },
+  {
+    "id": "nefertari-vivi",
+    "name": "Nefertari Vivi",
+    "series": "One Piece",
+    "gender": "female",
+    "hairstyles": [
+      "high-ponytail",
+      "long-layers"
+    ],
+    "hairColor": "ice-blue",
+    "hairHex": "#8FB8DC",
+    "hairNote": "Long light-blue hair in a high ponytail.",
+    "vibes": [
+      "cute",
+      "elegant"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 726,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b726-DqAIpscMuYYx.png",
+    "url": "https://anilist.co/character/726"
+  },
+  {
+    "id": "zack-lee",
+    "name": "Zack Lee",
+    "series": "Lookism",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Short black spiky hair: Daniel's boxing friend.",
+    "vibes": [
+      "sporty",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 140386,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b140386-q5WPrvvpkvpT.png",
+    "url": "https://anilist.co/character/140386"
+  },
+  {
+    "id": "gun-park",
+    "name": "Gun Park",
+    "series": "Lookism",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "undercut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Black hair slicked back: the genius fighter.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 176781,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176781-Rdf6CSyKSb0t.jpg",
+    "url": "https://anilist.co/character/176781"
+  },
+  {
+    "id": "goo-kim",
+    "name": "Goo Kim",
+    "series": "Lookism",
+    "gender": "male",
+    "hairstyles": [
+      "low-ponytail",
+      "long-layers-masc"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Long black hair tied back in a low ponytail and a creepy smile.",
+    "vibes": [
+      "edgy",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 176783,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176783-WpMXFggUiRnl.jpg",
+    "url": "https://anilist.co/character/176783"
+  },
+  {
+    "id": "johan-seong",
+    "name": "Johan Seong",
+    "series": "Lookism",
+    "gender": "male",
+    "hairstyles": [
+      "hair-over-eye",
+      "two-block"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121216",
+    "hairNote": "Black hair falling over one eye: the copy-cat fighter.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 174119,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b174119-PGCmZMRXP7ah.png",
+    "url": "https://anilist.co/character/174119"
+  },
+  {
+    "id": "aquamarine-hoshino",
+    "name": "Aquamarine Hoshino",
+    "series": "Oshi no Ko",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "curtain-hair"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E9D07C",
+    "hairNote": "Soft blond hair falling over one star-marked eye.",
+    "vibes": [
+      "cool",
+      "idol"
+    ],
+    "fashion": [
+      "city-boy"
+    ],
+    "anilistId": 183885,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b183885-HOmw8CqcJdv3.jpg",
+    "url": "https://anilist.co/character/183885"
+  },
+  {
+    "id": "ruby-hoshino",
+    "name": "Ruby Hoshino",
+    "series": "Oshi no Ko",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "side-swept-bangs"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#EFD27B",
+    "hairNote": "Long, bright blonde hair and a star in one eye: the idol.",
+    "vibes": [
+      "idol",
+      "cute"
+    ],
+    "fashion": [
+      "coquette",
+      "y2k"
+    ],
+    "anilistId": 183884,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b183884-iyo3BmTuhJ0l.jpg",
+    "url": "https://anilist.co/character/183884"
+  },
+  {
+    "id": "akane-kurokawa",
+    "name": "Akane Kurokawa",
+    "series": "Oshi no Ko",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight"
+    ],
+    "hairColor": "navy",
+    "hairHex": "#28355E",
+    "hairNote": "Long, straight dark-blue hair (sometimes styled as Ai).",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 203384,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b203384-YuSppFDMw2wn.png",
+    "url": "https://anilist.co/character/203384"
+  },
+  {
+    "id": "mem-cho",
+    "name": "MEM-cho",
+    "series": "Oshi no Ko",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "half-up"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#ECD08A",
+    "hairNote": "Long blonde hair with pink tips and a half-up bow.",
+    "vibes": [
+      "cute",
+      "idol"
+    ],
+    "fashion": [
+      "harajuku"
+    ],
+    "anilistId": 205434,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b205434-AuBcR4M05f6s.png",
+    "url": "https://anilist.co/character/205434"
+  },
+  {
+    "id": "juuzou-suzuya",
+    "name": "Juuzou Suzuya",
+    "series": "Tokyo Ghoul",
+    "gender": "male",
+    "hairstyles": [
+      "bob-cut",
+      "blunt-bob"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EEEEF0",
+    "hairNote": "A white bob held with red hairclips, stitches on his skin.",
+    "vibes": [
+      "cute",
+      "edgy"
+    ],
+    "fashion": [
+      "harajuku",
+      "avant-garde"
+    ],
+    "anilistId": 88412,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88412-sIOJUnIkyFRe.png",
+    "url": "https://anilist.co/character/88412"
+  },
+  {
+    "id": "shuu-tsukiyama",
+    "name": "Shuu Tsukiyama",
+    "series": "Tokyo Ghoul",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "comma-hair"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#5A3F78",
+    "hairNote": "Wavy purple hair with a dramatic side part: the Gourmet.",
+    "vibes": [
+      "elegant",
+      "romantic"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 88424,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88424-mFPgcZlCuODC.png",
+    "url": "https://anilist.co/character/88424"
+  },
+  {
+    "id": "uta",
+    "name": "Uta",
+    "series": "Tokyo Ghoul",
+    "gender": "male",
+    "hairstyles": [
+      "undercut",
+      "side-shave"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Black hair over one shaved side, tattoos and piercings: the mask maker.",
+    "vibes": [
+      "gothic",
+      "artsy"
+    ],
+    "fashion": [
+      "punk",
+      "gothic"
+    ],
+    "anilistId": 88414,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88414-r2Xd7jJeMrvR.jpg",
+    "url": "https://anilist.co/character/88414"
+  },
+  {
+    "id": "rize-kamishiro",
+    "name": "Rize Kamishiro",
+    "series": "Tokyo Ghoul",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#5E3E7E",
+    "hairNote": "Long, straight purple hair and glasses.",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "dark-academia"
+    ],
+    "anilistId": 88413,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88413-FmAvV0hGSljG.png",
+    "url": "https://anilist.co/character/88413"
+  },
+  {
+    "id": "hideyoshi-nagachika",
+    "name": "Hideyoshi Nagachika",
+    "series": "Tokyo Ghoul",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E2C26A",
+    "hairNote": "Short, spiky blond hair and headphones: Kaneki's best friend.",
+    "vibes": [
+      "cute",
+      "street"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 88421,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88421-F8yaeVfHjwYn.png",
+    "url": "https://anilist.co/character/88421"
+  },
+  {
+    "id": "kishou-arima",
+    "name": "Kishou Arima",
+    "series": "Tokyo Ghoul",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "shag"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#C9CBD0",
+    "hairNote": "Short silver-grey hair and glasses: the CCG's reaper.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 88946,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88946-YbTQAGJAdpoH.jpg",
+    "url": "https://anilist.co/character/88946"
+  },
+  {
+    "id": "ayato-kirishima",
+    "name": "Ayato Kirishima",
+    "series": "Tokyo Ghoul",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "two-block"
+    ],
+    "hairColor": "navy",
+    "hairHex": "#253256",
+    "hairNote": "Short, dark-navy hair: Touka's angry little brother.",
+    "vibes": [
+      "edgy",
+      "cool"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 88411,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88411-dI6vqLy4pvHK.png",
+    "url": "https://anilist.co/character/88411"
+  },
+  {
+    "id": "nana-komatsu",
+    "name": "Nana Komatsu",
+    "series": "Nana",
+    "gender": "female",
+    "hairstyles": [
+      "shoulder-layers",
+      "bob-cut"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#7A4E32",
+    "hairNote": "Soft, shoulder-length brown hair: Hachi, the romantic.",
+    "vibes": [
+      "cute",
+      "romantic"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 701,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b701-gNKbnxT6dbrf.png",
+    "url": "https://anilist.co/character/701"
+  },
+  {
+    "id": "nobuo-terashima",
+    "name": "Nobuo Terashima",
+    "series": "Nana",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E3C35D",
+    "hairNote": "Spiky blond hair: the guitarist of Blast.",
+    "vibes": [
+      "cute",
+      "edgy"
+    ],
+    "fashion": [
+      "punk"
+    ],
+    "anilistId": 2449,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2449-V3b2fG5cCww5.png",
+    "url": "https://anilist.co/character/2449"
+  },
+  {
+    "id": "shinichi-okazaki",
+    "name": "Shinichi Okazaki",
+    "series": "Nana",
+    "gender": "male",
+    "hairstyles": [
+      "shag",
+      "messy-fringe"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Messy black hair: Blast's teenage bassist.",
+    "vibes": [
+      "edgy",
+      "cool"
+    ],
+    "fashion": [
+      "punk",
+      "grunge"
+    ],
+    "anilistId": 1424,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1424-dcHnhsX7XfrP.jpg",
+    "url": "https://anilist.co/character/1424"
+  },
+  {
+    "id": "takumi-ichinose",
+    "name": "Takumi Ichinose",
+    "series": "Nana",
+    "gender": "male",
+    "hairstyles": [
+      "rocker-long",
+      "long-layers-masc"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Long black rocker hair: the leader of Trapnest.",
+    "vibes": [
+      "cool",
+      "edgy"
+    ],
+    "fashion": [
+      "grunge"
+    ],
+    "anilistId": 2451,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2451-W6dBNWlhwQ3Y.jpg",
+    "url": "https://anilist.co/character/2451"
+  },
+  {
+    "id": "yasushi-takagi",
+    "name": "Yasushi Takagi",
+    "series": "Nana",
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "A shaved head and sunglasses: Blast's calm drummer.",
+    "vibes": [
+      "cool",
+      "natural"
+    ],
+    "fashion": [
+      "minimalist",
+      "punk"
+    ],
+    "anilistId": 2450,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2450-fybfLw3SlimN.jpg",
+    "url": "https://anilist.co/character/2450"
+  },
+  {
+    "id": "rin-okumura",
+    "name": "Rin Okumura",
+    "series": "Blue Exorcist",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "spiky-hair"
+    ],
+    "hairColor": "navy",
+    "hairHex": "#202A48",
+    "hairNote": "Messy dark-navy hair that bursts into blue flames.",
+    "vibes": [
+      "edgy",
+      "sporty"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 24482,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b24482-E6087V4uAVqL.jpg",
+    "url": "https://anilist.co/character/24482"
+  },
+  {
+    "id": "yukio-okumura",
+    "name": "Yukio Okumura",
+    "series": "Blue Exorcist",
+    "gender": "male",
+    "hairstyles": [
+      "textured-crop",
+      "side-part"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3A2B23",
+    "hairNote": "Short, neat dark hair, glasses and moles: Rin's twin brother.",
+    "vibes": [
+      "preppy",
+      "cool"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 24734,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b24734-GgVZoNAPnxoc.png",
+    "url": "https://anilist.co/character/24734"
+  },
+  {
+    "id": "shiemi-moriyama",
+    "name": "Shiemi Moriyama",
+    "series": "Blue Exorcist",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E6D07D",
+    "hairNote": "A short blonde bob (often under a kimono).",
+    "vibes": [
+      "cute",
+      "natural"
+    ],
+    "fashion": [
+      "cottagecore"
+    ],
+    "anilistId": 30430,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b30430-LwO3yM6dg0HF.png",
+    "url": "https://anilist.co/character/30430"
+  },
+  {
+    "id": "mephisto-pheles",
+    "name": "Mephisto Pheles",
+    "series": "Blue Exorcist",
+    "gender": "male",
+    "hairstyles": [
+      "curly-fringe",
+      "ahoge"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#4B3466",
+    "hairNote": "Dark purple hair with a curl on top and a pointy beard.",
+    "vibes": [
+      "artsy",
+      "fantasy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 30432,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b30432-I4KwsegOrzfq.png",
+    "url": "https://anilist.co/character/30432"
+  },
+  {
+    "id": "izumo-kamiki",
+    "name": "Izumo Kamiki",
+    "series": "Blue Exorcist",
+    "gender": "female",
+    "hairstyles": [
+      "low-pigtails",
+      "twin-tails"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#4E3A6B",
+    "hairNote": "Dark purple hair in two tails, with dot eyebrows.",
+    "vibes": [
+      "cool",
+      "cute"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 32162,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32162-VQiwb6CHEv8K.png",
+    "url": "https://anilist.co/character/32162"
+  },
+  {
+    "id": "meliodas",
+    "name": "Meliodas",
+    "series": "The Seven Deadly Sins",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "ahoge"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E6CA62",
+    "hairNote": "Messy blond hair and a single ahoge: the Dragon's Sin of Wrath.",
+    "vibes": [
+      "cute",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 72921,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png",
+    "url": "https://anilist.co/character/72921"
+  },
+  {
+    "id": "ban",
+    "name": "Ban",
+    "series": "The Seven Deadly Sins",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#E7E7EA",
+    "hairNote": "Spiky white hair: the immortal Fox's Sin of Greed.",
+    "vibes": [
+      "edgy",
+      "cool"
+    ],
+    "fashion": [
+      "punk"
+    ],
+    "anilistId": 77605,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b77605-NrjhQwZwgJ3l.png",
+    "url": "https://anilist.co/character/77605"
+  },
+  {
+    "id": "elizabeth-liones",
+    "name": "Elizabeth Liones",
+    "series": "The Seven Deadly Sins",
+    "gender": "female",
+    "hairstyles": [
+      "waist-length",
+      "hair-over-eye"
+    ],
+    "hairColor": "silver",
+    "hairHex": "#D8DADF",
+    "hairNote": "Very long silver hair swept over one eye.",
+    "vibes": [
+      "romantic",
+      "cute"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 72923,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b72923-Hidpb955mwMW.png",
+    "url": "https://anilist.co/character/72923"
+  },
+  {
+    "id": "diane",
+    "name": "Diane",
+    "series": "The Seven Deadly Sins",
+    "gender": "female",
+    "hairstyles": [
+      "twin-tails"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#7A4C2C",
+    "hairNote": "Brown hair in two long twin tails: the giant.",
+    "vibes": [
+      "cute",
+      "sporty"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 74653,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b74653-XpMcsLVZBnkZ.jpg",
+    "url": "https://anilist.co/character/74653"
+  },
+  {
+    "id": "merlin",
+    "name": "Merlin",
+    "series": "The Seven Deadly Sins",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Long black hair falling straight: the Boar's Sin of Gluttony.",
+    "vibes": [
+      "elegant",
+      "fantasy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 89180,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b89180-rN6OVPki8h3V.png",
+    "url": "https://anilist.co/character/89180"
+  },
+  {
+    "id": "gowther",
+    "name": "Gowther",
+    "series": "The Seven Deadly Sins",
+    "gender": "male",
+    "hairstyles": [
+      "bob-cut",
+      "cleopatra-bob"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#E3A2B6",
+    "hairNote": "A pink bob and big round glasses.",
+    "vibes": [
+      "artsy",
+      "cute"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 88823,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b88823-Oppzl2h6OhO8.png",
+    "url": "https://anilist.co/character/88823"
+  },
+  {
+    "id": "escanor",
+    "name": "Escanor",
+    "series": "The Seven Deadly Sins",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "side-part"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#D99AA8",
+    "hairNote": "Pink hair slicked back with a big moustache at noon (shy and soft at night).",
+    "vibes": [
+      "bold",
+      "elegant"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 90202,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b90202-1H7FIX2hDmYd.png",
+    "url": "https://anilist.co/character/90202"
+  },
+  {
+    "id": "kazuto-kirigaya",
+    "name": "Kazuto Kirigaya",
+    "series": "Sword Art Online",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "tousled-medium"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Soft, messy black hair: Kirito, the Black Swordsman.",
+    "vibes": [
+      "cool",
+      "gothic"
+    ],
+    "fashion": [
+      "techwear",
+      "minimalist"
+    ],
+    "anilistId": 36765,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png",
+    "url": "https://anilist.co/character/36765"
+  },
+  {
+    "id": "asuna-yuuki",
+    "name": "Asuna Yuuki",
+    "series": "Sword Art Online",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "half-up"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#B5713E",
+    "hairNote": "Long chestnut hair with a small braid crossing the back.",
+    "vibes": [
+      "elegant",
+      "cute"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 36828,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b36828-j5ib0adAzGMx.png",
+    "url": "https://anilist.co/character/36828"
+  },
+  {
+    "id": "shino-asada",
+    "name": "Shino Asada",
+    "series": "Sword Art Online",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "choppy-bob"
+    ],
+    "hairColor": "teal",
+    "hairHex": "#5D9B9A",
+    "hairNote": "A short choppy bob in teal: Sinon, the sniper.",
+    "vibes": [
+      "cool"
+    ],
+    "fashion": [
+      "techwear"
+    ],
+    "anilistId": 55147,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png",
+    "url": "https://anilist.co/character/55147"
+  },
+  {
+    "id": "suguha-kirigaya",
+    "name": "Suguha Kirigaya",
+    "series": "Sword Art Online",
+    "gender": "female",
+    "hairstyles": [
+      "high-ponytail",
+      "bob-cut"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E9D06F",
+    "hairNote": "A long blonde ponytail as Leafa (short black bob in real life).",
+    "vibes": [
+      "sporty",
+      "cute"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 36831,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b36831-JfyFU7gPPVmr.png",
+    "url": "https://anilist.co/character/36831"
+  },
+  {
+    "id": "klein",
+    "name": "Klein",
+    "series": "Sword Art Online",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair"
+    ],
+    "hairColor": "fire-red",
+    "hairHex": "#B3352B",
+    "hairNote": "Spiky red hair under a bandana.",
+    "vibes": [
+      "natural",
+      "bold"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 36830,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b36830-41SWIDvhqOo4.png",
+    "url": "https://anilist.co/character/36830"
+  },
+  {
+    "id": "yuuki-konno",
+    "name": "Yuuki Konno",
+    "series": "Sword Art Online",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight"
+    ],
+    "hairColor": "purple",
+    "hairHex": "#4F3A72",
+    "hairNote": "Long, straight dark-purple hair with a red headband: the Absolute Sword.",
+    "vibes": [
+      "sporty",
+      "cute"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 64523,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b64523-LPeAiw8Yx517.jpg",
+    "url": "https://anilist.co/character/64523"
+  },
+  {
+    "id": "alice-zuberg",
+    "name": "Alice Zuberg",
+    "series": "Sword Art Online",
+    "gender": "female",
+    "hairstyles": [
+      "back-braid",
+      "long-layers"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#EAD073",
+    "hairNote": "Long golden hair in a single thick braid: the Integrity Knight.",
+    "vibes": [
+      "elegant",
+      "fantasy"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 75450,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b75450-vDO1lQup1pe7.jpg",
+    "url": "https://anilist.co/character/75450"
+  },
+  {
+    "id": "madara-uchiha",
+    "name": "Madara Uchiha",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "wild-mane",
+      "hair-over-eye"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "A huge, spiky black mane falling over one eye. Wake up to reality.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 53901,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png",
+    "url": "https://anilist.co/character/53901"
+  },
+  {
+    "id": "pain",
+    "name": "Pain",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "tangerine",
+    "hairHex": "#E27A35",
+    "hairNote": "Spiky orange hair and metal piercings: the leader of the Akatsuki (Yahiko's body, moved by Nagato).",
+    "vibes": [
+      "edgy",
+      "cool"
+    ],
+    "fashion": [
+      "punk",
+      "techwear"
+    ],
+    "anilistId": 3180,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png",
+    "url": "https://anilist.co/character/3180"
+  },
+  {
+    "id": "neji-hyuga",
+    "name": "Neji Hyuga",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "low-ponytail",
+      "long-layers-masc"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#2E2420",
+    "hairNote": "Long dark hair tied loosely at the tips, with a forehead protector.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 1694,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1694-TL4obouDwJ7k.jpg",
+    "url": "https://anilist.co/character/1694"
+  },
+  {
+    "id": "rock-lee",
+    "name": "Rock Lee",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "bowl-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "A perfectly shiny black bowl cut and huge eyebrows.",
+    "vibes": [
+      "sporty",
+      "cute"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 306,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png",
+    "url": "https://anilist.co/character/306"
+  },
+  {
+    "id": "might-guy",
+    "name": "Might Guy",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "bowl-cut"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "The original shiny black bowl cut. Youth!",
+    "vibes": [
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 307,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b307-xieUEdhdTVwQ.png",
+    "url": "https://anilist.co/character/307"
+  },
+  {
+    "id": "orochimaru",
+    "name": "Orochimaru",
+    "series": "Naruto",
+    "gender": "nonbinary",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Very long, straight black hair and snake eyes.",
+    "vibes": [
+      "gothic",
+      "elegant"
+    ],
+    "fashion": [
+      "gothic"
+    ],
+    "anilistId": 2455,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2455-V9tLMS3TIgJW.png",
+    "url": "https://anilist.co/character/2455"
+  },
+  {
+    "id": "hashirama-senju",
+    "name": "Hashirama Senju",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "waist-length",
+      "sleek-straight"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Long, straight black hair down the back: the First Hokage.",
+    "vibes": [
+      "natural",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 12464,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n12464-fcgqkCPZoREw.png",
+    "url": "https://anilist.co/character/12464"
+  },
+  {
+    "id": "tobirama-senju",
+    "name": "Tobirama Senju",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "textured-crop"
+    ],
+    "hairColor": "snow-white",
+    "hairHex": "#EDEDEF",
+    "hairNote": "Short, spiky white hair: the Second Hokage.",
+    "vibes": [
+      "cool",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 12465,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n12465-y8ByDAvzC5cA.png",
+    "url": "https://anilist.co/character/12465"
+  },
+  {
+    "id": "deidara",
+    "name": "Deidara",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "half-up-bun",
+      "hair-over-eye"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E8CA62",
+    "hairNote": "Long blond hair with a topknot and a fringe over one eye. Art is an explosion!",
+    "vibes": [
+      "artsy",
+      "edgy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 1902,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1902-JsEFRFwjmtZJ.png",
+    "url": "https://anilist.co/character/1902"
+  },
+  {
+    "id": "konan",
+    "name": "Konan",
+    "series": "Naruto",
+    "gender": "female",
+    "hairstyles": [
+      "bob-cut",
+      "blunt-bob"
+    ],
+    "hairColor": "lavender",
+    "hairHex": "#7D7CB6",
+    "hairNote": "A short blue-violet bob with a paper flower clip.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 3179,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/3179-YVD5zJSYrnPg.jpg",
+    "url": "https://anilist.co/character/3179"
+  },
+  {
+    "id": "temari",
+    "name": "Temari",
+    "series": "Naruto",
+    "gender": "female",
+    "hairstyles": [
+      "twin-tails",
+      "low-pigtails"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E2C467",
+    "hairNote": "Sandy-blonde hair tied in four short spiky tails.",
+    "vibes": [
+      "bold",
+      "cool"
+    ],
+    "fashion": [
+      "athleisure"
+    ],
+    "anilistId": 2174,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2174-XTX0TtzkZCnO.png",
+    "url": "https://anilist.co/character/2174"
+  },
+  {
+    "id": "kiba-inuzuka",
+    "name": "Kiba Inuzuka",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "messy-fringe"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#4C3325",
+    "hairNote": "Spiky brown hair and red fang marks.",
+    "vibes": [
+      "bold",
+      "street"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 3495,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3495-dtw0gHa5SOo6.png",
+    "url": "https://anilist.co/character/3495"
+  },
+  {
+    "id": "sai",
+    "name": "Sai",
+    "series": "Naruto",
+    "gender": "male",
+    "hairstyles": [
+      "comma-hair",
+      "textured-crop"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Short, sleek black hair on a pale face.",
+    "vibes": [
+      "artsy",
+      "cool"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 1901,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1901-vJRGRONNpaiG.jpg",
+    "url": "https://anilist.co/character/1901"
+  },
+  {
+    "id": "jean-kirstein",
+    "name": "Jean Kirstein",
+    "series": "Attack on Titan",
+    "gender": "male",
+    "hairstyles": [
+      "undercut",
+      "two-block"
+    ],
+    "hairColor": "ash-brown",
+    "hairHex": "#8C7462",
+    "hairNote": "Light-brown hair over a dark undercut.",
+    "vibes": [
+      "cool",
+      "natural"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 46498,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png",
+    "url": "https://anilist.co/character/46498"
+  },
+  {
+    "id": "reiner-braun",
+    "name": "Reiner Braun",
+    "series": "Attack on Titan",
+    "gender": "male",
+    "hairstyles": [
+      "butch-cut",
+      "crew-cut"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D8BC6A",
+    "hairNote": "Short, cropped blond hair: the soldier, the warrior.",
+    "vibes": [
+      "sporty",
+      "bold"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 46484,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png",
+    "url": "https://anilist.co/character/46484"
+  },
+  {
+    "id": "zeke-yeager",
+    "name": "Zeke Yeager",
+    "series": "Attack on Titan",
+    "gender": "male",
+    "hairstyles": [
+      "slick-back",
+      "side-part"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#D5B86A",
+    "hairNote": "Blond hair combed back, a beard and round glasses.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 125661,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png",
+    "url": "https://anilist.co/character/125661"
+  },
+  {
+    "id": "historia-reiss",
+    "name": "Historia Reiss",
+    "series": "Attack on Titan",
+    "gender": "female",
+    "hairstyles": [
+      "long-layers",
+      "sleek-straight"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#EBD27F",
+    "hairNote": "Long blonde hair (later a short bob as queen).",
+    "vibes": [
+      "cute",
+      "elegant"
+    ],
+    "fashion": [
+      "preppy"
+    ],
+    "anilistId": 62481,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png",
+    "url": "https://anilist.co/character/62481"
+  },
+  {
+    "id": "sasha-blouse",
+    "name": "Sasha Blouse",
+    "series": "Attack on Titan",
+    "gender": "female",
+    "hairstyles": [
+      "high-ponytail"
+    ],
+    "hairColor": "chestnut",
+    "hairHex": "#6C4630",
+    "hairNote": "Brown hair in a high ponytail. Potato girl.",
+    "vibes": [
+      "cute",
+      "sporty"
+    ],
+    "fashion": [
+      "workwear"
+    ],
+    "anilistId": 45887,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg",
+    "url": "https://anilist.co/character/45887"
+  },
+  {
+    "id": "kanao-tsuyuri",
+    "name": "Kanao Tsuyuri",
+    "series": "Demon Slayer",
+    "gender": "female",
+    "hairstyles": [
+      "side-ponytail"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151219",
+    "hairNote": "Black hair with a purple tint in a side ponytail with a butterfly clip.",
+    "vibes": [
+      "cute",
+      "elegant"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 139038,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139038-OcOoDUyLEsRn.png",
+    "url": "https://anilist.co/character/139038"
+  },
+  {
+    "id": "akaza",
+    "name": "Akaza",
+    "series": "Demon Slayer",
+    "gender": "male",
+    "hairstyles": [
+      "spiky-hair",
+      "messy-fringe"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#E9A2B3",
+    "hairNote": "Short, spiky pink hair and blue line tattoos: Upper Moon Three.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 141694,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png",
+    "url": "https://anilist.co/character/141694"
+  },
+  {
+    "id": "muzan-kibutsuji",
+    "name": "Muzan Kibutsuji",
+    "series": "Demon Slayer",
+    "gender": "male",
+    "hairstyles": [
+      "curly-fringe",
+      "curly-shag"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Wavy black hair under a fedora: the Demon King.",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "old-money"
+    ],
+    "anilistId": 129132,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129132-4nIZakUZ1o8W.jpg",
+    "url": "https://anilist.co/character/129132"
+  },
+  {
+    "id": "douma",
+    "name": "Douma",
+    "series": "Demon Slayer",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "curtain-hair"
+    ],
+    "hairColor": "platinum-blonde",
+    "hairHex": "#E8E1C8",
+    "hairNote": "Long pale hair with a dark crown, rainbow eyes.",
+    "vibes": [
+      "elegant",
+      "gothic"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 144591,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144591-v2yrXtHorZFS.png",
+    "url": "https://anilist.co/character/144591"
+  },
+  {
+    "id": "kento-nanami",
+    "name": "Kento Nanami",
+    "series": "Jujutsu Kaisen",
+    "gender": "male",
+    "hairstyles": [
+      "side-part",
+      "hard-part-comb-over"
+    ],
+    "hairColor": "golden-blonde",
+    "hairHex": "#E3C57A",
+    "hairNote": "Neat blond hair parted to the side, goggles and a tie: overtime is not allowed.",
+    "vibes": [
+      "elegant",
+      "cool"
+    ],
+    "fashion": [
+      "smart-casual"
+    ],
+    "anilistId": 133704,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
+    "url": "https://anilist.co/character/133704"
+  },
+  {
+    "id": "aoi-todo",
+    "name": "Aoi Todo",
+    "series": "Jujutsu Kaisen",
+    "gender": "male",
+    "hairstyles": [
+      "top-knot",
+      "man-bun"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Black hair tied up in a knot, a scar and a booming laugh.",
+    "vibes": [
+      "bold",
+      "sporty"
+    ],
+    "fashion": [
+      "streetwear"
+    ],
+    "anilistId": 137975,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png",
+    "url": "https://anilist.co/character/137975"
+  },
+  {
+    "id": "choso",
+    "name": "Choso",
+    "series": "Jujutsu Kaisen",
+    "gender": "male",
+    "hairstyles": [
+      "twin-tails",
+      "spiky-hair"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#121115",
+    "hairNote": "Spiky black hair with two little tails on top.",
+    "vibes": [
+      "cool",
+      "gothic"
+    ],
+    "fashion": [
+      "minimalist"
+    ],
+    "anilistId": 157116,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png",
+    "url": "https://anilist.co/character/157116"
+  },
+  {
+    "id": "mahito",
+    "name": "Mahito",
+    "series": "Jujutsu Kaisen",
+    "gender": "male",
+    "hairstyles": [
+      "long-layers-masc",
+      "messy-fringe"
+    ],
+    "hairColor": "ice-blue",
+    "hairHex": "#A9BED0",
+    "hairNote": "Long, grey-blue hair tied loosely, with stitches across the face.",
+    "vibes": [
+      "edgy",
+      "gothic"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 133702,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133702-Y7JRG5vAvjIL.png",
+    "url": "https://anilist.co/character/133702"
+  },
+  {
+    "id": "ryomen-sukuna",
+    "name": "Ryomen Sukuna",
+    "series": "Jujutsu Kaisen",
+    "gender": "male",
+    "hairstyles": [
+      "undercut",
+      "spiky-hair"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#E9A9A6",
+    "hairNote": "Pink spiky hair over a dark undercut, with face markings.",
+    "vibes": [
+      "bold",
+      "edgy"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 133701,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png",
+    "url": "https://anilist.co/character/133701"
+  },
+  {
+    "id": "chibiusa",
+    "name": "Chibiusa",
+    "series": "Sailor Moon",
+    "gender": "female",
+    "hairstyles": [
+      "odango-twintails"
+    ],
+    "hairColor": "pastel-pink",
+    "hairHex": "#EFA3BE",
+    "hairNote": "Pink bunny-shaped buns with short tails.",
+    "vibes": [
+      "cute",
+      "fantasy"
+    ],
+    "fashion": [
+      "coquette"
+    ],
+    "anilistId": 2827,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2827-XDpzQoIQSPL8.jpg",
+    "url": "https://anilist.co/character/2827"
+  },
+  {
+    "id": "seta-sojiro",
+    "name": "Seta Sojiro",
+    "series": "Rurouni Kenshin",
+    "gender": "male",
+    "hairstyles": [
+      "messy-fringe",
+      "mushroom-cut"
+    ],
+    "hairColor": "dark-brown",
+    "hairHex": "#3F2D23",
+    "hairNote": "Soft brown hair and an eternal smile.",
+    "vibes": [
+      "cute",
+      "cool"
+    ],
+    "fashion": [
+      "vintage"
+    ],
+    "anilistId": 2895,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2895-UCYYaBV3g7HA.jpg",
+    "url": "https://anilist.co/character/2895"
+  },
+  {
+    "id": "makoto-shishio",
+    "name": "Makoto Shishio",
+    "series": "Rurouni Kenshin",
+    "gender": "male",
+    "hairstyles": [
+      "bald"
+    ],
+    "hairColor": "jet-black",
+    "hairHex": "#151315",
+    "hairNote": "Wrapped in bandages from head to toe: no hair to speak of.",
+    "vibes": [
+      "bold",
+      "gothic"
+    ],
+    "fashion": [
+      "avant-garde"
+    ],
+    "anilistId": 3683,
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3683-ELbMaQnGGqyU.jpg",
+    "url": "https://anilist.co/character/3683"
   }
 ]

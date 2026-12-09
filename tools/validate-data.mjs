@@ -476,7 +476,7 @@ function validateCharacters(list, file, kind) {
     }
     oneOf(c, item, 'gender', V.gender, 'gender');
     idList(c, item, 'hairstyles', null, 'hairstyle', {
-      min: 1, max: 3, ref: refs.hairstyles, refName: refs.hairstylesName, refSoft: refs.hairstylesSoft,
+      min: 1, max: 5, ref: refs.hairstyles, refName: refs.hairstylesName, refSoft: refs.hairstylesSoft,
     });
     const hairColor = oneOf(c, item, 'hairColor', V.hairColors, 'hairColor');
     if (hairColor && refs.colors && !refs.colors.has(hairColor)) c.error(`"hairColor" "${hairColor}" not found in colors.json`);

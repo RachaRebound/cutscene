@@ -170,7 +170,7 @@ describe('families.js', () => {
     const schema = schemaCanonical();
     if (!schema) t.diagnostic('docs/DATA_SCHEMA.md not found: checking the embedded canonical list only');
     const canonical = schema ? [...schema.keys()] : [...CANONICAL_IDS];
-    assert.equal(canonical.length, 118, 'the schema lists 118 canonical hairstyles');
+    assert.equal(canonical.length, 130, 'the schema lists 130 canonical hairstyles');
     const seen = new Map();
     for (const f of FAMILIES) {
       for (const m of f.members) {

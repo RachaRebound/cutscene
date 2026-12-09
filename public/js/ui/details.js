@@ -66,7 +66,7 @@ function targetButton(target) {
 }
 
 // A vertical mouse wheel over a sideways row scrolls the row; at either end the page scrolls as usual.
-function wheelSideways(e) {
+export function wheelSideways(e) {
   const row = e.currentTarget;
   if (e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || row.scrollWidth <= row.clientWidth) return;
   const max = row.scrollWidth - row.clientWidth;
@@ -124,19 +124,20 @@ export function openCharacter(kind, id) {
   const credit = c.imageCredit;
   const media = h('div.detail__media',
     picture({ src: c.image, alt: c.image ? `${c.name}` : '', phColor: c.hairHex, phText: c.name.slice(0, 2).toUpperCase(), loading: 'eager' }),
-    isAnime && c.image ? h('p.detail__credit', 'Image: ', h('a', { href: c.url || 'https://anilist.co', target: '_blank', rel: 'noopener' }, 'AniList')) : null,
-    !isAnime && credit ? h('p.detail__credit', 'Photo: ', credit.author || 'Wikimedia Commons', credit.license ? `, ${credit.license}` : '', credit.source ? [' (', h('a', { href: credit.source, target: '_blank', rel: 'noopener' }, 'source'), ')'] : '') : null,
+    isAnime && c.image && !c.imageRef ? h('p.detail__credit', 'Image: ', h('a', { href: c.url || 'https://anilist.co', target: '_blank', rel: 'noopener' }, 'AniList')) : null,
+    credit && c.imageRef ? h('p.detail__credit', 'Image: ', h('a', { href: credit.source, target: '_blank', rel: 'noopener' }, credit.author)) : null,
+    !isAnime && credit && !c.imageRef ? h('p.detail__credit', 'Photo: ', credit.author || 'Wikimedia Commons', credit.license ? `, ${credit.license}` : '', credit.source ? [' (', h('a', { href: credit.source, target: '_blank', rel: 'noopener' }, 'source'), ')'] : '') : null,
   );
   const color = d.colorById.get(c.hairColor);
   const sub = isAnime ? c.series : [c.knownFor, c.country].filter(Boolean).join(', ');
-  const kindLabel = isAnime ? 'Anime character' : c.kind === 'fictional' ? 'Fictional character' : 'Real person';
+  const kindLabel = isAnime ? 'Anime' : c.kind === 'fictional' ? 'From' : 'Real person';
   const body = h('div.detail__body',
-    h('div', h('h2', c.name), h('p.detail__sub', `${kindLabel}${sub ? ': ' + sub : ''}`)),
+    h('div', h('h2', c.name), h('p.detail__sub', kindLabel, sub ? ': ' : '', isAnime && sub ? h('a', { href: `#/films?q=${encodeURIComponent(sub)}`, onClick: () => modal.close(), title: `Everyone from ${sub}` }, sub) : sub)),
     c.hairNote ? h('p.detail__desc', c.hairNote) : null,
-    c.hairstyles?.length ? h('div', h('h3', 'Their hairstyle'),
-      h('div.chips', c.hairstyles.map((hid) => {
+    c.hairstyles?.length ? h('div', h('h3', c.hairstyles.length > 1 ? 'Their hairstyles' : 'Their hairstyle'),
+      h('div.chips', c.hairstyles.map((hid, i) => {
         const hs = d.hairById.get(hid);
-        return hs ? h('button.chip', { type: 'button', onClick: () => { modal.close(); openHairstyle(hid); } }, hs.name) : null;
+        return hs ? h('button.chip', { type: 'button', title: i ? 'Another version of their hair' : 'The look they are known for', onClick: () => { modal.close(); openHairstyle(hid); } }, i ? '' : '★ ', hs.name) : null;
       }))) : null,
     h('div.detail__grid',
       (color || c.hairHex) ? h('div', h('h3', 'Hair color'), h('span.swatch-line', h('i', { style: { '--c': c.hairHex || color?.hex } }), color?.name || label('hairColors', c.hairColor))) : null,
