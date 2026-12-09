@@ -90,7 +90,7 @@ export function renderCredits(main) {
     h('section.wrap.page-head', h('span.page-head__kana', { 'aria-hidden': 'true' }, 'クレジット'), h('h1', 'Credits'),
       h('p.lead', 'Where the pictures and data on this site come from.')),
     h('section.wrap', { style: { display: 'grid', gap: '28px', maxWidth: '900px' } },
-      h('div', h('h2.h-card', 'Illustrations'), h('p', { style: { marginTop: '8px' } }, 'The haircut illustrations, characters and mascot were generated for this site with PixAI.')),
+      h('div', h('h2.h-card', 'Illustrations'), h('p', { style: { marginTop: '8px' } }, 'The haircut and outfit illustrations, the mascot, and the pictures of game, film and cartoon characters were generated for this site with PixAI. Character pictures are unofficial fan art; the characters belong to their creators.')),
       h('div', h('h2.h-card', 'Anime characters'), h('p', { style: { marginTop: '8px' } }, 'Character names and portraits come from AniList and are shown for reference. They belong to their creators and studios.')),
       h('div', h('h2.h-card', 'Photos of real people and hairstyles'), h('p', { style: { margin: '8px 0 12px' } }, `${photos.length} photos from Wikimedia Commons under free licenses:`),
         h('ul.credits', photos.map((c) => h('li',
