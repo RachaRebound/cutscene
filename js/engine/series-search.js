@@ -127,9 +127,11 @@ export function buildSeries(anime = [], icons = []) {
   for (const c of icons) {
     const kf = String(c.knownFor || '');
     const inBrackets = kf.match(/\(([^)]*)\)/)?.[1] || '';
+    // every bracket counts for the type: "Arena of Valor (RoV) (game)" is a game
+    const allBrackets = [...kf.matchAll(/\(([^)]*)\)/g)].map((m) => m[1]).join(' ');
     if (c.kind === 'fictional') {
       const title = kf.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
-      for (const part of title.split(/\s+\/\s+/)) add(part, typeOf(inBrackets || kf), c);
+      for (const part of title.split(/\s+\/\s+/)) add(part, typeOf(allBrackets || kf), c);
     } else if (/^[^(]*\bact(or|ress)\b[^(]*\(/i.test(kf) && !/wrestler/i.test(kf)) {
       for (const film of inBrackets.split(/\s*,\s*/)) add(film, 'Movie', c);
     }

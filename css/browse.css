@@ -145,8 +145,8 @@
 .wig-heading { margin: 2.2rem 0 1rem; }
 .wig-foryou { margin-top: 1.6rem; }
 .wig-foryou > h2 { margin-bottom: .3rem; }
-.wigs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 1.1rem; margin-top: 1rem; }
-.wig { display: grid; grid-template-columns: 110px 1fr; gap: .9rem; border: 3px solid #000; border-radius: 22px; padding: .8rem; background: var(--surface, #fff); box-shadow: 4px 4px 0 #000; height: 100%; }
+.wigs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 1.1rem; margin-top: 1rem; align-items: start; }
+.wig { display: grid; grid-template-columns: 110px 1fr; gap: .9rem; border: 3px solid #000; border-radius: 22px; padding: .8rem; background: var(--surface, #fff); box-shadow: 4px 4px 0 #000; }
 .wig__img { padding: 0; border: 2px solid #000; border-radius: 14px; overflow: hidden; background: none; cursor: pointer; align-self: start; aspect-ratio: 3 / 4; }
 .wig__img img, .wig__img .ph { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
 .wig__body { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
@@ -162,12 +162,25 @@
 .wig__colors { display: flex; flex-wrap: wrap; gap: .35rem; }
 .wig__color { width: 24px; height: 24px; border-radius: 50%; border: 2px solid #000; background: var(--c); cursor: pointer; padding: 0; }
 .wig__color[aria-pressed="true"] { outline: 3px solid var(--accent, #ff5a6a); outline-offset: 2px; }
-.wig__similar { margin-top: .3rem; }
-.who-wears--small button { width: 62px; }
-.who-wears--small span { font-size: .65rem; }
-.wig__picks { display: grid; gap: .3rem; }
-.wig__pick { display: grid; grid-template-columns: 40px 1fr; gap: .1rem .5rem; align-items: center; font-size: .8rem; text-decoration: none; color: inherit; border: 2px solid #000; border-radius: 10px; padding: .25rem; }
-.wig__pick img { width: 40px; height: 40px; object-fit: cover; border-radius: 6px; grid-row: span 2; }
+/* full-width sliding rows under the card: similar wigs, then shop listings with photos */
+.wig { align-content: start; }
+.wig__strip { grid-column: 1 / -1; min-width: 0; display: grid; gap: .3rem; }
+.wig__row {
+  display: flex; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity; padding-bottom: 6px;
+  scrollbar-width: thin; scrollbar-color: var(--accent) transparent;
+}
+.wig__row > * { flex: none; scroll-snap-align: start; }
+.wig__sim { width: 64px; padding: 0; border: 2px solid var(--border); border-radius: 10px; overflow: hidden; background: var(--surface); color: var(--fg); text-align: left; cursor: pointer; }
+.wig__sim img, .wig__sim .ph { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 12%; display: block; }
+.wig__sim span { display: block; padding: 3px 4px 4px; font-size: .62rem; font-weight: 700; line-height: 1.15; }
+.wig__pick { width: 118px; display: grid; grid-template-rows: auto auto auto; text-decoration: none; color: inherit; border: 2px solid var(--border); border-radius: 12px; overflow: hidden; background: #fff; }
+.wig__pick-img { display: block; aspect-ratio: 1; background: #fff; }
+.wig__pick-img img, .wig__pick-img .ph { width: 100%; height: 100%; object-fit: contain; display: block; }
+.wig__pick-shop { font-size: .62rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; padding: 4px 6px 0; color: #000; }
+.wig__pick-shop b { color: var(--accent, #ff5a6a); }
+.wig__pick-title { font-size: .7rem; line-height: 1.2; padding: 2px 6px 6px; color: #222; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.wig__pick:hover, .wig__pick:focus-visible { border-color: var(--accent, #ff5a6a); }
 .wig-note { margin-top: 2rem; font-size: .8rem; opacity: .7; }
 .wig-slot { display: contents; }
 .btn svg { width: 1.1em; height: 1.1em; }
