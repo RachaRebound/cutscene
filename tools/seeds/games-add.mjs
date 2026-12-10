@@ -57,3 +57,9 @@ export async function addFranchises() {
   const { ROWS, FRANCHISES } = await import('./games-rows-3.mjs');
   return addGames(ROWS, FRANCHISES);
 }
+
+// Batch 4 (2026-12-10): the rest of each game's current cast, read from the official wiki portraits.
+export async function addBatch4() {
+  const m = await import('./games-rows-4.mjs');
+  return addGames([...m.ROWS, ...m.BA, ...m.ROV, ...m.FF, ...m.NIKKE, ...m.UMA]);
+}

@@ -59,6 +59,7 @@ test('every title has a known type', () => {
   for (const s of list) assert.ok(['Anime', ...SERIES_TYPES].includes(s.type), `${s.title}: ${s.type}`);
   assert.equal(list.find((s) => s.title === 'Arcane')?.type, 'Series');
   assert.equal(list.find((s) => s.title === 'Fight Club')?.type, 'Movie');
+  assert.equal(list.find((s) => s.title === 'Arena of Valor')?.type, 'Game');
 });
 
 test('textHit ignores case, spaces and punctuation', () => {

@@ -2,7 +2,7 @@
 
 export const CONTENT_SECURITY_POLICY = [
   "default-src 'self'",
-  "img-src 'self' data: blob: https://s4.anilist.co https://upload.wikimedia.org https://images-ng.pixai.art",
+  "img-src 'self' data: blob: https://s4.anilist.co https://upload.wikimedia.org https://images-ng.pixai.art https://m.media-amazon.com https://*.aliexpress-media.com",
   "script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'",
   "connect-src 'self' https://cdn.jsdelivr.net https://huggingface.co https://*.huggingface.co https://*.hf.co https://storage.googleapis.com",
   "font-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com",

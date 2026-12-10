@@ -6,3 +6,4 @@ storage/
 tools/out/
 tools/out-*.log
 private/
+tools/cache/

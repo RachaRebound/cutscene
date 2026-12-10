@@ -339,6 +339,17 @@ Only real listings that were looked at by hand go here (`checked` is the date), 
 
 - `for`: character ids (anime.json or icons.json). `type`: `cosplay` or `daily`.
 
+### wig-listings.json (generated): shop search results
+
+Written by `node tools/fetch-wigs.mjs` (resumes from `tools/cache/wigs/`). For each fictional character it keeps
+up to 4 Amazon and 4 AliExpress search results whose title names the character (a surname several characters share
+does not count on its own; one-word names also need the title). The Wigs page loads it only when opened and shows
+these after the hand-picked ones, as a sliding row of photos.
+
+```json
+{ "satoru-gojo": [{ "t": "listing title", "shop": "Amazon", "url": "https://www.amazon.com/dp/...", "img": "https://..." }] }
+```
+
 ## 4. PixAI prompt style (for `pixaiPrompt`)
 Danbooru tags, comma separated, ONE subject, hair clearly visible, consistent house style:
 `1boy` or `1girl`, `solo`, `upper body` (or `portrait`), `looking at viewer`, then the hairstyle tags
