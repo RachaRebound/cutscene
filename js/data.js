@@ -2,7 +2,7 @@
 // rest of the site keeps working (the scan just has fewer options).
 
 const FILES = ['hairstyles', 'anime', 'icons', 'colors', 'fashion', 'taste'];
-const OPTIONAL = ['assets/hair/manifest.json', 'assets/fashion/manifest.json', 'assets/chars/manifest.json', 'assets/ref/manifest.json', 'data/wigs.json'];
+const OPTIONAL = ['assets/hair/manifest.json', 'assets/fashion/manifest.json', 'assets/chars/manifest.json', 'assets/ref/manifest.json', 'data/wigs.json', 'assets/outfit/manifest.json', 'data/outfits.json'];
 
 let data = null;
 let loading = null;
@@ -24,8 +24,8 @@ export function loadData(onProgress = () => {}) {
     ...FILES.map((f) => getJson(`data/${f}.json`, f === 'taste' ? {} : [])),
     ...OPTIONAL.map((u) => getJson(u, [])),
   ]).then((all) => {
-    const [hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt, wigs] = all;
-    data = index({ hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt, wigs });
+    const [hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt, wigs, outfitArt, outfits] = all;
+    data = index({ hairstyles, anime, icons, colors, fashion, taste, hairArt, fashionArt, charArt, refArt, wigs, outfitArt, outfits });
     return data;
   });
   return loading;
@@ -59,6 +59,14 @@ function index(d) {
   for (const c of [...d.icons, ...d.anime]) {
     const r = refArt[c.id];
     if (r) { c.image = `assets/ref/${r.file}`; c.imageRef = true; c.imageCredit = { author: r.wiki, license: 'official art, shown for reference', source: r.page }; }
+  }
+  // outfits: full-body official art (tools/fetch-outfits.mjs) and a line on what they wear (data/outfits.json)
+  const outfitArt = d.outfitArt && !Array.isArray(d.outfitArt) ? d.outfitArt : {};
+  const outfits = d.outfits && !Array.isArray(d.outfits) ? d.outfits : {};
+  for (const c of [...d.icons, ...d.anime]) {
+    const o = outfitArt[c.id];
+    if (o) c.outfitImage = { src: `assets/outfit/${o.file}`, wiki: o.wiki, page: o.page };
+    if (typeof outfits[c.id] === 'string') c.outfit = outfits[c.id];
   }
   // characters still without a picture get our PixAI fan art (marked so credits can say so)
   const charArt = new Set(arr(d.charArt));
