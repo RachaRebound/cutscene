@@ -339,6 +339,23 @@ Only real listings that were looked at by hand go here (`checked` is the date), 
 
 - `for`: character ids (anime.json or icons.json). `type`: `cosplay` or `daily`.
 
+### outfits.json (generated): what each character wears
+
+`public/data/outfits.json` maps a character id (anime or fictional icon) to one line about their usual outfit, shown under
+"Outfit" in the character details. The lines are written by hand in `tools/seeds/outfits/*.json` (same shape) and merged
+by `node tools/build-outfits.mjs`, which also lists characters still without a line. Real people get none.
+
+```json
+{ "satoru-gojo": "Navy high-collared Jujutsu High jacket and trousers, a black blindfold or round black sunglasses." }
+```
+
+### assets/outfit/manifest.json (generated): full-body outfit art
+
+`node tools/fetch-outfits.mjs` saves official full-body art from Fandom wikis to `public/assets/outfit/<id>.<ext>` and writes
+`{ "<id>": { "file", "wiki", "page" } }`. Game characters use their page in `tools/seeds/fandom-seed.json`; anime characters
+use their series wiki from `tools/seeds/outfit-wikis.json`. Pictures that cannot show an outfit (head-and-shoulder crops,
+black-and-white manga panels) are left out. The details view shows a Hair / Outfit switch when a character has one.
+
 ### wig-listings.json (generated): shop search results
 
 Written by `node tools/fetch-wigs.mjs` (resumes from `tools/cache/wigs/`). For each fictional character it keeps

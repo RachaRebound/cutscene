@@ -123,12 +123,25 @@ export function openCharacter(kind, id) {
   if (!c) return;
   const isAnime = c.kind === 'anime';
   const credit = c.imageCredit;
+  // Hair / Outfit switch: the card picture shows the hair; the outfit picture is the full-body official art
+  const outfitView = c.outfitImage ? h('div.detail__outfit', { hidden: true },
+    picture({ src: c.outfitImage.src, alt: `${c.name}'s outfit`, phColor: c.hairHex, phText: c.name.slice(0, 2).toUpperCase() }),
+    h('p.detail__credit', 'Image: ', h('a', { href: c.outfitImage.page, target: '_blank', rel: 'noopener' }, c.outfitImage.wiki))) : null;
+  const hairView = h('div.detail__hair');
+  const tab = (name, on) => h('button.chip', { type: 'button', role: 'tab', 'aria-selected': String(on), onClick: (e) => {
+    const outfit = name === 'Outfit';
+    hairView.hidden = outfit; outfitView.hidden = !outfit;
+    for (const b of e.currentTarget.parentElement.children) b.setAttribute('aria-selected', String(b === e.currentTarget));
+  } }, name);
   const media = h('div.detail__media',
+    outfitView ? h('div.detail__tabs', { role: 'tablist', 'aria-label': 'Picture' }, tab('Hair', true), tab('Outfit', false)) : null,
+    hairView, outfitView);
+  hairView.append(...[
     picture({ src: c.image, alt: c.image ? `${c.name}` : '', phColor: c.hairHex, phText: c.name.slice(0, 2).toUpperCase(), loading: 'eager' }),
     isAnime && c.image && !c.imageRef ? h('p.detail__credit', 'Image: ', h('a', { href: c.url || 'https://anilist.co', target: '_blank', rel: 'noopener' }, 'AniList')) : null,
     credit && c.imageRef ? h('p.detail__credit', 'Image: ', h('a', { href: credit.source, target: '_blank', rel: 'noopener' }, credit.author)) : null,
     !isAnime && credit && !c.imageRef ? h('p.detail__credit', 'Photo: ', credit.author || 'Wikimedia Commons', credit.license ? `, ${credit.license}` : '', credit.source ? [' (', h('a', { href: credit.source, target: '_blank', rel: 'noopener' }, 'source'), ')'] : '') : null,
-  );
+  ].filter(Boolean));
   const color = d.colorById.get(c.hairColor);
   // hair length: the main look first, then any other lengths their other looks reach
   const lengths = [...new Set((c.hairstyles || []).map((hid) => d.hairById.get(hid)?.length).filter(Boolean))];
@@ -151,6 +164,7 @@ export function openCharacter(kind, id) {
         lengths.length > 1 ? h('p.len-also', 'Other looks: ', lengths.slice(1).map((l) => label('lengths', l)).join(', ')) : null) : null,
       (color || c.hairHex) ? h('div', h('h3', 'Hair color'), h('span.swatch-line', h('i', { style: { '--c': c.hairHex || color?.hex } }), color?.name || label('hairColors', c.hairColor))) : null,
       c.vibes?.length ? h('div', h('h3', 'Vibe'), h('div.tags', (Array.isArray(c.vibes) ? c.vibes : Object.keys(c.vibes)).map((v) => h('span.tag', label('vibes', v))))) : null),
+    c.outfit ? h('div', h('h3', 'Outfit'), h('p.detail__desc', c.outfit)) : null,
     c.fashion?.length ? h('div', h('h3', 'Style'), h('div.tags', c.fashion.map((f) => h('span.tag', label('fashion', f))))) : null,
     h('div.detail__actions',
       targetButton(characterTarget(c)),
